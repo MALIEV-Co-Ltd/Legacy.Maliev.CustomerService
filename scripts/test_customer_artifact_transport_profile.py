@@ -20,6 +20,12 @@ class ArtifactTransportControls(unittest.TestCase):
             manifest = json.loads(profile.read(REAL_ROOT, path))
             paths.update(row['path'] for row in manifest['codePins'])
             paths.update(row['path'] for row in manifest[profile.ambiguity_FIELD]['additionalInputs'])
+            if profile.redaction_FIELD in manifest:
+                paths.update(row['path'] for row in manifest[profile.redaction_FIELD]['additionalInputs'])
+                historical = profile.ambiguity_old_manifests(REAL_ROOT, [path])[path]
+                paths.update(row['path'] for row in historical['codePins'])
+                paths.update(row['path'] for row in historical[profile.FIELD]['additionalInputs'])
+                paths.update(row['successor']['path'] for row in historical['documentationSuccessor']['reviewedChanges'])
         for path in paths:
             destination = self.root / path
             destination.parent.mkdir(parents=True, exist_ok=True)
@@ -40,6 +46,7 @@ class ArtifactTransportControls(unittest.TestCase):
         for path in profile.MANIFESTS:
             manifest = json.loads(profile.read(REAL_ROOT, path))
             before = profile.authenticate_profile(REAL_ROOT, path, manifest)
+            self.assertEqual(before, self.check(path))
             self.assertEqual(list(profile.rows_by_path(before['codePins'])), list(profile.rows_by_path(manifest['codePins'])))
             original.validate_code_pins(REAL_ROOT, manifest['codePins'])
 
