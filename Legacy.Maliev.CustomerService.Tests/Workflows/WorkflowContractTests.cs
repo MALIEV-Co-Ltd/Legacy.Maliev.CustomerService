@@ -32,6 +32,18 @@ public sealed class WorkflowContractTests
         BuildAndTest_RejectsPreviousUploadArtifactPins();
         WorkflowContractValidator.Validate(Workflow);
 
+        var historyCheckout = ReadWorkflowStep("Check out exact seven Customer legacy predecessor blobs", "Validate and isolate the Customer history transport");
+        var historyIsolate = ReadWorkflowStep("Validate and isolate the Customer history transport", "Guard optional contact focused SDK setup");
+        AssertMutationRejected(historyCheckout, string.Empty);
+        AssertMutationRejected(historyIsolate, string.Empty);
+        AssertMutationRejected(historyCheckout + historyIsolate, historyIsolate + historyCheckout);
+        AssertMutationRejected(historyCheckout, historyCheckout.Replace("fetch-depth: 1", "fetch-depth: 0", StringComparison.Ordinal));
+        AssertMutationRejected(historyCheckout, historyCheckout.Replace("persist-credentials: false", "persist-credentials: true", StringComparison.Ordinal));
+        AssertMutationRejected(historyCheckout, historyCheckout.Replace("sparse-checkout-cone-mode: false", "sparse-checkout-cone-mode: true", StringComparison.Ordinal));
+        AssertMutationRejected(historyCheckout, historyCheckout.Replace("/docs/original-native-logging-source-cohort.json", "/docs/", StringComparison.Ordinal));
+        AssertMutationRejected(historyIsolate, historyIsolate.Replace("python3 -B", "python3", StringComparison.Ordinal));
+
+
         // Exercise the exact opt-in step without changing the original suite identities.
         AssertMutationRejected("if: inputs.customer-consumer-custody != ''", "if: always()");
         AssertMutationRejected("timeout-minutes: 30", "timeout-minutes: 31");
@@ -356,17 +368,18 @@ internal static partial class WorkflowContractValidator
         RequireScalarValue(validateJob, "name", "validate");
 
         var steps = RequireSequence(validateJob, "steps");
-        if (steps.Children.Count != 15)
+        if (steps.Children.Count != 17)
         {
-            throw new InvalidOperationException("Validate job must contain four shared validation steps, five exact optional contact prelude steps, one exact admitted Address focus, one optional custody caller, one scaffold guard, and two evidence steps.");
+            throw new InvalidOperationException("Validate job must contain four shared validation steps, two exact historical transport steps, five exact optional contact prelude steps, one exact admitted Address focus, one optional custody caller, one scaffold guard, and two evidence steps.");
         }
 
+        ValidateHistoricalTransport(steps.Children[3], steps.Children[4]);
         ValidateConsumerInputs(root);
         ValidateOptionalContactPrelude(steps);
-        ValidateOptionalContactBoundary(steps.Children[7]);
-        ValidateAddressFocusedCaller(steps.Children[10]);
-        RejectDuplicatedValidationActionsAndCommands(jobs, steps.Children[10], steps.Children[4], steps.Children[5], steps.Children[6], steps.Children[7], steps.Children[8]);
-        ValidateConsumerCaller(steps.Children[11]);
+        ValidateOptionalContactBoundary(steps.Children[9]);
+        ValidateAddressFocusedCaller(steps.Children[12]);
+        RejectDuplicatedValidationActionsAndCommands(jobs, steps.Children[12], steps.Children[6], steps.Children[7], steps.Children[8], steps.Children[9], steps.Children[10]);
+        ValidateConsumerCaller(steps.Children[13]);
 
         var environment = RequireMapping(validateJob, "env");
         if (environment.Children.Count != 7)
@@ -382,7 +395,7 @@ internal static partial class WorkflowContractValidator
         RequireScalarValue(environment, "DOTNET_CLI_USE_MSBUILD_SERVER", "0");
         RequireScalarValue(environment, "UseSharedCompilation", "false");
 
-        var scaffold = RequireMapping(steps.Children[12], "scaffold guard");
+        var scaffold = RequireMapping(steps.Children[14], "scaffold guard");
         if (scaffold.Children.Count != 3)
         {
             throw new InvalidOperationException("Scaffold guard must contain only name, shell, and run.");
@@ -391,7 +404,7 @@ internal static partial class WorkflowContractValidator
         RequireScalarValue(scaffold, "name", "Validate safe scaffold orchestration");
         RequireScalarValue(scaffold, "shell", "pwsh");
         RequireScalarValue(scaffold, "run", "./tooling/Test-CustomerScaffoldContract.ps1 -EvidencePath ./runner-results/customer-scaffold-orchestration.json");
-        var gate = RequireMapping(steps.Children[13], "coverage gate");
+        var gate = RequireMapping(steps.Children[15], "coverage gate");
         if (gate.Children.Count != 2)
         {
             throw new InvalidOperationException("Coverage gate must contain only name and run.");
@@ -399,7 +412,7 @@ internal static partial class WorkflowContractValidator
 
         RequireScalarValue(gate, "name", "Gate owned production coverage");
         RequireScalarValue(gate, "run", "python3 scripts/verify-runner-coverage.py runner-results");
-        var evidence = RequireMapping(steps.Children[14], "evidence upload");
+        var evidence = RequireMapping(steps.Children[16], "evidence upload");
         if (evidence.Children.Count != 4)
         {
             throw new InvalidOperationException("Evidence upload must contain exactly name, if, uses and with.");
@@ -451,13 +464,43 @@ internal static partial class WorkflowContractValidator
                 ["persist-credentials"] = "false",
             });
         ValidateStep(
-            steps.Children[9],
+            steps.Children[11],
             SharedValidationAction,
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
                 ["solution"] = "Legacy.Maliev.CustomerService.slnx",
                 ["use-local-maliev-dependencies"] = "true",
             });
+    }
+
+    private static void ValidateHistoricalTransport(YamlNode checkoutNode, YamlNode isolateNode)
+    {
+        ValidateStep(
+            checkoutNode,
+            CheckoutAction,
+            new Dictionary<string, string>(StringComparer.Ordinal)
+            {
+                ["repository"] = "MALIEV-Co-Ltd/Legacy.Maliev.CustomerService",
+                ["ref"] = "b12f18aa3c07f9839473f22b7eeb5a48221dd5f4",
+                ["fetch-depth"] = "1",
+                ["persist-credentials"] = "false",
+                ["submodules"] = "false",
+                ["lfs"] = "false",
+                ["path"] = ".ci-customer-history-v2",
+                ["sparse-checkout-cone-mode"] = "false",
+                ["sparse-checkout"] = "/Legacy.Maliev.CustomerService.Tests/Workflows/WorkflowContractTests.cs\n/docs/original-native-logging-source-cohort.json\n/docs/original-native-logging-source-cohort.md\n/.github/workflows/_build-and-test.yml\n/.github/workflows/customer-company-focused-proof.yml\n/.github/workflows/customer-default-page-focused-proof.yml\n/.github/workflows/customer-email-focused-proof.yml\n",
+            });
+
+        RequireScalarValue(RequireMapping(checkoutNode, "historical checkout"), "name", "Check out exact seven Customer legacy predecessor blobs");
+        var isolate = RequireMapping(isolateNode, "historical transport isolation");
+        if (isolate.Children.Count != 3)
+        {
+            throw new InvalidOperationException("Historical transport isolation must contain exactly name, shell, and run.");
+        }
+
+        RequireScalarValue(isolate, "name", "Validate and isolate the Customer history transport");
+        RequireScalarValue(isolate, "shell", "bash");
+        RequireScalarValue(isolate, "run", "python3 -B scripts/customer_history_v2_transport.py");
     }
 
     private static void ValidateOptionalContactBoundary(YamlNode node)
@@ -475,7 +518,7 @@ internal static partial class WorkflowContractValidator
 
     private static void ValidateOptionalContactPrelude(YamlSequenceNode steps)
     {
-        var sdk = RequireMapping(steps.Children[4], "focused SDK");
+        var sdk = RequireMapping(steps.Children[6], "focused SDK");
         var sdkKeys = new HashSet<string>(["name", "timeout-minutes", "uses", "with"], StringComparer.Ordinal);
         if (!sdk.Children.Keys.Select(RequireScalar).ToHashSet(StringComparer.Ordinal).SetEquals(sdkKeys))
         {
@@ -492,22 +535,22 @@ internal static partial class WorkflowContractValidator
         }
 
         RequireScalarValue(sdkInputs, "dotnet-version", "10.0.x");
-        ValidateOptionalContactRun(steps.Children[3], "Guard optional contact focused SDK setup", "2",
+        ValidateOptionalContactRun(steps.Children[5], "Guard optional contact focused SDK setup", "2",
             "set -euo pipefail\ntest ! -e runner-optional-contact-focused\nmkdir runner-optional-contact-focused\npython3 -B scripts/verify_customer_optional_contact_focus.py guard 2>&1 | tee runner-optional-contact-focused/controls-admission.log\n(ulimit -v 262144; timeout --signal=TERM --kill-after=5s 60s python3 -B scripts/test_customer_optional_contact_focus.py) 2>&1 | tee runner-optional-contact-focused/controls.log\npython3 -B scripts/verify_customer_optional_contact_focus.py guard 2>&1 | tee runner-optional-contact-focused/sdk-admission.log",
             new Dictionary<string, string>(StringComparer.Ordinal));
-        ValidateOptionalContactRun(steps.Children[5], "Restore optional contact focused baseline", "4",
+        ValidateOptionalContactRun(steps.Children[7], "Restore optional contact focused baseline", "4",
             "set -euo pipefail\nexport GITHUB_ACTIONS=false\npython3 -B scripts/verify_customer_optional_contact_focus.py guard 2>&1 | tee runner-optional-contact-focused/restore-admission.log\ntimeout --signal=TERM --kill-after=5s 180s dotnet restore Legacy.Maliev.CustomerService.slnx -p:UseLocalMalievDependencies=true 2>&1 | tee runner-optional-contact-focused/restore.log",
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
                 ["GITHUB_ACTIONS"] = "false",
             });
-        ValidateOptionalContactRun(steps.Children[6], "Build optional contact focused Release baseline", "4",
+        ValidateOptionalContactRun(steps.Children[8], "Build optional contact focused Release baseline", "4",
             "set -euo pipefail\nexport GITHUB_ACTIONS=false\npython3 -B scripts/verify_customer_optional_contact_focus.py guard 2>&1 | tee runner-optional-contact-focused/build-admission.log\ntimeout --signal=TERM --kill-after=5s 180s dotnet build Legacy.Maliev.CustomerService.slnx -p:UseLocalMalievDependencies=true -c Release --no-restore -warnaserror -p:UseSharedCompilation=false 2>&1 | tee runner-optional-contact-focused/build.log",
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
                 ["GITHUB_ACTIONS"] = "false",
             });
-        ValidateOptionalContactRun(steps.Children[8], "Run exact two optional contact comparison cases", "10",
+        ValidateOptionalContactRun(steps.Children[10], "Run exact two optional contact comparison cases", "10",
             "set -euo pipefail\nexport GITHUB_ACTIONS=false\npython3 -B scripts/verify_customer_optional_contact_focus.py guard 2>&1 | tee runner-optional-contact-focused/test-admission.log\npython3 -B scripts/verify_customer_optional_contact_focus.py begin\nset +e\ntimeout --signal=TERM --kill-after=5s 540s dotnet test Legacy.Maliev.CustomerService.slnx -p:UseLocalMalievDependencies=true -c Release --no-build --no-restore --filter \"FullyQualifiedName=Legacy.Maliev.CustomerService.Tests.Controllers.CustomerNameLiteralHttpTests.SourceOptionalContact_OrdinaryCreateAndUpdateComparePinnedReference\" --logger trx --results-directory runner-optional-contact-focused/results 2>&1 | tee runner-optional-contact-focused/test.log\nstatus=(\"${PIPESTATUS[@]}\")\nset -e\npython3 -B scripts/verify_customer_optional_contact_focus.py verify --test-exit \"${status[0]}\" --tee-exit \"${status[1]}\"\npython3 -B scripts/verify_customer_optional_contact_focus.py guard 2>&1 | tee runner-optional-contact-focused/full-admission.log",
             new Dictionary<string, string>(StringComparer.Ordinal)
             {

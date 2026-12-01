@@ -77,10 +77,25 @@ def guid(value):
     except ValueError: raise ValueError('Malformed GUID') from None
     need(parsed.int!=0 and str(parsed)==value,'Noncanonical or empty GUID')
     return value
+
+# Exact ordinal alias for one known VSTest transport difference. Never
+# normalize unrelated names, arbitrary surrogate pairs, or GUIDs.
+SUPPLEMENTARY_TRANSPORT_IDS = frozenset(('6d02b9b2-3a88-3192-bf23-c7023d19c530', '74581acc-2083-a9fd-51b1-7112ade375b2', '8074c34c-cc24-c83c-f0fc-f4d0ae06f938', 'bb75e372-e21c-c0e7-7852-3153e44a1e11', 'da79c673-dad4-6f23-9274-abc8e0102e28'))
+def match_observed_name(name, test_id, expected):
+    if test_id not in SUPPLEMENTARY_TRANSPORT_IDS or name == expected:
+        return name
+    upper, lower = r'\ud801\udc00', r'\ud801\udc28'
+    need(expected.count(upper) == expected.count(lower) == 1,
+         'Pinned supplementary transport spelling changed')
+    alternate = expected.replace(upper, chr(0x10400)).replace(lower, chr(0x10428))
+    return expected if name == alternate else name
+
 def validate_trx(raw,manifest):
     doc=E.fromstring(raw)
     expected=[(x['name'],guid(x['testId'])) for x in manifest['selected']]
     need(len(expected)==len(set(expected))==77 and len({x[1] for x in expected})==77,'Exact77 unique manifest identities')
+    expected_by_id={testId:name for name,testId in expected}
+    need(SUPPLEMENTARY_TRANSPORT_IDS <= expected_by_id.keys(),'Pinned supplementary IDs missing')
     results=doc.findall('t:Results/t:UnitTestResult',NS);defs=doc.findall('t:TestDefinitions/t:UnitTest',NS);entries=doc.findall('t:TestEntries/t:TestEntry',NS)
     need(len(results)==len(defs)==len(entries)==77,'Exact77 complete TRX joins')
     byId={guid(x.get('id')):x for x in defs};need(len(byId)==77,'Unique77 definition GUIDs')
@@ -89,7 +104,7 @@ def validate_trx(raw,manifest):
         testId=guid(row.get('testId'));executionId=guid(row.get('executionId'));need(testId in byId,'Unknown result testId')
         definition=byId[testId];executions=definition.findall('t:Execution',NS);need(len(executions)==1,'One definition execution required')
         definitionId=guid(executions[0].get('id'));need(definitionId==executionId and definition.get('name')==row.get('testName'),'Exact definition/result identity join')
-        need(row.get('outcome')=='Passed','Focused case not Passed');actual.append((row.get('testName'),testId));pairs.append((testId,executionId));executionIds.append(executionId);definitionExecs.append(definitionId)
+        need(row.get('outcome')=='Passed','Focused case not Passed');actual.append((match_observed_name(row.get('testName'),testId,expected_by_id[testId]),testId));pairs.append((testId,executionId));executionIds.append(executionId);definitionExecs.append(definitionId)
     entryPairs=[(guid(x.get('testId')),guid(x.get('executionId'))) for x in entries]
     need(len(set(executionIds))==len(set(definitionExecs))==len({x[1] for x in entryPairs})==77,'Globally unique77 execution GUIDs')
     need(collections.Counter(actual)==collections.Counter(expected),'Exact focused manifest name/testId multiset')

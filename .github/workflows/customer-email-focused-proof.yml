@@ -43,6 +43,28 @@ jobs:
           ref: 78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7
           path: .dependencies/Legacy.Maliev.CompatibilityContracts
           persist-credentials: false
+      - name: Check out exact seven Customer legacy predecessor blobs
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: MALIEV-Co-Ltd/Legacy.Maliev.CustomerService
+          ref: b12f18aa3c07f9839473f22b7eeb5a48221dd5f4
+          fetch-depth: 1
+          persist-credentials: false
+          submodules: false
+          lfs: false
+          path: .ci-customer-history-v2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /Legacy.Maliev.CustomerService.Tests/Workflows/WorkflowContractTests.cs
+            /docs/original-native-logging-source-cohort.json
+            /docs/original-native-logging-source-cohort.md
+            /.github/workflows/_build-and-test.yml
+            /.github/workflows/customer-company-focused-proof.yml
+            /.github/workflows/customer-default-page-focused-proof.yml
+            /.github/workflows/customer-email-focused-proof.yml
+      - name: Validate and isolate the Customer history transport
+        shell: bash
+        run: python3 -B scripts/customer_history_v2_transport.py
       - name: Set up existing SDK family
         uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68
         with:

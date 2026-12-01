@@ -350,6 +350,56 @@ ambiguity_PRE = {
 ambiguity_EXTRAS = ['scripts/customer_artifact_transport_profile.py', 'scripts/test_customer_artifact_transport_profile.py', 'scripts/test_customer_optional_contact_focus.py']
 
 
+redaction_POST = {'.github/workflows/_build-and-test.yml': (10601, '31627b37dc3fa7c24756b6b42b30badcd6c385d2f99a1bac4bb03f7578a0fb16'), '.github/workflows/customer-company-focused-proof.yml': (8706, '2219174a92d8c4da3986d68623e25228077f92a8e75b687a93eb308375d67ee9'), '.github/workflows/customer-default-page-focused-proof.yml': (6002, '1a961574500f34f060a13d3fb5953f57a64d63f57a74995832426ae109f009e1'), '.github/workflows/customer-email-focused-proof.yml': (4831, 'eba2aa528cf83b69d62d7ddcc4994a3dc29a98ec175ba3c16d0a0a256dd8fb77'), 'Legacy.Maliev.CustomerService.Tests/Workflows/WorkflowContractTests.cs': (51373, '4c20a545825c2fc1da7dd34060814df1bed9738e7d70a3375940791b84f47379'), 'docs/original-native-logging-source-cohort.json': (11184, '2213325da9cba36b25ec01c19d3df772ad2ab52ee101809d8b1da0b47cf9d64a'), 'docs/original-native-logging-source-cohort.md': (759, '71f0f0dbb386da9beddbcd155dc84ed32599b871d3a96ffd28d8877a62548020')}
+redaction_TRANSPORT = "scripts/customer_history_v2_transport.py"
+redaction_TRANSPORT_IDENTITY = (10868, '082a6c04e9659359bdd76b35e9345135bd865d09253d2410893bc942f18c56a6')
+
+redaction_FIELD = "redactionSuccessor"
+
+
+def redaction_original_controls(data):
+    # The v2 test fixture may materialize only the manifest-declared redaction inputs.
+    # Reject every other controls edit by inverting this exact hunk before the old hash check.
+    legacy_hook = b"            paths.update(row['path'] for row in manifest[profile.ambiguity_FIELD]['additionalInputs'])\n"
+    reviewed_hook = legacy_hook + (
+        b'            if profile.redaction_FIELD in manifest:\n'
+        b"                paths.update(row['path'] for row in manifest[profile.redaction_FIELD]['additionalInputs'])\n"
+        b'                historical = profile.ambiguity_old_manifests(REAL_ROOT, [path])[path]\n'
+        b"                paths.update(row['path'] for row in historical['codePins'])\n"
+        b"                paths.update(row['path'] for row in historical[profile.FIELD]['additionalInputs'])\n"
+        b"                paths.update(row['successor']['path'] for row in historical['documentationSuccessor']['reviewedChanges'])\n"
+    )
+    legacy_positive = b'            before = profile.authenticate_profile(REAL_ROOT, path, manifest)\n'
+    reviewed_positive = legacy_positive + b'            self.assertEqual(before, self.check(path))\n'
+    need(data.count(reviewed_hook) == 1 and data.count(reviewed_positive) == 1, 'Exact v2 fixture scopes required')
+    return data.replace(reviewed_hook, legacy_hook, 1).replace(reviewed_positive, legacy_positive, 1)
+
+
+def redaction_expected_metadata(root, before, after):
+    from customer_history_v2_transport import COMMIT, PINS, PREDECESSOR_DIGESTS
+    need(set(PINS) == set(PREDECESSOR_DIGESTS) == set(redaction_POST), 'Exact redaction roster required')
+    changes = []
+    for name in sorted(redaction_POST):
+        old = dict(path=name, bytes=PINS[name][1], sha256=PREDECESSOR_DIGESTS[name])
+        need(name in before and same(before[name], old), 'Exact predecessor pin required for redaction')
+        data = read(root, name)
+        expected = pin(name, data)
+        need((expected['bytes'], expected['sha256']) == redaction_POST[name], 'Exact redaction postimage required')
+        need(name in after and same(after[name], expected), 'Redaction postimage source pin differs')
+        changes.append(dict(path=name, predecessor=old, successor=expected))
+    data = read(root, redaction_TRANSPORT)
+    transport = pin(redaction_TRANSPORT, data)
+    need((transport['bytes'], transport['sha256']) == redaction_TRANSPORT_IDENTITY, 'Exact offline transport helper required')
+    return dict(schemaVersion=2, scope='customer-redaction-successor-v2', predecessorMain=COMMIT,
+                reviewedChanges=changes, additionalInputs=[transport])
+
+
+def redaction_predecessor_bytes(path):
+    from customer_history_v2_transport import read_predecessor
+    need(path in redaction_POST, 'Only the reviewed historical path is allowed')
+    return read_predecessor(path)
+
+
 def ambiguity_archived(root, path):
     size, digest = ambiguity_PRE[path]
     name = ambiguity_ROOT + Path(path).name + '.txt'
@@ -375,8 +425,15 @@ def ambiguity_expected_metadata(root, path, current, old):
     after = rows_by_path(current['codePins'])
     need(list(before) == list(after), 'Original source pin roster and order required')
     changes = []
+    redaction = redaction_FIELD in current
+    if redaction:
+        need(same(current[redaction_FIELD], redaction_expected_metadata(root, before, after)),
+             'Exact redaction successor metadata required')
     for name, previous in before.items():
         expected = previous
+        if redaction and name in redaction_POST:
+            # The separate v2 record above authenticates these exact seven replacements.
+            continue
         if name in ambiguity_POST:
             data = read(root, name)
             size, digest = ambiguity_POST[name]
@@ -386,7 +443,9 @@ def ambiguity_expected_metadata(root, path, current, old):
         elif name in ambiguity_MANIFESTS:
             need(name in PARENTS[path], 'Declared focused parent required')
             data = read(root, name)
-            ambiguity_validate_current(root, name, parse(data))
+            parent = parse(data)
+            need(not redaction or redaction_FIELD in parent, 'Redaction profile parent required')
+            ambiguity_validate_current(root, name, parent)
             expected = pin(name, data)
         need(same(after[name], expected), 'Unapproved current source or dependency pin')
         if not same(previous, expected):
@@ -398,7 +457,8 @@ def ambiguity_expected_metadata(root, path, current, old):
 
 
 @contextlib.contextmanager
-def ambiguity_predecessor_view(root, path):
+def ambiguity_predecessor_view(root, path, redaction=False):
+    required_profile = path
     files = set(ambiguity_PRE)
     required = {path}
     for selected in tuple(required):
@@ -414,7 +474,14 @@ def ambiguity_predecessor_view(root, path):
         target = Path(temp)
         need(target.resolve().parent == parent, 'Owned predecessor view required')
         for path in files:
-            data = ambiguity_archived(root, path) if path in ambiguity_PRE else read(root, path)
+            if path in ambiguity_PRE:
+                data = ambiguity_archived(root, path)
+            elif redaction and path in redaction_POST:
+                data = redaction_predecessor_bytes(path)
+                expected = next(row for row in old[required_profile]['codePins'] if row['path'] == path)
+                need(same(pin(path, data), expected), 'Historical redaction path must match the frozen profile')
+            else:
+                data = read(root, path)
             destination = target / path
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_bytes(data)
@@ -426,12 +493,14 @@ def ambiguity_validate_current(root, path, manifest):
     actual = parse(read(root, path))
     need(manifest == actual and same(manifest, actual), 'Exact current manifest required')
     old = ambiguity_old_manifests(root, [path])[path]
-    need(same({k: v for k, v in manifest.items() if k not in ('codePins', ambiguity_FIELD)},
+    need(same({k: v for k, v in manifest.items() if k not in ('codePins', ambiguity_FIELD, redaction_FIELD)},
                                   {k: v for k, v in old.items() if k != 'codePins'}), 'Prior profile and policy fields must remain exact')
     for name in ambiguity_PRE:
         ambiguity_archived(root, name)
     for name, (size, digest) in ambiguity_POST.items():
         data = read(root, name)
+        if name == CONTROLS and redaction_FIELD in manifest:
+            data = redaction_original_controls(data)
         need(len(data) == size and hashlib.sha256(data).hexdigest() == digest, 'Exact reviewed current postimage required')
     need(same(manifest.get(ambiguity_FIELD), ambiguity_expected_metadata(root, path, manifest, old)), 'Exact ambiguity successor metadata required')
     for row in manifest['codePins']:
@@ -442,7 +511,7 @@ def ambiguity_validate_current(root, path, manifest):
 def ambiguity_authenticate(root, path, manifest):
     ambiguity_validate_current(root, path, manifest)
     module = ambiguity_old_module(root)
-    with ambiguity_predecessor_view(root, path) as (previous_root, old):
+    with ambiguity_predecessor_view(root, path, redaction_FIELD in manifest) as (previous_root, old):
         return module.authenticate_profile(previous_root, path, old[path])
 
 
@@ -450,6 +519,125 @@ def ambiguity_authenticate(root, path, manifest):
 def ambiguity_historical_view(root, path, manifest):
     ambiguity_validate_current(root, path, manifest)
     module = ambiguity_old_module(root)
-    with ambiguity_predecessor_view(root, path) as (previous_root, old):
+    with ambiguity_predecessor_view(root, path, redaction_FIELD in manifest) as (previous_root, old):
         with module.historical_view(previous_root, path, old[path]) as result:
             yield result
+
+
+# Unicode result display transport. Only the exact VSTest wire aliases change.
+_unicode_suffix_marker = b"\n\n# Unicode result display transport. Only the exact VSTest wire aliases change.\n"
+_unicode_label = 'unicodeDisplayTransportSuccessor'
+_unicode_helper_sha = 'd7878977c97706d2e3c6dbc82ad376878f94a1df509d2dc226e0637d0d8111bc'
+_unicode_parser = 'scripts/verify_customer_email_focused.py'
+_unicode_workflow = '.github/workflows/customer-email-focused-proof.yml'
+_unicode_legacy = {
+    'email': '05d072731213ea5047aa221d8ce695bb316e8f34343cdeb479b311af3882e1f4',
+    'default-page': 'c2984e95151d80bdb3be77e06fbd0cdcf5978e095c830ce24953ffe55a3b079b',
+    'company': 'e30b5d65227258e7479a7efa22625b5c28dfe8fdaac23b9b9c75dd22608f3072',
+    'address': '19b66887511174cff4cd5e277c9460e508563e7a1c55af3b9b76e7a46d60bf4b',
+}
+_unicode_profiles = {f'scripts/customer-{name}-focused-manifest.json': (name, sha)
+                     for name, sha in _unicode_legacy.items()}
+
+
+def _unicode_digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def _unicode_prior_parser(current):
+    need(_unicode_digest(current) == '64766c1aae60502a7131a88f9abf5242e2fef147404a6365cbe22b490cf24c88', 'Exact scoped Unicode parser required')
+    literal = b"actual.append((match_observed_name(row.get('testName'),testId,expected_by_id[testId]),testId))"
+    prior = b"actual.append((row.get('testName'),testId))"
+    identity_table = (b"    expected_by_id={testId:name for name,testId in expected}\n"
+                      b"    need(SUPPLEMENTARY_TRANSPORT_IDS <= expected_by_id.keys(),'Pinned supplementary IDs missing')\n")
+    start = current.find(b'\n# Exact ordinal alias for one known VSTest transport difference.')
+    end = current.find(b'\ndef validate_trx(', start)
+    need(0 <= start < end and current.count(literal) == current.count(identity_table) == 1,
+         'Exact Unicode parser preimage anchors required')
+    result = (current[:start] + current[end+1:]).replace(literal, prior).replace(identity_table, b'')
+    need(_unicode_digest(result) == 'b8b74d94c5f866d8100c65fd60b5210be812906301d6967b2c77592f86341bd2', 'Exact prior parser preimage required')
+    return result
+
+
+def _unicode_profiles_and_preimages(root, old_parser, new_parser, workflow):
+    need(_unicode_digest(workflow) == 'eba2aa528cf83b69d62d7ddcc4994a3dc29a98ec175ba3c16d0a0a256dd8fb77', 'Canonical focused workflow remains exact')
+    original = {}
+    actual = {}
+    for path, (name, prior_sha) in _unicode_profiles.items():
+        current = read(root, path)
+        data = parse(current)
+        need(current == (json.dumps(data, ensure_ascii=name != 'email', indent=2) + '\n').encode(),
+             'Canonical Unicode successor manifest bytes required')
+        stage = data.pop(_unicode_label, None)
+        epoch_paths = {_unicode_parser, *PARENTS[path]}
+        need(type(stage) is dict and type(stage.get('reviewedChanges')) is list
+             and len(stage['reviewedChanges']) == len(epoch_paths), 'Exact Unicode transition records required')
+        rows = {pair['current']['path']: pair for pair in stage['reviewedChanges']}
+        need(set(rows) == epoch_paths, 'Only the email parser and declared parents may change')
+        for row_index, row in enumerate(data['codePins']):
+            bound = row['path']
+            if bound not in rows:
+                continue
+            pair = rows.pop(bound)
+            previous, successor = (old_parser, new_parser) if bound == _unicode_parser else (original[bound], actual[bound])
+            need(same(pair, {'predecessor': pin(bound, previous), 'current': pin(bound, successor)}) and
+                 same(row, pair['current']), 'Exact predecessor and successor pins required')
+            data['codePins'][row_index] = pair['predecessor']
+        need(not rows, 'Unicode transition pin missing')
+        prior = (json.dumps(data, ensure_ascii=name != 'email', indent=2) + '\n').encode()
+        need(_unicode_digest(prior) == prior_sha, 'All original source and authority fields must remain exact')
+        expected = {'schemaVersion': 3, 'scope': 'exact-five-Unicode-result-names',
+                    'predecessorManifest': pin(path, prior), 'canonicalWorkflow': pin(_unicode_workflow, workflow),
+                    'reviewedChanges': [
+                        {'predecessor': row, 'current': pin(row['path'], new_parser if row['path'] == _unicode_parser else actual[row['path']])}
+                        for row in data['codePins'] if row['path'] in epoch_paths]}
+        need(same(stage, expected), 'Exact reviewed Unicode metadata required')
+        original[path], actual[path] = prior, current
+    return original, actual
+
+
+def _unicode_original_validator(root, path, manifest):
+    need(path in _unicode_profiles and same(manifest, parse(read(root, path))),
+         'Known current profile and actual bytes required')
+    root = Path(root).resolve()
+    helper = read(root, HELPER)
+    need(helper == Path(__file__).read_bytes() and helper.count(_unicode_suffix_marker) == 1,
+         'Exact active transport helper is required')
+    prior_helper = helper.split(_unicode_suffix_marker, 1)[0]
+    need(_unicode_digest(prior_helper) == _unicode_helper_sha, 'Exact original helper preimage required')
+    parser = read(root, _unicode_parser)
+    prior_parser = _unicode_prior_parser(parser)
+    profiles, _ = _unicode_profiles_and_preimages(root, prior_parser, parser, read(root, _unicode_workflow))
+    overrides = {**profiles, _unicode_parser: prior_parser, HELPER: prior_helper}
+    spec = importlib.util.spec_from_loader('frozen_customer_unicode_transport', loader=None)
+    module = importlib.util.module_from_spec(spec)
+    exec(compile(prior_helper, '<customer-original-focused-transport>', 'exec'), module.__dict__)
+    original_read = module.read
+    def read_with_exact_prior_inputs(source, source_path):
+        if Path(source).resolve() == root and source_path in overrides:
+            return overrides[source_path]
+        return original_read(source, source_path)
+    module.read = read_with_exact_prior_inputs
+    return module, module.parse(profiles[path])
+
+
+_before_unicode_authenticate_profile = authenticate_profile
+_before_unicode_historical_view = historical_view
+
+
+def authenticate_profile(root, manifest_path, manifest, _stack=()):
+    if type(manifest) is dict and _unicode_label in manifest:
+        module, prior = _unicode_original_validator(root, manifest_path, manifest)
+        return module.authenticate_profile(root, manifest_path, prior)
+    return _before_unicode_authenticate_profile(root, manifest_path, manifest, _stack)
+
+
+@contextlib.contextmanager
+def historical_view(root, manifest_path, manifest):
+    if type(manifest) is dict and _unicode_label in manifest:
+        module, prior = _unicode_original_validator(root, manifest_path, manifest)
+        with module.historical_view(root, manifest_path, prior) as view:
+            yield view
+    else:
+        with _before_unicode_historical_view(root, manifest_path, manifest) as view:
+            yield view
