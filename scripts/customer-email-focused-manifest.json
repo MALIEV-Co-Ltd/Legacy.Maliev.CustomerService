@@ -1303,8 +1303,8 @@
     },
     {
       "path": "scripts/verify_customer_email_focused.py",
-      "bytes": 9688,
-      "sha256": "b8b74d94c5f866d8100c65fd60b5210be812906301d6967b2c77592f86341bd2"
+      "bytes": 10728,
+      "sha256": "64766c1aae60502a7131a88f9abf5242e2fef147404a6365cbe22b490cf24c88"
     },
     {
       "path": "tooling/CustomerStartupPhaseProbe/CustomerStartupPhaseProbe.csproj",
@@ -4835,6 +4835,34 @@
         "path": "scripts/customer_history_v2_transport.py",
         "bytes": 10868,
         "sha256": "082a6c04e9659359bdd76b35e9345135bd865d09253d2410893bc942f18c56a6"
+      }
+    ]
+  },
+  "unicodeDisplayTransportSuccessor": {
+    "schemaVersion": 3,
+    "scope": "exact-five-Unicode-result-names",
+    "predecessorManifest": {
+      "path": "scripts/customer-email-focused-manifest.json",
+      "bytes": 222916,
+      "sha256": "05d072731213ea5047aa221d8ce695bb316e8f34343cdeb479b311af3882e1f4"
+    },
+    "canonicalWorkflow": {
+      "path": ".github/workflows/customer-email-focused-proof.yml",
+      "bytes": 4831,
+      "sha256": "eba2aa528cf83b69d62d7ddcc4994a3dc29a98ec175ba3c16d0a0a256dd8fb77"
+    },
+    "reviewedChanges": [
+      {
+        "predecessor": {
+          "path": "scripts/verify_customer_email_focused.py",
+          "bytes": 9688,
+          "sha256": "b8b74d94c5f866d8100c65fd60b5210be812906301d6967b2c77592f86341bd2"
+        },
+        "current": {
+          "path": "scripts/verify_customer_email_focused.py",
+          "bytes": 10728,
+          "sha256": "64766c1aae60502a7131a88f9abf5242e2fef147404a6365cbe22b490cf24c88"
+        }
       }
     ]
   }

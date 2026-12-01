@@ -1133,8 +1133,8 @@
     },
     {
       "path": "scripts/verify_customer_email_focused.py",
-      "bytes": 9688,
-      "sha256": "b8b74d94c5f866d8100c65fd60b5210be812906301d6967b2c77592f86341bd2"
+      "bytes": 10728,
+      "sha256": "64766c1aae60502a7131a88f9abf5242e2fef147404a6365cbe22b490cf24c88"
     },
     {
       "path": "tooling/CustomerStartupPhaseProbe/CustomerStartupPhaseProbe.csproj",
@@ -1533,13 +1533,13 @@
     },
     {
       "path": "scripts/customer-default-page-focused-manifest.json",
-      "bytes": 203084,
-      "sha256": "c2984e95151d80bdb3be77e06fbd0cdcf5978e095c830ce24953ffe55a3b079b"
+      "bytes": 204082,
+      "sha256": "02e127329b71ab34e9880c6e96b3a55e334bb12335be2d18669de8505b5d45ca"
     },
     {
       "path": "scripts/customer-email-focused-manifest.json",
-      "bytes": 222916,
-      "sha256": "05d072731213ea5047aa221d8ce695bb316e8f34343cdeb479b311af3882e1f4"
+      "bytes": 223907,
+      "sha256": "759c24ea7da8697dd8b74d25db4ce95fa461b14e286ba47cb7c907b511489cab"
     },
     {
       "path": "Legacy.Maliev.CustomerService.Api/OrdinaryCompanyMvcJsonMetadata.cs",
@@ -5263,6 +5263,58 @@
         "path": "scripts/customer_history_v2_transport.py",
         "bytes": 10868,
         "sha256": "082a6c04e9659359bdd76b35e9345135bd865d09253d2410893bc942f18c56a6"
+      }
+    ]
+  },
+  "unicodeDisplayTransportSuccessor": {
+    "schemaVersion": 3,
+    "scope": "exact-five-Unicode-result-names",
+    "predecessorManifest": {
+      "path": "scripts/customer-company-focused-manifest.json",
+      "bytes": 238079,
+      "sha256": "e30b5d65227258e7479a7efa22625b5c28dfe8fdaac23b9b9c75dd22608f3072"
+    },
+    "canonicalWorkflow": {
+      "path": ".github/workflows/customer-email-focused-proof.yml",
+      "bytes": 4831,
+      "sha256": "eba2aa528cf83b69d62d7ddcc4994a3dc29a98ec175ba3c16d0a0a256dd8fb77"
+    },
+    "reviewedChanges": [
+      {
+        "predecessor": {
+          "path": "scripts/verify_customer_email_focused.py",
+          "bytes": 9688,
+          "sha256": "b8b74d94c5f866d8100c65fd60b5210be812906301d6967b2c77592f86341bd2"
+        },
+        "current": {
+          "path": "scripts/verify_customer_email_focused.py",
+          "bytes": 10728,
+          "sha256": "64766c1aae60502a7131a88f9abf5242e2fef147404a6365cbe22b490cf24c88"
+        }
+      },
+      {
+        "predecessor": {
+          "path": "scripts/customer-default-page-focused-manifest.json",
+          "bytes": 203084,
+          "sha256": "c2984e95151d80bdb3be77e06fbd0cdcf5978e095c830ce24953ffe55a3b079b"
+        },
+        "current": {
+          "path": "scripts/customer-default-page-focused-manifest.json",
+          "bytes": 204082,
+          "sha256": "02e127329b71ab34e9880c6e96b3a55e334bb12335be2d18669de8505b5d45ca"
+        }
+      },
+      {
+        "predecessor": {
+          "path": "scripts/customer-email-focused-manifest.json",
+          "bytes": 222916,
+          "sha256": "05d072731213ea5047aa221d8ce695bb316e8f34343cdeb479b311af3882e1f4"
+        },
+        "current": {
+          "path": "scripts/customer-email-focused-manifest.json",
+          "bytes": 223907,
+          "sha256": "759c24ea7da8697dd8b74d25db4ce95fa461b14e286ba47cb7c907b511489cab"
+        }
       }
     ]
   }
