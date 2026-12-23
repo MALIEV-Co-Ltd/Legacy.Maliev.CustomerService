@@ -1116,8 +1116,8 @@
   },
   {
     "path": ".github/workflows/customer-email-focused-proof.yml",
-    "bytes": 3916,
-    "sha256": "b2910f84250e7cabcf4179c4714bdb029f41d8ec0fefc2b25d53dcf64daba9f1"
+    "bytes": 4055,
+    "sha256": "872bd2b6df350a6842a0a7dc98fab75a0fdbe00d75f95b88926eb601252a9606"
   },
   {
     "path": ".github/workflows/customer-source-intake.yml",
@@ -1946,8 +1946,8 @@
   },
   {
     "path": "docs/customer-net11-migration-review.md",
-    "bytes": 2875,
-    "sha256": "47fa515fbe30b1676b4a012c0f11aba22ae6f1131818735b0507d511d9dbaf39"
+    "bytes": 3896,
+    "sha256": "49da25cfdba65cb787078eed5fd2f006f95db2e5acda902af19bc7636f9b9142"
   },
   {
     "path": "docs/customer-omitted-size-source-20261011.md",
@@ -2365,6 +2365,11 @@
     "sha256": "9420b87ad2169203927ecf6ae4f940cd89a80c6b7b9dc96c4d6fa0cd084b2f9a"
   },
   {
+    "path": "scripts/test_customer_email_net11_display.py",
+    "bytes": 4083,
+    "sha256": "5b782cc82cb45809d1777e391300b85c884dc9a002ec062bae7d840e1dcc9090"
+  },
+  {
     "path": "scripts/test_customer_net11_successor.py",
     "bytes": 6375,
     "sha256": "4ac469532d772b06d86f6c3a9e2ac3d39d8c325b1892b1bd8efece2b35143507"
@@ -2416,8 +2421,8 @@
   },
   {
     "path": "scripts/verify_customer_email_focused.py",
-    "bytes": 9683,
-    "sha256": "0f923ebcc430dbf926d27f7fec1658634d87b300d483b28dbeca9c7bcb19bc5b"
+    "bytes": 14073,
+    "sha256": "89b1f4eeca86dca2cc8f28357ba2aa9eb326e673744b9cc98a9540ea1008240e"
   },
   {
     "path": "scripts/verify_customer_optional_contact_boundary_focus.py",

@@ -40,3 +40,18 @@ test-only YamlDotNet dependency to 18.1.2, the first patched version specified i
 [GHSA-r5w3-c3gf-w53h](https://github.com/advisories/GHSA-r5w3-c3gf-w53h); no warnings
 were suppressed or guards relaxed. All five require fresh native CI on the resulting
 exact candidate. The predecessor archive/index remain byte-identical.
+
+## Exact email result display evidence (head 939395d)
+
+Email workflow run 51229209168 tested all 77 cases successfully with SDK11; the
+historical display-name gate then refused five cases. Original artifact 17618718550
+SHA-256 `4757c52b11a548b445c4119ab0892a8d5565a51a612add49cfe3e33dcf0a782f`,
+TRX SHA-256 `fa3f517a0275b2e6915058b740ec19b7634db21044669991e825175dbf385d4e`.
+All 77 original GUIDs exactly match, 72 labels match byte-for-byte; the remaining
+five display the same two Deseret Unicode scalars literally rather than as escaped
+UTF-16 surrogate pairs. Admit only the observed five exact old/new label tuples,
+keyed to their original unchanged GUID. The historical selected roster and old
+manifests are unmodified. The successor also requires exact compiled class, method,
+and Release/net11.0 Customer test DLL for all 77 cases. All outcome, count and
+execution joins remain mandatory. Fresh native CI on the changed candidate is
+required; the observed run's 77 passes do not make the new head a native pass.

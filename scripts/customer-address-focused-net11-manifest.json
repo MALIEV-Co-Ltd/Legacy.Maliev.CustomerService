@@ -592,8 +592,8 @@
     },
     {
       "path": ".github/workflows/customer-email-focused-proof.yml",
-      "bytes": 3916,
-      "sha256": "b2910f84250e7cabcf4179c4714bdb029f41d8ec0fefc2b25d53dcf64daba9f1"
+      "bytes": 4055,
+      "sha256": "872bd2b6df350a6842a0a7dc98fab75a0fdbe00d75f95b88926eb601252a9606"
     },
     {
       "path": ".github/workflows/customer-source-intake.yml",
@@ -1627,8 +1627,8 @@
     },
     {
       "path": "scripts/verify_customer_email_focused.py",
-      "bytes": 9683,
-      "sha256": "0f923ebcc430dbf926d27f7fec1658634d87b300d483b28dbeca9c7bcb19bc5b"
+      "bytes": 14073,
+      "sha256": "89b1f4eeca86dca2cc8f28357ba2aa9eb326e673744b9cc98a9540ea1008240e"
     },
     {
       "path": "tooling/CustomerStartupPhaseProbe/CustomerStartupPhaseProbe.csproj",
@@ -2124,7 +2124,7 @@
     "compatibilityContracts": "78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7",
     "predecessorArchiveSha256": "96274d7cf818f004bfeed4aae27ad1ecb20336d0d6d19af40e57b8a669308e82",
     "predecessorIndexSha256": "6452800d5ac9540322d4fe8580a2c701893d2386851e2320d79e9e0a687c2465",
-    "reviewedCurrentInputsSha256": "7666b3bce3c1abb99dc1d9131192ba221e9a0c553462aadb2bb24cb2f6ac5d39",
+    "reviewedCurrentInputsSha256": "f25e419be19f80ecae0fa68a37f270e3499a0f22e318ccbf76f432083a986065",
     "predecessorManifestSha256": "4dc2a49d09f976ddaaf5b7ddd0746f3197a8a097cbbe88008e8e391f40094074"
   }
 }

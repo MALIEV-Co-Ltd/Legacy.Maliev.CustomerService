@@ -12,6 +12,7 @@ on:
       - 'scripts/customer-email-focused-manifest.json'
       - 'scripts/verify_customer_email_focused.py'
       - 'scripts/test_customer_email_focused_validator.py'
+      - 'scripts/test_customer_email_net11_display.py'
 
 permissions:
   contents: read
@@ -52,7 +53,9 @@ jobs:
         with:
           dotnet-version: 11.0.x
       - name: Run pure focused evidence parser controls
-        run: python3 -B scripts/test_customer_email_focused_validator.py
+        run: |
+          python3 -B scripts/test_customer_email_focused_validator.py
+          python3 -B scripts/test_customer_email_net11_display.py
       - name: Admitted focused restore
         shell: bash
         run: |
@@ -75,7 +78,7 @@ jobs:
           export GITHUB_ACTIONS=false
           mkdir -p runner-focused
           python3 -B scripts/verify_customer_email_focused.py guard 2>&1 | tee runner-focused/test-admission.log
-          filter=$(python3 -c 'import json;print(json.load(open("scripts/customer-email-focused-manifest.json"))["filter"])')
+          filter=$(python3 -c 'import json;print(json.load(open("scripts/customer-email-focused-net11-manifest.json"))["filter"])')
           timeout --signal=TERM --kill-after=5s 600s dotnet test Legacy.Maliev.CustomerService.slnx -c Release --no-build --no-restore --filter "$filter" --logger trx --results-directory runner-focused
           python3 -B scripts/verify_customer_email_focused.py verify
       - name: Preserve original focused evidence
