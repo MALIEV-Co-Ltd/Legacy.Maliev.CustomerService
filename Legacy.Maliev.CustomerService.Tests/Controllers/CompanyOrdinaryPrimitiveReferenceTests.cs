@@ -36,7 +36,7 @@ public sealed class CompanyOrdinaryPrimitiveReferenceTests(ITestOutputHelper out
                     Assert.True(reader.Read());
                     Assert.Equal(reference.Name, new OrdinaryCompanyNameJsonConverter().Read(ref reader, typeof(string), new JsonSerializerOptions()));
                     Assert.Equal(ordinary.Name.Length <= 256, CompanyNameLengthAttribute.IsStorable(ordinary.Name));
-                    output.WriteLine(System.Text.Json.JsonSerializer.Serialize(new { Culture = culture, Lexeme = raw, Name = ordinary.Name, Reference = "Newtonsoft.Json [13.0.3] on net10; not original runtime" }));
+                    output.WriteLine(System.Text.Json.JsonSerializer.Serialize(new { Culture = culture, Lexeme = raw, Name = ordinary.Name, Reference = "Newtonsoft.Json [13.0.3] on net11; not original runtime" }));
                 }
                 foreach (var raw in new[] { "{}", "[]" })
                 {

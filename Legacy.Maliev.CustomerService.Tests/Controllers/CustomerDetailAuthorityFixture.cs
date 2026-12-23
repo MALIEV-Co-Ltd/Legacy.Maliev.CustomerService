@@ -1,4 +1,5 @@
 using System.IdentityModel.Tokens.Jwt;
+using System.Net;
 using System.Net.Http.Headers;
 using System.Security.Claims;
 using System.Security.Cryptography;
@@ -101,8 +102,9 @@ public sealed class CustomerDetailAuthorityFixture : IAsyncLifetime
     /// <param name="restricted">Whether the host connects as the fixture Redis user whose removal permissions can be revoked.</param>
     /// <param name="barrier">The optional save interceptor that blocks persistence until request cancellation is observed.</param>
     /// <param name="interceptor">An additional optional EF interceptor installed on the host database context.</param>
+    /// <param name="useKestrel">Whether to bind a real dynamic loopback Kestrel listener for raw HTTP transport proof.</param>
     /// <returns>The configured production WebApplicationFactory, owned and disposed by the caller.</returns>
-    public WebApplicationFactory<Program> Start(bool restricted = false, CustomerDetailSaveBarrier? barrier = null, IInterceptor? interceptor = null)
+    public WebApplicationFactory<Program> Start(bool restricted = false, CustomerDetailSaveBarrier? barrier = null, IInterceptor? interceptor = null, bool useKestrel = false)
     {
         var host = new WebApplicationFactory<Program>().WithWebHostBuilder(builder =>
         {
@@ -123,6 +125,7 @@ public sealed class CustomerDetailAuthorityFixture : IAsyncLifetime
             if (interceptor is not null) builder.ConfigureServices(services =>
                 services.ConfigureDbContext<CustomerDbContext>(options => options.AddInterceptors(interceptor)));
         });
+        if (useKestrel) host.UseKestrel(options => options.Listen(IPAddress.Loopback, 0));
         Assert.Equal("Production", host.Services.GetRequiredService<IWebHostEnvironment>().EnvironmentName);
         return host;
     }

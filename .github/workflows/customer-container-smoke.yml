@@ -1,0 +1,91 @@
+name: Customer container startup proof
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: customer-container-smoke-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  container-smoke:
+    name: Customer actual Dockerfile startup / no publication
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      SOURCE_HEAD: ${{ github.event.pull_request.head.sha }}
+      DEFAULTS_REF: f938b4b6cb9976ea94fb190f753f77dc84948b56
+      CONTRACTS_REF: 78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7
+    steps:
+      - name: Check out exact event source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Check out frozen Defaults
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: MALIEV-Co-Ltd/Legacy.Maliev.ServiceDefaults
+          ref: ${{ env.DEFAULTS_REF }}
+          path: .dependencies/Legacy.Maliev.ServiceDefaults
+          persist-credentials: false
+      - name: Check out frozen Contracts
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: MALIEV-Co-Ltd/Legacy.Maliev.CompatibilityContracts
+          ref: ${{ env.CONTRACTS_REF }}
+          path: .dependencies/Legacy.Maliev.CompatibilityContracts
+          persist-credentials: false
+      - name: Verify exact source, dependency and official base-image pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_HEAD" =~ ^[0-9a-f]{40}$ ]]
+          test "$(git rev-parse HEAD)" = "$SOURCE_HEAD"
+          test "$(git -C .dependencies/Legacy.Maliev.ServiceDefaults rev-parse HEAD)" = "$DEFAULTS_REF"
+          test "$(git -C .dependencies/Legacy.Maliev.CompatibilityContracts rev-parse HEAD)" = "$CONTRACTS_REF"
+          grep -Fqx "      legacy-service-defaults-ref: $DEFAULTS_REF" .github/workflows/publish-image.yml
+          grep -Fqx "      compatibility-contracts-ref: $CONTRACTS_REF" .github/workflows/publish-image.yml
+          grep -Fqx "          ref: $DEFAULTS_REF" .github/workflows/_build-and-test.yml
+          grep -Fqx "          ref: $CONTRACTS_REF" .github/workflows/_build-and-test.yml
+          grep -Fqx 'FROM mcr.microsoft.com/dotnet/sdk:11.0.101@sha256:d50f6bd1a60bcc7a16eb0ea542e5663a7ddba5308a35f106c53e5c4465873831 AS build' Legacy.Maliev.CustomerService.Api/Dockerfile
+          grep -Fqx 'FROM mcr.microsoft.com/dotnet/aspnet:11.0.1@sha256:7307feb1b08419ff3d001b9f0280fbc090f5ec31f8de3caddac5b460e9e284a9 AS runtime' Legacy.Maliev.CustomerService.Api/Dockerfile
+          python3 -B scripts/verify_customer_address_focus.py guard
+          python3 -B tooling/CustomerDockerSmokeFixture/test_verify_responses.py
+      - name: Set up exact SDK11 disposable seed fixture
+        uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68
+        with:
+          dotnet-version: '11.0.101'
+      - name: Build actual Dockerfile and start with isolated synthetic dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(dotnet --version)" = 11.0.101
+          mkdir runner-customer-container
+          image="customer-smoke:$SOURCE_HEAD"
+          fixture_dir="$(mktemp -d)"
+          chmod 0755 "$fixture_dir"
+          trap 'rm -rf -- "$fixture_dir"; docker image rm "$image" >/dev/null 2>&1 || true' EXIT
+          python3 -B scripts/verify_customer_address_focus.py guard
+          docker build --pull --file Legacy.Maliev.CustomerService.Api/Dockerfile --tag "$image" .
+          id="$(docker image inspect --format '{{.Id}}' "$image")"
+          runtimes="$(docker run --rm --network none --cap-drop ALL --security-opt no-new-privileges --entrypoint dotnet "$id" --list-runtimes)"
+          grep -Eq '^Microsoft\.AspNetCore\.App 11\.0\.1 ' <<< "$runtimes"
+          grep -Eq '^Microsoft\.NETCore\.App 11\.0\.1 ' <<< "$runtimes"
+          export GITHUB_ACTIONS=false
+          dotnet publish tooling/CustomerDockerSmokeFixture/CustomerDockerSmokeFixture.csproj \
+            --configuration Release --output "$fixture_dir" --self-contained false \
+            -p:UseAppHost=false -p:MalievWorkspaceRoot="$PWD/.dependencies" -warnaserror
+          bash tooling/CustomerDockerSmokeFixture/run_container_smoke.sh "$id" "$fixture_dir/CustomerDockerSmokeFixture.dll" "$PWD/runner-customer-container/proof.json"
+      - name: Preserve safe startup proof
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: customer-container-smoke-${{ github.event.pull_request.head.sha }}
+          path: runner-customer-container/proof.json
+          if-no-files-found: warn
+          retention-days: 7

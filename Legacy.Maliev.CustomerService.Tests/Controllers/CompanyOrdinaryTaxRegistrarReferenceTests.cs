@@ -73,7 +73,7 @@ public sealed class CompanyOrdinaryTaxRegistrarReferenceTests(ITestOutputHelper 
                             Segmented = segmented,
                             TaxNumber = newValue.TaxNumber,
                             Registrar = newValue.Registrar,
-                            Reference = "Newtonsoft.Json [13.0.3] on net10; original historical net8 runtime UNPROVEN",
+                            Reference = "Newtonsoft.Json [13.0.3] on net11; original historical net8 runtime UNPROVEN",
                         }));
                     }
                 }

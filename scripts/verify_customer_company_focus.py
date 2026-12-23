@@ -11,7 +11,7 @@ from pathlib import Path
 import verify_customer_email_focused as shared
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / 'scripts/customer-company-focused-manifest.json'
+MANIFEST = ROOT / 'scripts/customer-company-focused-net11-manifest.json'
 FOLDER = ROOT / 'runner-default-focused'
 NS = shared.NS
 need = shared.need
@@ -61,7 +61,7 @@ def validate(raw, selected):
         need(method is not None and method.get('className') == expected_class, 'Exact compiled Company class')
         need(method.get('name') == expected_method, 'Exact compiled Company method')
         code_base = method.get('codeBase', '').replace('\\', '/')
-        need(code_base.endswith('/bin/Release/net10.0/Legacy.Maliev.CustomerService.Tests.dll'), 'Exact Release/net10.0 Customer test DLL')
+        need(code_base.endswith('/bin/Release/net11.0/Legacy.Maliev.CustomerService.Tests.dll'), 'Exact Release/net11.0 Customer test DLL')
         pairs.append((test_id, execution_id))
         identities.append((name, test_id))
     entry_pairs = [(shared.guid(row.get('testId')), shared.guid(row.get('executionId'))) for row in entries]

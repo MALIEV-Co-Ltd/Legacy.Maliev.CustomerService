@@ -9,7 +9,7 @@ from pathlib import Path
 import verify_customer_email_focused as shared
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / 'scripts/customer-address-focused-manifest.json'
+MANIFEST = ROOT / 'scripts/customer-address-focused-net11-manifest.json'
 URI = shared.NS['t']
 need = shared.need
 AUTHORED_NAMES = ['Legacy.Maliev.CustomerService.Tests.Controllers.CustomerAddressLiteralLineHttpTests.OrdinaryOptionalFields_PreservePrimitiveLexemesAndMatchReferenceStrings(route: "create")', 'Legacy.Maliev.CustomerService.Tests.Controllers.CustomerAddressLiteralLineHttpTests.OrdinaryOptionalFields_PreservePrimitiveLexemesAndMatchReferenceStrings(route: "update")', 'Legacy.Maliev.CustomerService.Tests.Controllers.CustomerAddressLiteralLineHttpTests.OrdinaryOptionalFields_RefusalsAndStringBoundariesPreserveGraphAndCaches(route: "create")', 'Legacy.Maliev.CustomerService.Tests.Controllers.CustomerAddressLiteralLineHttpTests.OrdinaryOptionalFields_RefusalsAndStringBoundariesPreserveGraphAndCaches(route: "update")', 'Legacy.Maliev.CustomerService.Tests.Controllers.OrdinaryAddressPrimitiveMetadataTests.OrdinaryDefaultSlots_PreserveOwnedConvertersScopedPolicyNullsAndWrites']

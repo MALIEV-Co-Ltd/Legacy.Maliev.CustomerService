@@ -1,0 +1,95 @@
+name: Customer literal search transport proof
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/customer-net11-literal-search-proof.yml'
+      - 'scripts/customer-net11-*'
+      - 'scripts/customer_net11_successor.py'
+      - 'Legacy.Maliev.CustomerService.Tests/Controllers/CustomerSignificantSearchHttpTests.cs'
+      - 'Legacy.Maliev.CustomerService.Tests/Controllers/CustomerDetailAuthorityFixture.cs'
+      - 'Legacy.Maliev.CustomerService.Data/CustomerRepository.cs'
+      - 'Legacy.Maliev.CustomerService.Api/Controllers/CustomersController.cs'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: customer-net11-literal-search-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  focused:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MalievWorkspaceRoot: ${{ github.workspace }}/.dependencies
+      MSBUILDDISABLENODEREUSE: '1'
+      DOTNET_CLI_USE_MSBUILD_SERVER: '0'
+      UseSharedCompilation: 'false'
+    steps:
+      - name: Check out exact Customer PR tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check out frozen Defaults
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: MALIEV-Co-Ltd/Legacy.Maliev.ServiceDefaults
+          ref: f938b4b6cb9976ea94fb190f753f77dc84948b56
+          path: .dependencies/Legacy.Maliev.ServiceDefaults
+          persist-credentials: false
+      - name: Check out frozen Contracts
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: MALIEV-Co-Ltd/Legacy.Maliev.CompatibilityContracts
+          ref: 78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7
+          path: .dependencies/Legacy.Maliev.CompatibilityContracts
+          persist-credentials: false
+      - name: Admit exact current SDK11 source before setup
+        run: python3 -B scripts/verify_customer_address_focus.py guard
+      - name: Set up SDK11
+        uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68
+        with:
+          dotnet-version: 11.0.x
+      - name: Admitted strict Release restore and build
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GITHUB_ACTIONS=false
+          mkdir runner-literal-search
+          python3 -B scripts/verify_customer_address_focus.py guard | tee runner-literal-search/restore-admission.log
+          timeout --signal=TERM --kill-after=5s 180s dotnet restore Legacy.Maliev.CustomerService.slnx -p:UseLocalMalievDependencies=true
+          python3 -B scripts/verify_customer_address_focus.py guard | tee runner-literal-search/build-admission.log
+          timeout --signal=TERM --kill-after=5s 180s dotnet build Legacy.Maliev.CustomerService.slnx -c Release --no-restore -warnaserror -p:UseLocalMalievDependencies=true -p:UseSharedCompilation=false | tee runner-literal-search/build.log
+      - name: Admitted literal transport regression suite
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GITHUB_ACTIONS=false
+          python3 -B scripts/verify_customer_address_focus.py guard | tee runner-literal-search/test-admission.log
+          timeout --signal=TERM --kill-after=5s 600s dotnet test Legacy.Maliev.CustomerService.slnx -c Release --no-build --no-restore -p:UseLocalMalievDependencies=true --filter 'FullyQualifiedName~CustomerSignificantSearchHttpTests' --logger trx --results-directory runner-literal-search
+          python3 -B - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as E
+          files = list(Path('runner-literal-search').rglob('*.trx'))
+          assert len(files) == 1, 'Exactly one original TRX must exist'
+          doc = E.parse(files[0]).getroot()
+          ns = {'t': 'http://microsoft.com/schemas/VisualStudio/TeamTest/2010'}
+          rows = doc.findall('t:Results/t:UnitTestResult', ns)
+          assert rows and all(row.get('outcome') == 'Passed' for row in rows)
+          names = [row.get('testName', '') for row in rows]
+          assert sum('PaddedText_MatchesOnlyStoredLiteralAcrossSourceFields(' in name for name in names) == 6
+          assert sum(name.endswith('.TerminalEncodedLastNamePadding_RawKestrelRequestPreservesLiteralSearch') for name in names) == 1
+          assert len(set(names)) == len(names)
+          print('Verified native literal transport cases:', len(rows))
+          PY
+      - name: Preserve original literal-search evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: customer-net11-literal-search-${{ github.sha }}
+          path: runner-literal-search
+          if-no-files-found: warn
+          retention-days: 7
