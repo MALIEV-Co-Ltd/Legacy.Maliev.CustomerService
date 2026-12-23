@@ -1956,8 +1956,8 @@
   },
   {
     "path": "docs/customer-net11-migration-review.md",
-    "bytes": 6075,
-    "sha256": "1998b7e44a9ed4f14d174eeea1ab4c7014f64db3eea72a21164277e9f1434bf0"
+    "bytes": 6593,
+    "sha256": "0e3dda377cf204c254148f909b991ab926ec1c43f5e121a58e90a42ad6e00057"
   },
   {
     "path": "docs/customer-omitted-size-source-20261011.md",
@@ -2446,8 +2446,8 @@
   },
   {
     "path": "tooling/CustomerDockerSmokeFixture/CustomerDockerSmokeFixture.csproj",
-    "bytes": 476,
-    "sha256": "bde40db71048f6f22a6e86232d49beee58c713cbdc3f6cac3cc90a47bb82ccf0"
+    "bytes": 749,
+    "sha256": "f4a2270faf24b5806402fc6b46d862187eb7467ea779c3ca92a81c11e5944c13"
   },
   {
     "path": "tooling/CustomerDockerSmokeFixture/Program.cs",

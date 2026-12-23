@@ -1489,7 +1489,7 @@
     "compatibilityContracts": "78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7",
     "predecessorArchiveSha256": "3bf62addc4d5781ef9a54a0480df7fea992797fcf52ebbb676694fd42610a7b9",
     "predecessorIndexSha256": "6452800d5ac9540322d4fe8580a2c701893d2386851e2320d79e9e0a687c2465",
-    "reviewedCurrentInputsSha256": "87e9ab1ba813c9c1f8fd66a414d8e28ad87550e4c41f665b40d2d54d28c4fcc9",
+    "reviewedCurrentInputsSha256": "f6d17ca162997d16241bc400d7c5506ddf10bc6c9a72d3863216dbc2594fcb20",
     "predecessorManifestSha256": "9a602a2ea866c9282d270469a768f476585d4ec86a66579483a5425ae1b74a5e"
   }
 }

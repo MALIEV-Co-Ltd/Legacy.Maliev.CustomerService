@@ -88,3 +88,11 @@ all sanitized readiness checks (including PostgreSQL and Redis), unauthenticated
 Customer denial, authorized exact synthetic Customer projection without private
 fields, and unchanged database snapshot. No image publication, production IAM,
 deployment gate or real customer data are used.
+
+Initial actual Docker workflow run 51234661592 successfully built the immutable
+Customer API image and inspected the exact .NET11.0.1 runtimes; the separate
+seed utility then failed compilation with MSB3277/CS1705 because its transitive
+EF Core 10.0.15 assembly selection conflicted with the real Data project
+10.0.16. Explicitly align only the fixture's Core, Relational and Abstractions
+references to 10.0.16. Do not suppress assembly warnings or claim startup until
+a fresh actual container health proof succeeds.

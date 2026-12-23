@@ -9,5 +9,8 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../../Legacy.Maliev.CustomerService.Data/Legacy.Maliev.CustomerService.Data.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.16" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Abstractions" Version="10.0.16" />
   </ItemGroup>
 </Project>
