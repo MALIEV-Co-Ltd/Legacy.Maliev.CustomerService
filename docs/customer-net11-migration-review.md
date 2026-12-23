@@ -73,3 +73,18 @@ same one target plus exact database parameter and unchanged persisted graph.
 No Customer application query, binding, or repository behavior is changed.
 The separate native literal-search workflow captures original TRX evidence quickly;
 all ordinary and focused validations still must pass freshly.
+
+## Exact no-publication Docker startup proof
+
+The actual API Dockerfile now pins official Microsoft MCR SDK 11.0.101 and
+ASP.NET 11.0.1 multiarch manifest digests, observed from registry metadata.
+The new PR-only container smoke workflow admits the exact candidate/dependency
+tree and runs its real nonroot entrypoint, not an SDK substitute. Its isolated
+runner network uses immutable PostgreSQL and Redis image digests; neither
+publishes ports. A separate disposable fixture executable applies the actual
+Customer migrations and one synthetic row, then the API uses a SELECT-only
+database login and a one-use fixture JWT/key. Require anonymous liveness and
+all sanitized readiness checks (including PostgreSQL and Redis), unauthenticated
+Customer denial, authorized exact synthetic Customer projection without private
+fields, and unchanged database snapshot. No image publication, production IAM,
+deployment gate or real customer data are used.

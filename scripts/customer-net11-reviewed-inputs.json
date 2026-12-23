@@ -1110,6 +1110,11 @@
     "sha256": "195df6537f26a98722285f692d096a6a46a704db291bbbe23df0895d7ea2a292"
   },
   {
+    "path": ".github/workflows/customer-container-smoke.yml",
+    "bytes": 4847,
+    "sha256": "423720f6a7a03cee4f2ca08e91c0f2ef61578ce1abb83f7a44e936336c2aa845"
+  },
+  {
     "path": ".github/workflows/customer-default-page-focused-proof.yml",
     "bytes": 5094,
     "sha256": "9e1832827f8c55843e5a2eb492c4728809b317d0a933cdc577f710254211ef97"
@@ -1201,8 +1206,8 @@
   },
   {
     "path": "Legacy.Maliev.CustomerService.Api/Dockerfile",
-    "bytes": 1302,
-    "sha256": "87237d7295311a5050e48b951456b1a2ba5fe7760566c7e82f1938610e970d87"
+    "bytes": 1452,
+    "sha256": "3481b449d539a1db97e5282bfc679848ff284311d2ee8d0fdde7e1504d5c409c"
   },
   {
     "path": "Legacy.Maliev.CustomerService.Api/Legacy.Maliev.CustomerService.Api.csproj",
@@ -1951,8 +1956,8 @@
   },
   {
     "path": "docs/customer-net11-migration-review.md",
-    "bytes": 5128,
-    "sha256": "ec5707afddc5b69f563d88b05ad4ecbbd0941d3592f506e3b31410f2e2b78d21"
+    "bytes": 6075,
+    "sha256": "1998b7e44a9ed4f14d174eeea1ab4c7014f64db3eea72a21164277e9f1434bf0"
   },
   {
     "path": "docs/customer-omitted-size-source-20261011.md",
@@ -2438,6 +2443,46 @@
     "path": "scripts/verify_customer_optional_contact_focus.py",
     "bytes": 12822,
     "sha256": "f5d8dbe2275d160f5769563d194821d4dbe49875f4b7b84437f9162f86e2ebfc"
+  },
+  {
+    "path": "tooling/CustomerDockerSmokeFixture/CustomerDockerSmokeFixture.csproj",
+    "bytes": 476,
+    "sha256": "bde40db71048f6f22a6e86232d49beee58c713cbdc3f6cac3cc90a47bb82ccf0"
+  },
+  {
+    "path": "tooling/CustomerDockerSmokeFixture/Program.cs",
+    "bytes": 1380,
+    "sha256": "ef55140e8f1c3f5de6915b5640b8afdb01e98333dc3db2eadf5ff37ea6c589f3"
+  },
+  {
+    "path": "tooling/CustomerDockerSmokeFixture/capture_fixture.sql",
+    "bytes": 527,
+    "sha256": "21e9cc337b969d18c6f77792cf9e3b2939a63123b57d77b2b1537cd676e8cdfa"
+  },
+  {
+    "path": "tooling/CustomerDockerSmokeFixture/run_container_smoke.sh",
+    "bytes": 9266,
+    "sha256": "feb6e20c1d6a7562632d82395d45e4f0aacb7ee31fb8cec3edd1e50a2314094b"
+  },
+  {
+    "path": "tooling/CustomerDockerSmokeFixture/setup_reader.sql",
+    "bytes": 389,
+    "sha256": "23ac5e410d35bdb20e8f265f239fd174c125b375767a425a370fd6882ee88bac"
+  },
+  {
+    "path": "tooling/CustomerDockerSmokeFixture/test_verify_responses.py",
+    "bytes": 2341,
+    "sha256": "b514239b96fd48cf2f59c9e2b161a441d15ce586992d55f8aee86d43631870af"
+  },
+  {
+    "path": "tooling/CustomerDockerSmokeFixture/verify_reader.sql",
+    "bytes": 394,
+    "sha256": "f47eec3a04aaeb9b92940f56621012881051ae19ae116f1af87bf262b28d4814"
+  },
+  {
+    "path": "tooling/CustomerDockerSmokeFixture/verify_responses.py",
+    "bytes": 2719,
+    "sha256": "28b545801f9d5c0fa128f352d428d4c103905339964148ea03d74ddb5869cd64"
   },
   {
     "path": "tooling/CustomerStartupPhaseProbe/CustomerStartupPhaseProbe.csproj",
