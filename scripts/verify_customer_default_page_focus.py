@@ -11,7 +11,7 @@ from pathlib import Path
 import verify_customer_email_focused as shared
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / 'scripts/customer-default-page-focused-manifest.json'
+MANIFEST = ROOT / 'scripts/customer-default-page-focused-net11-manifest.json'
 NS = shared.NS
 need = shared.need
 

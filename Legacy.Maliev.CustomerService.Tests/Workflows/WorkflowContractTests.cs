@@ -137,7 +137,7 @@ public sealed class WorkflowContractTests
             AssertMutationRejected(stage, stage.Replace("export GITHUB_ACTIONS=false", "export OTHER_GITHUB_ACTIONS=false", StringComparison.Ordinal));
         }
 
-        AssertMutationRejected("dotnet-version: 10.0.x", "dotnet-version: 11.0.x");
+        AssertMutationRejected("dotnet-version: 11.0.x", "dotnet-version: 10.0.x");
         AssertMutationRejected("setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68", "setup-dotnet@main");
         AssertMutationRejected("timeout-minutes: 4", "timeout-minutes: 5");
         AssertMutationRejected("timeout-minutes: 2", "timeout-minutes: 3");
@@ -187,8 +187,8 @@ public sealed class WorkflowContractTests
     public void BuildAndTest_RejectsCommentedDependencySha()
     {
         AssertMutationRejected(
-            "ref: c40a7f82cea347b949444dcd7fb730f2b8dc3c0e",
-            "ref: main # c40a7f82cea347b949444dcd7fb730f2b8dc3c0e");
+            "ref: f938b4b6cb9976ea94fb190f753f77dc84948b56",
+            "ref: main # f938b4b6cb9976ea94fb190f753f77dc84948b56");
     }
 
     /// <summary>Checks that the API references legacy ServiceDefaults without the retired Aspire project dependency.</summary>
@@ -211,7 +211,7 @@ public sealed class WorkflowContractTests
         var reference = Assert.Single(project.Descendants("PackageReference"),
             element => (string?)element.Attribute("Include") == "Microsoft.EntityFrameworkCore.Design");
         Assert.Equal("'$(EnableCustomerScaffoldDesignTime)' == 'true'", reference.Attribute("Condition")?.Value);
-        Assert.Equal("10.0.12", reference.Attribute("Version")?.Value);
+        Assert.Equal("10.0.16", reference.Attribute("Version")?.Value);
         Assert.Equal("all", reference.Element("PrivateAssets")?.Value);
         Assert.Contains("Microsoft.EntityFrameworkCore.Design", DataProject, StringComparison.Ordinal);
     }
@@ -262,6 +262,15 @@ public sealed class WorkflowContractTests
         AssertMutationRejected(
             "          use-local-maliev-dependencies: 'true'\n",
             string.Empty);
+    }
+
+    /// <summary>Checks shared validation cannot fall back to the composite's .NET 10 SDK default.</summary>
+    [Fact]
+    public void BuildAndTest_RejectsSharedValidationWrongSdk()
+    {
+        const string sdk = "          solution: Legacy.Maliev.CustomerService.slnx\n          dotnet-version: 11.0.x\n";
+        AssertMutationRejected(sdk, sdk.Replace("11.0.x", "10.0.x", StringComparison.Ordinal));
+        AssertMutationRejected(sdk, "          solution: Legacy.Maliev.CustomerService.slnx\n");
     }
 
     /// <summary>Checks rejection of reserved GitHub Actions environment overrides on validation steps.</summary>
@@ -436,7 +445,7 @@ internal static partial class WorkflowContractValidator
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
                 ["repository"] = "MALIEV-Co-Ltd/Legacy.Maliev.ServiceDefaults",
-                ["ref"] = "c40a7f82cea347b949444dcd7fb730f2b8dc3c0e",
+                ["ref"] = "f938b4b6cb9976ea94fb190f753f77dc84948b56",
                 ["path"] = ".dependencies/Legacy.Maliev.ServiceDefaults",
                 ["persist-credentials"] = "false",
             });
@@ -456,6 +465,7 @@ internal static partial class WorkflowContractValidator
             new Dictionary<string, string>(StringComparer.Ordinal)
             {
                 ["solution"] = "Legacy.Maliev.CustomerService.slnx",
+                ["dotnet-version"] = "11.0.x",
                 ["use-local-maliev-dependencies"] = "true",
             });
     }
@@ -491,7 +501,7 @@ internal static partial class WorkflowContractValidator
             throw new InvalidOperationException("Focused SDK setup must contain one exact version input.");
         }
 
-        RequireScalarValue(sdkInputs, "dotnet-version", "10.0.x");
+        RequireScalarValue(sdkInputs, "dotnet-version", "11.0.x");
         ValidateOptionalContactRun(steps.Children[3], "Guard optional contact focused SDK setup", "2",
             "set -euo pipefail\ntest ! -e runner-optional-contact-focused\nmkdir runner-optional-contact-focused\npython3 -B scripts/verify_customer_optional_contact_focus.py guard 2>&1 | tee runner-optional-contact-focused/controls-admission.log\n(ulimit -v 262144; timeout --signal=TERM --kill-after=5s 60s python3 -B scripts/test_customer_optional_contact_focus.py) 2>&1 | tee runner-optional-contact-focused/controls.log\npython3 -B scripts/verify_customer_optional_contact_focus.py guard 2>&1 | tee runner-optional-contact-focused/sdk-admission.log",
             new Dictionary<string, string>(StringComparer.Ordinal));

@@ -868,4 +868,5 @@ class CompanyCapacity101Controls(unittest.TestCase):
                 company_capacity_101_postimage(Path(temporary), path, change['before'], change['after'])
 
 if __name__ == '__main__':
-    unittest.main(verbosity=2)
+    from customer_net11_successor import run_controls
+    run_controls(Path(__file__).resolve().parents[1])

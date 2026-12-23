@@ -31,7 +31,7 @@ jobs:
       image: ${{ vars.LEGACY_ARTIFACT_REGISTRY }}/legacy-maliev-customer-service
       dockerfile: Legacy.Maliev.CustomerService.Api/Dockerfile
       context: .
-      legacy-service-defaults-ref: c40a7f82cea347b949444dcd7fb730f2b8dc3c0e
+      legacy-service-defaults-ref: f938b4b6cb9976ea94fb190f753f77dc84948b56
       compatibility-contracts-ref: 78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7
       environment: legacy-production
       workload-identity-provider: ${{ vars.LEGACY_WORKLOAD_IDENTITY_PROVIDER }}

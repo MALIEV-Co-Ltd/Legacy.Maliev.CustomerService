@@ -1,0 +1,2447 @@
+[
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/.gitattributes",
+    "bytes": 39,
+    "sha256": "91c171a7f4e295966f6e40aba83b0a11a56b4c99b59b9c55fcf54f15df207bc0"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/.github/dependabot.yml",
+    "bytes": 423,
+    "sha256": "e81f3e1eeecb10098563cb9138649958782e712eb5dcbd56179ee9ecf93982be"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/.github/workflows/_build-and-test.yml",
+    "bytes": 792,
+    "sha256": "52fa7e1c93387cb4036ee3ccf7e87e036d8b1552c568f6835d4d024600afe7df"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/.github/workflows/ci-develop.yml",
+    "bytes": 247,
+    "sha256": "55438892e1be3a3f5ff3e3e96aa69d74fc50884f1f465ce0ef1bc7e733ff825f"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/.github/workflows/ci-main.yml",
+    "bytes": 241,
+    "sha256": "4a5aeebe5da345b1fd15ff1a81197914a8bcd2fdb4c478bf04166ceeca273892"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/.github/workflows/ci-staging.yml",
+    "bytes": 247,
+    "sha256": "626bc3b27313d26d916ca2cce22b6a40447aad7fe0f2d9b0e8d565bafb61a43c"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/.github/workflows/pr-validation.yml",
+    "bytes": 275,
+    "sha256": "11b3efa5dfab28b675891a89f33567e052efee01fb4bf4a1bf2b2be3713d9397"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/.gitignore",
+    "bytes": 82,
+    "sha256": "51e17ee2b0482a62c369fdc28bd5f63a975531afd9f84fa5efbfb63526b31a6a"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/AGENTS.md",
+    "bytes": 1493,
+    "sha256": "e23ce9504f05a156b935c25259a1c1c366eb545ef18e87b52a41bce04f9f0f29"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/Directory.Build.props",
+    "bytes": 377,
+    "sha256": "1ed87f1b0cf8d42c77558b99547a1eb0c444f222527b6932e5586cbd3e42c2bc"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/Legacy.Maliev.CompatibilityContracts.slnx",
+    "bytes": 249,
+    "sha256": "f8412ccb32dbf0b0399d11fd28383028c6a1979946a87e7f71c3b874f8b55f6d"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/README.md",
+    "bytes": 1443,
+    "sha256": "73a6602df83deb65bc66cfe3332686c93eef0230c3c1ccf9144afea76040a110"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/global.json",
+    "bytes": 81,
+    "sha256": "b48d6da8fa62c0da7cc8a2da4ea036ac55836660a448ba533135abb5b8451b73"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/nuget.config",
+    "bytes": 197,
+    "sha256": "aec93b5637ab6d62470979a008990a4a336a287ab83a3f2541849ae735674055"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/src/Legacy.Maliev.CompatibilityContracts/Iam/PermissionRegistrationRequest.cs",
+    "bytes": 2507,
+    "sha256": "037f981561153af4dd0d1969f98c599e4f8f013c0465732a0c45d242d6cc5bf7"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/src/Legacy.Maliev.CompatibilityContracts/Legacy.Maliev.CompatibilityContracts.csproj",
+    "bytes": 871,
+    "sha256": "11bdd1d8f71bafe7c49f1cb9957b6368e8a8c0af9c44e8bf5ae50af747ead005"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/src/Legacy.Maliev.CompatibilityContracts/Shared/MessageEnvelope.cs",
+    "bytes": 1591,
+    "sha256": "81120a5065869e23a39a8b0bd3ae5e8130eab245a106252bcf9897b54b2d75ee"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/tests/Legacy.Maliev.CompatibilityContracts.Tests/IamRegistrationContractTests.cs",
+    "bytes": 4347,
+    "sha256": "4cbe6bd7a2acdae2502965b2c76f396361128a55f27269686948b54926a1b432"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.CompatibilityContracts/tests/Legacy.Maliev.CompatibilityContracts.Tests/Legacy.Maliev.CompatibilityContracts.Tests.csproj",
+    "bytes": 810,
+    "sha256": "4765b1b02168e926034495b9e4c3fba49bb2c3bec6c47b6546186ea0c01f25c5"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.editorconfig",
+    "bytes": 62,
+    "sha256": "c8208a2f140351680b233171c060ea28bd8b1be2816445764b33f4194f457576"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.gitattributes",
+    "bytes": 39,
+    "sha256": "91c171a7f4e295966f6e40aba83b0a11a56b4c99b59b9c55fcf54f15df207bc0"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.github/dependabot.yml",
+    "bytes": 703,
+    "sha256": "335aa96947b0b5b12bdca3f41b4f025cd1d5a758058e01d9793b23fb65bb8a67"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.github/workflows/_build-and-test.yml",
+    "bytes": 18276,
+    "sha256": "891163e0c9ba199b6c042080ebec47fb1f07b33d6b8a44a630c2b20657798ca1"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.github/workflows/ci-develop.yml",
+    "bytes": 247,
+    "sha256": "55438892e1be3a3f5ff3e3e96aa69d74fc50884f1f465ce0ef1bc7e733ff825f"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.github/workflows/ci-main.yml",
+    "bytes": 241,
+    "sha256": "4a5aeebe5da345b1fd15ff1a81197914a8bcd2fdb4c478bf04166ceeca273892"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.github/workflows/ci-staging.yml",
+    "bytes": 245,
+    "sha256": "f48c53159877c426a873bbcf725cbaff784985ca2852bdd44bcb96ea83b01b19"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.github/workflows/pr-validation.yml",
+    "bytes": 275,
+    "sha256": "11b3efa5dfab28b675891a89f33567e052efee01fb4bf4a1bf2b2be3713d9397"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/.gitignore",
+    "bytes": 97,
+    "sha256": "8504135686608a5ef0f407045f398cd5ce78f38fd71e11376343b3e0792d7458"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/AGENTS.md",
+    "bytes": 1651,
+    "sha256": "8fd5aeb63f773ded6a032cf2cba1db04f10a8083bae8c5e6941e4dd58bf970c0"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/Directory.Build.props",
+    "bytes": 651,
+    "sha256": "10c46c85cc0761eb24f514e184b5b25e13aaf233f98d20653d4dfbc60e832b92"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/Legacy.Maliev.ServiceDefaults.slnx",
+    "bytes": 221,
+    "sha256": "27306562c9b1ca3e025a6616c2bdbcd0d201944d9fea5350772ddc9773557fb1"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/README.md",
+    "bytes": 5531,
+    "sha256": "7e876aa93d272c56b2345785218d6c8e4b467c7e2b248cbe11a1a0f598c06c28"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/completed-response-failure-ownership.md",
+    "bytes": 1401,
+    "sha256": "37fd59d878051a7b0249ebb3e424044198393383d6090c56e7f53e3409eed01b"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/iam-private-failure-ownership.md",
+    "bytes": 5107,
+    "sha256": "20edaa1540c81b49930ab81f19f51a023571a0cf01d8d37ea3acf6ace8d134e7"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/legacy-token-owner-deadline.md",
+    "bytes": 2014,
+    "sha256": "51d30e1c0a50d3121f6ddaf9764883b4966b38f1fa153d7479d1e6d5202d9711"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/localization-source-compatibility.md",
+    "bytes": 5657,
+    "sha256": "d3080c62f114b9b83c6041ead4ddd6f747302f93a1df0df0c98e99e9635ec58d"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/README.md",
+    "bytes": 3202,
+    "sha256": "07ce58cbab4d2fc605e2ee5b0dee2716dd955cc6212485e88eb92356fb2feb4e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/Test-LoggerEvidenceValidation.ps1",
+    "bytes": 3648,
+    "sha256": "f95a9aa2f2530829412bc4ec5cf8f16f3122040ba0b99e1787c0b44fa50493b7"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/Validate-LoggerObligations.ps1",
+    "bytes": 3694,
+    "sha256": "409cfd774de6421eafb328a97faf6cd9aafdbe19c90424b49445fd376fb432d6"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/Validate-OperationalResolutions.ps1",
+    "bytes": 3133,
+    "sha256": "89d477b86d95e32fc4814142587157ce1e5be6704a21c41479fcdb6c356ab6b7"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/actual-retained-logging-tests.json",
+    "bytes": 33799,
+    "sha256": "aa3f4c315fb106c65ede1c88ae02cac865b6bf57575cbc4995e3eb9f608670fd"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/behavior-evidence.json",
+    "bytes": 9539,
+    "sha256": "d8e75a600853b8b7685f383d360cd6eba1dd26a99ec889c41dd3571ca75d82b8"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/historical-memberships.json",
+    "bytes": 14424,
+    "sha256": "659f5ef2c25494f7d509dd9b182fad68e1e93f104e25489aad8ad68d29abd53a"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/operational-adaptations.md",
+    "bytes": 2598,
+    "sha256": "dfc42a0ee27fe3377dfff86f045df94b33b4baf261634200a674f8b87eff9ff8"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/operational-owner-resolutions.json",
+    "bytes": 150956,
+    "sha256": "324d93e3f663c86116f3814bef8ab8228328f4cbbd7ed64a6180808d413b0e3a"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/operational-source-witnesses.json",
+    "bytes": 19661,
+    "sha256": "bf7e89d2030475a6bb6dccd616dc1041a3acceed472e72226b9216e4c76d6acc"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/path-obligations.json",
+    "bytes": 162586,
+    "sha256": "d99946753eb9c85cfe068f2f87f6ce447615c176cb6baf822928de2e54989fef"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/logger-owner-evidence/target-bodies.json",
+    "bytes": 3811,
+    "sha256": "c0ce5d450e63db03ff0376193396bf39c4b825c829326018857501025de7dfe1"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/native-logging-wire-proof.md",
+    "bytes": 3714,
+    "sha256": "d0c7e16437403b4f841c13f3db8c6b779bbcd4ee9dcccabef612525a156d0732"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-dependency-buffered-source-compatibility.md",
+    "bytes": 5491,
+    "sha256": "7cab21fa285e34dbdb62335a5fc5733dff71121254ba23de5ef06da6e328d039"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-dependency-source-failure-compatibility.md",
+    "bytes": 3693,
+    "sha256": "7fb162de35f989b090936f36ac872acabb649514a2d35b9c1b1fe7ad75162dd0"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-dependency-source-metadata-compatibility.md",
+    "bytes": 5823,
+    "sha256": "4f3ba4948d3f13017345fdab3a46a72085810d1c2d98b78d2ebb578b16cde91b"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-failure-producer-design-20261002.md",
+    "bytes": 14184,
+    "sha256": "311cff2de17216791ff67109a1712232b2d83cf347e392cc6d1dc376a25387d8"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-failure-source-compatibility.md",
+    "bytes": 3999,
+    "sha256": "138e20c4b7b8033e71591378fea3bff49311424c02ed5365f9e2f8b169cdffd6"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-http-transport-acceptance-design-20261002.md",
+    "bytes": 8201,
+    "sha256": "fbdc67bf9b5ec2725a855c1333b6a37dea286fa3c4a3f60c7179537e9d1aa44c"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-request-observation-design-20261003.md",
+    "bytes": 16792,
+    "sha256": "54e329fd1c4d03beda2ed2db104d462bcd3d5aae347ff727b458d7e7cbd1807e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-send-observation-ownership.md",
+    "bytes": 2020,
+    "sha256": "2f38d60fea8c30b46ad3aed8e7519cc7b928b085e5d981270124c9abd5778215"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-startup-boundary-design-20261002.md",
+    "bytes": 10545,
+    "sha256": "dbc18ecda5733a4cfecf5c02a72fb8fb29d3d5ca89c4e03d838aec05f59e5688"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/docs/private-terminal-http-observer-design-20261002.md",
+    "bytes": 12200,
+    "sha256": "cbdf43716f900a2159b95db8c9c46501b2e5e93598f208344fd091bf4f5261ad"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/eng/Assert-OwnedCoverageEvidence.ps1",
+    "bytes": 3514,
+    "sha256": "a574214486240c9bafae047494e66c80af35f8e415e602ac0c71b85d397aaf4e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/eng/Export-CoverageEvidence.ps1",
+    "bytes": 5964,
+    "sha256": "ffbba050dbd251d4bc10f82a71509b5357b48e2568b962e3f172054f01b8cd65"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/eng/Get-OwnedCoverageReport.ps1",
+    "bytes": 696,
+    "sha256": "005ea056abfe385cb8f7980b1d3d2eb2ae78ce3ad0a97651899bda1a35067512"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/eng/Test-CoverageEvidence.ps1",
+    "bytes": 9414,
+    "sha256": "41bba4c2fdbc15acc70bbef18d62ead1a94a004a7222f37d9508d5184d49be79"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/eng/Test-TypedResponsePackageConsumer.ps1",
+    "bytes": 10233,
+    "sha256": "4d433f7722530e2e302a0853e7cc58597da0238a6bbf9b567bec98d8ba340723"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/eng/coverage.runsettings",
+    "bytes": 841,
+    "sha256": "37d47adfd377973470f267697e07045bc4f32a55bc007855a867455dce776907"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/global.json",
+    "bytes": 81,
+    "sha256": "cb03931434c87ddfd2e74d473b0c23215557cfbd4fd5ccb294e69a6f54f7592e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/nuget.config",
+    "bytes": 197,
+    "sha256": "aec93b5637ab6d62470979a008990a4a336a287ab83a3f2541849ae735674055"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/AssemblyInfo.cs",
+    "bytes": 102,
+    "sha256": "50b9c15ab1f0fe2def488072d2434f67f609c9bdc6c2b19358f28ed64f40f719"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Authorization/IAuthMetrics.cs",
+    "bytes": 677,
+    "sha256": "c8f92faba768eb2defaf0b17407750a6c0c6f25a9b3d2de6c4acdb0b950805ea"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Authorization/PermissionAuthorizationHandler.cs",
+    "bytes": 17197,
+    "sha256": "687d32dc8d21fc6a150a3cfd40ba332b921bac7f32ada23ec7490177a7d86d17"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Authorization/PermissionAuthorizationPolicyProvider.cs",
+    "bytes": 4626,
+    "sha256": "d28a44a4add52e11cbb54d9cb8beb273d969b52c030d7241afb12dc387a8986d"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Authorization/PermissionRequirement.cs",
+    "bytes": 2631,
+    "sha256": "aa8df5dbc098b67741f5564cf390b1a77cf2b0ca303105edd1eb2e4ffa5bcbff"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Authorization/RequirePermissionAttribute.cs",
+    "bytes": 4470,
+    "sha256": "4fa797ffcc231f5b92f916b90a0650d4f391eac5cd552c6cac9d924d82008f64"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Caching/CacheLogValue.cs",
+    "bytes": 718,
+    "sha256": "821ae5218cd3f3ef0bd54968145837660b092f8a8a976f6e0e5ed763b11344f9"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Caching/ICacheService.cs",
+    "bytes": 2576,
+    "sha256": "ca0cb9b86d92ac7b37a5cab67ad0e3e6cae35ff9695774948e795e8cc6c16123"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Caching/InMemoryCacheService.cs",
+    "bytes": 8966,
+    "sha256": "01dc21381386d0a278a17e83f968f895a783f22d76141fb6881ffba0ee7af5d8"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Caching/RedisAvailabilityHealthCheck.cs",
+    "bytes": 997,
+    "sha256": "bf34d883d56208e67962c3064780ced956824e6ab37c9cfa8ecb4f78f7411dc4"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Caching/RedisCacheService.cs",
+    "bytes": 9856,
+    "sha256": "5c9f4e8321a31a650ff08c16ea1adbc2338d50688a57a15524e8ff7134964022"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Database/SnakeCaseNamingHelper.cs",
+    "bytes": 3724,
+    "sha256": "96930338889040a674f2f4f7dcca54ae98b68dfe87c461cb28b994a1c03711f8"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateDependencyFailureHandler.cs",
+    "bytes": 6102,
+    "sha256": "a762b9cff2b87d8b4aaff28ed092c3c15dd0df51dd77b2197deb7044ca474126"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateDependencyFailureMetadata.cs",
+    "bytes": 3109,
+    "sha256": "f6e353f2bf7a3d3f1262f93d39518f3eeaae1be9c4051e0465acc83f154d12de"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateDependencyFailureObservation.cs",
+    "bytes": 968,
+    "sha256": "31e88abed22576b952ccc4111093ff541d1fe44c5360d73cd6ae98e9188248e7"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateDependencyHttpClientExtensions.cs",
+    "bytes": 5963,
+    "sha256": "26e10cb6915deecd55c824d484abe1603f0c9dfb661b08500465df1a92f05514"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateDependencyObservationContext.cs",
+    "bytes": 3339,
+    "sha256": "db21d43b5d97459d98dd13a673eb18d95e5417bca2738b351c72c69a47749663"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateDependencyOperationMapper.cs",
+    "bytes": 2364,
+    "sha256": "2ccdc55d1e8bd94beccd9365e52dc28fed94c4a29fde8849393a31113c388fcf"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateFailureProvenanceState.cs",
+    "bytes": 3727,
+    "sha256": "b78ad2723e7b2b0deb64750d63b8681001debcb792cdf0ae1d1ae4679aa86b13"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateRequestObservationPipeline.cs",
+    "bytes": 4646,
+    "sha256": "58e7e9f76852799a9b54ad58f4529dcf5cec9e3c6b2bcbdad621c7e8093b230e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateRequestObservationState.cs",
+    "bytes": 3855,
+    "sha256": "592dbafabae3b93a160c478df218b04ed50eb08a9695c87036e6e8c3078e74ad"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/PrivateStartupBoundary.cs",
+    "bytes": 3486,
+    "sha256": "72487ace3b4f797f78c100afaec66018e8829e2e50853c5dbc05d07ebe90edaf"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Diagnostics/ProductionObservabilityDiagnosticException.cs",
+    "bytes": 391,
+    "sha256": "1e3dfe27eced669d6e2d14a91112057c093621402c51c0f7c091e1fa133c1181"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.ApiDocumentation.cs",
+    "bytes": 5424,
+    "sha256": "e2e69acc3f6e7558074841cf06c5aafb05f2f45a41408ccc7f8c5f395022e3c6"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.ApiVersioning.cs",
+    "bytes": 1262,
+    "sha256": "d73355cae6bca988ea3cd75efeaaebf4eb4a0fbb8217198d53da0f9422c80e05"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.AuthServiceTokenExchange.cs",
+    "bytes": 9437,
+    "sha256": "b480464172e42a932637d7b87947880b1a6f8b9dc33aa7bd94d7c808beff9210"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.Authentication.Cookie.cs",
+    "bytes": 4623,
+    "sha256": "5572fdcf51a85738f8b8dc3c6c822189ded39efed0377fdcf5251ee0c9b6816e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.Authentication.cs",
+    "bytes": 10677,
+    "sha256": "a39e5dde44a8fd406ce7aad6ea2f63b083cf7e8a2a1297af93d4e5854ebeea56"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.BackgroundServiceResilience.cs",
+    "bytes": 1737,
+    "sha256": "7a4155057807c363cca9ac21ada9c1416c2edf549f37076591ef5aceb444c238"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.Caching.cs",
+    "bytes": 7467,
+    "sha256": "94fa3177963e877451eb2c03967163e3e38ee5e62f5e22b1a1ae872cdae372ce"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.Cors.cs",
+    "bytes": 5579,
+    "sha256": "217cede0788cf8611a94052ccb3f3c26966b8b3ae6bf81cc7ba7b7b7b1dc2666"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.Database.cs",
+    "bytes": 8784,
+    "sha256": "6e01fa4212904233e62e6a258a257b84feca7f6c8ae422765a06aa22f98e9638"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.HttpClients.cs",
+    "bytes": 11977,
+    "sha256": "192c6573bfe3c0f8e026c7fc9a162ee96a4cb9c1b401c47ffc16dd21b1a7627d"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.IAM.cs",
+    "bytes": 3742,
+    "sha256": "c0f97b7347a1bf400a9aedc7527a7020720bd4047cf8c12d200781f55a91e46f"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.IAMRegistration.cs",
+    "bytes": 2024,
+    "sha256": "afd5d6831cc7f32091c1c2c5fb075bbbd563f6537e0629fda3b1d6e94931f8c1"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.LegacyServiceAuthentication.cs",
+    "bytes": 3666,
+    "sha256": "cc6d365118ed2f03633e3a8bd6ad4949791651c043ebed56a51dd4f5a7705056"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.MassTransit.cs",
+    "bytes": 9521,
+    "sha256": "d178f512edb603e1da8f97575cf46f9bbf11d0c258aff244a1b2cbf8bf232797"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.Middleware.cs",
+    "bytes": 5363,
+    "sha256": "8f81663a098084220c7e4f0938e6e609cabe39694ddc7370fc8fe000cad5bbb2"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.PrivateFailureObservation.cs",
+    "bytes": 6666,
+    "sha256": "c2205fb1686ebcfa5e8c0fafb955ebb39fbb7011ee908da9da34b0943d11d64c"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.PrivateRequestObservation.cs",
+    "bytes": 2056,
+    "sha256": "5e96a053530f7646404e9ffdcd0d2f7de620b0f3cb8dad12128e7b352f00aab0"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.RateLimiting.cs",
+    "bytes": 8935,
+    "sha256": "a15a09e2c4a1f2b203e56f739c21a4d7967897ecbc325d9a21107d54e84773b3"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.Redis.cs",
+    "bytes": 7120,
+    "sha256": "ad478557399007cf4aa3850f22a42e987753223054a25855c6f0903744c37267"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.Secrets.cs",
+    "bytes": 993,
+    "sha256": "fcd6f3f4e7d14c394b22cdc5c4c052c690982b45b5e79f2ae6f9dd07db728061"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.ServiceRegistration.cs",
+    "bytes": 4914,
+    "sha256": "9ea5602e48bc033c555980f2b25892e8a49f095fd02a15e369e3a63627af36cc"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Extensions.cs",
+    "bytes": 13500,
+    "sha256": "73643c87d572e292a8bb5a9c29fe8476fd8ee817d74f80e1639cf3b5b707446e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/AuthServiceTokenExchangeHandler.cs",
+    "bytes": 868,
+    "sha256": "510ebf95f32ab2cb64fa3918c75e9fd1486c7a469acaf70bdb5289ad467ddebe"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/AuthServiceTokenProvider.cs",
+    "bytes": 20765,
+    "sha256": "9d51ada5721927261fc276df241bc38e6685ba263f9f8dba751c91259a429702"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/BackgroundIAMRegistrationService.cs",
+    "bytes": 11366,
+    "sha256": "7c9b120870ae9b41e0223716ac7dbdfdf08fe7b7fa85ff907c444cd33bb9fe4e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/IAMRegistrationHealthCheck.cs",
+    "bytes": 2861,
+    "sha256": "fd3a1735cbf7ca7f17f106a46edd368bd4bff2fe1803d70248e72e56bae443a8"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/IAMRegistrationService.cs",
+    "bytes": 4082,
+    "sha256": "5ba4464c409aa6b3622f4bab33316454f9cacb4b1fcb965a3bc15e2e5a1c8220"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/IIamServiceClient.cs",
+    "bytes": 4524,
+    "sha256": "62eb9950c7a8ff816f0084fdf1226f7925b727e7cf8e4a6abc0e03aafa9649fa"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/IServicePermissions.cs",
+    "bytes": 300,
+    "sha256": "2381ba0c905141c5ec7447d4d1b165b9da2fb8bc254b87a08e5bbab27b0eb064"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/IamClientRegistrationGuard.cs",
+    "bytes": 3261,
+    "sha256": "dbdb345c8a834bc6bbb813061fd8ffe6f50e349f6cb6e316d6edbb8e4789d7f7"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/IamServiceClient.cs",
+    "bytes": 16781,
+    "sha256": "f52c670486dc58abc3c9ee864db24cc30af97581b702c257b638985f940ffb5a"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/MalievIamRoles.cs",
+    "bytes": 7016,
+    "sha256": "29a5350fc2d9ffb011a36a063215320fd57d5af75e97770621f5cb58b65ce8c9"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/PermissionMatcher.cs",
+    "bytes": 4749,
+    "sha256": "eccb03922b191fcd5b1f3655127357d53c9dbab818010d5cb57ba5835d89e364"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/README.md",
+    "bytes": 2818,
+    "sha256": "1f31fef74a895890746397553ffcc6ee7eb30641fe94bc914906a8edabbaf007"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/ServiceAccountAuthenticationHandler.cs",
+    "bytes": 5129,
+    "sha256": "d5000934d801a3d1a2ddd3a37c7675f135751c1df24a115828de43040b7e1a92"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/IAM/ServiceAccountTokenProvider.cs",
+    "bytes": 8226,
+    "sha256": "285e9278b43f9936063f462ba4a4eef3c159fd597877d11da9e6dca6db8adf36"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Legacy.Maliev.ServiceDefaults.csproj",
+    "bytes": 3637,
+    "sha256": "0abe343964bab07e785f6ab7a86a2542487a8349d441cb57bb2e57054a7a7886"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/LegacyAuth/LegacyIamServiceAccessTokenProvider.cs",
+    "bytes": 1607,
+    "sha256": "01b825d4a544f60eed13ea031c3709dcb3c827e9f44540b54916249b7ed6288e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/LegacyAuth/LegacyIamServiceAuthenticationHandler.cs",
+    "bytes": 1255,
+    "sha256": "788c4951a48fc7ec15a54cd0c2278d343f14234c55ab182dd4f316fd98498e12"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/LegacyAuth/LegacyServiceAccessTokenProvider.cs",
+    "bytes": 10795,
+    "sha256": "9fa6daae2f2082eba6e4dcfaa96761bfa6c80ade079afb73fbb0e34d55e49f34"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/LegacyAuth/LegacyServiceAuthenticationHandler.cs",
+    "bytes": 1232,
+    "sha256": "af65b00aeafdd6323e9446da851e10f18a2cee9494fe3715a88e2f0c40136714"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Localization/RedirectUnsupportedCulturesMiddleware.cs",
+    "bytes": 2712,
+    "sha256": "5226a71e210cfb4c2f240fd6c172e18429b1a0fa95cb7841cd348aaa90cfe296"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Localization/RequestLocalizationCookiesMiddleware.cs",
+    "bytes": 2179,
+    "sha256": "9487d01e8b8846f975a333269adb1ea7286b52c7bfae0bcc976fe136bdf6ca2e"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Logging/MalievCloudJsonConsoleFormatter.cs",
+    "bytes": 4448,
+    "sha256": "3000ff8e529b6a2b1f58b1ec12b816531db2f566e4657fb7a567493836c758ff"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Logging/PrivateFailureConsoleFormatter.cs",
+    "bytes": 8613,
+    "sha256": "71205db89584f807701bc7d7810ab4120eba68ee16867ed7f86317a1c972f470"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Middleware/CorrelationIdMiddleware.cs",
+    "bytes": 2598,
+    "sha256": "a0348054276f43e5b087720ad4f3d4ae81d7b5483b18ade27fb614b6d54443ee"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Middleware/ExceptionHandlingMiddleware.cs",
+    "bytes": 10592,
+    "sha256": "62c37c7bb14a3bb4808fd94a1799a28c5493f04ae547caef69b5794c0ce1464a"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Middleware/RequestLoggingMiddleware.cs",
+    "bytes": 2371,
+    "sha256": "764874e385000ec946dceddc7d8f1a806b5305e53e4f76100ada1f6fa20f57b6"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Middleware/RouteLogPath.cs",
+    "bytes": 542,
+    "sha256": "9fc508e9d06bd0f637ac90677c52ea41bef78257cd44192ac519a954c52dd2d3"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Middleware/SecurityHeadersMiddleware.cs",
+    "bytes": 2212,
+    "sha256": "9f6cde8cdac3ad4987b55eff6c58d4b2c3c8c24c4ddaf8801591e5e13e3cc29d"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/RateLimitPolicies.cs",
+    "bytes": 1342,
+    "sha256": "f20f6a30b15ad588a1f13cb78219c91263030ff81d63cb969cc20f4a788ea50f"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Resilience/LegacyHttpResilienceExtensions.cs",
+    "bytes": 1953,
+    "sha256": "934a9270a68ae2c9af4fd28a6f7929d104a392e81987c4f7cb41a8ad2dea1c88"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Telemetry/SafeRequestLogContextProcessor.cs",
+    "bytes": 1180,
+    "sha256": "cb76fb0692f43350c091d45a2379effbed4115ede1b9465e137cea43253744fd"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Telemetry/UrlQueryRedactionProcessor.cs",
+    "bytes": 3063,
+    "sha256": "245a698880d040a8dacc58475c8555bda4cb3fa398876f3e0f6ab935c46c39d8"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/Testing/IAMTestHelpers.cs",
+    "bytes": 2582,
+    "sha256": "2f652999489bdcfb5cf33dca91467a79b589560e9ae27f59ad078b3c1ee70d8a"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/WebApi/Model/ApiResponse.cs",
+    "bytes": 561,
+    "sha256": "5ed55bd800672b1fbc3c9d7b17de11f598a1f04407a66ba581ad1e160fd6042d"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/src/Legacy.Maliev.ServiceDefaults/WebApi/WebApiResponseReader.cs",
+    "bytes": 1539,
+    "sha256": "753faaae1cbbcc53f99d31e3e05c48b0a36e2424d8bafc1d8413a4dd4bbf2d7b"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/ApiDocumentationCompatibilityTests.cs",
+    "bytes": 1303,
+    "sha256": "919ab223e5d59be0ab109c4ff7f0c321a2541a0e4fe4c38ee726838993436c95"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/AuthServiceTokenExchangeTests.cs",
+    "bytes": 45735,
+    "sha256": "00daed9fcaa4b4f15837e9401568a058b7e024fba5e8ce308c33ccf758c2e6b3"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/AuthenticatedServiceClientBehaviorTests.cs",
+    "bytes": 11645,
+    "sha256": "b943ba6ef119ba0cf21621a0699601114d8830d9502c18e4ad0aebf04a616cae"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/BackgroundIAMRegistrationServiceTests.cs",
+    "bytes": 7682,
+    "sha256": "bdc05038e170b3f589cf9bca91f3733b7b89df8413ca7c2164475e70118b49ac"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/BackgroundIamPublishedContractTests.cs",
+    "bytes": 14086,
+    "sha256": "e7911d6ae82387267d0bb661a4b49d6140845612d2ebb1540c96f7d2b8b41850"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/CachePrivateDiagnosticBoundaryTests.cs",
+    "bytes": 4274,
+    "sha256": "ad0132bc41f2b7f181e1fcebe29703b516945dbb531879bed3cadd1f202ef070"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Caching/CacheCancellationTests.cs",
+    "bytes": 3277,
+    "sha256": "59d03389b2106a3caefe83008c1f97a4e9db2974c26c474bb517bf6a88c42b59"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Caching/CacheLoggingContractTests.cs",
+    "bytes": 1049,
+    "sha256": "e281cf7cb38c1356254bd71a3ad6ebeb81e55abc9889b902f167460dcefac7f7"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Caching/InMemoryCacheServiceTests.cs",
+    "bytes": 4326,
+    "sha256": "e9b1440e39c2081c32f5e378e752b88ba378cf1b5e881df94224041d21bafa33"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Caching/StandardCacheTests.cs",
+    "bytes": 3070,
+    "sha256": "7d25fc7b75105a29f820c6baa731e542bc64348839256c951cbd0cb1c87f963b"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/ClientAndRedisRegistrationBehaviorTests.cs",
+    "bytes": 5960,
+    "sha256": "85c08ddc4b19560d1d5a7140bf76c7d2188667537583fe7bd956a51dcb1e9371"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/CompatibilityBaselineTests.cs",
+    "bytes": 1570,
+    "sha256": "75bad788c699bada2b654913c0e53ad30fbd454411da044151a6f0f761b17a15"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/CompatibilityDependencyTests.cs",
+    "bytes": 6185,
+    "sha256": "03448cce6837df2db4c4e8cd69b02fafaa96a6f40848f1c9eec7134135052617"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/DatabaseMigrationBoundaryTests.cs",
+    "bytes": 1804,
+    "sha256": "697b7eb5b0c79f1938d9c84870a01705fdaa049b03b8d982f5e037ee80efa33f"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/DatabaseRegistrationBehaviorTests.cs",
+    "bytes": 4701,
+    "sha256": "da79360be62eb74425ab89574a8356adc98702ac08332e772c991e660a0f0cf9"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/DefaultEndpointsBehaviorTests.cs",
+    "bytes": 2842,
+    "sha256": "335797b19108de040c0cd9dc631f7b7a6fe8cc62acd96191ee8da23c6f629845"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/HttpInfrastructureBehaviorTests.cs",
+    "bytes": 6386,
+    "sha256": "4d9fa77d413d2e4263574192ed4d6378dc24f6181357ce6cf46b600f66bcb3ec"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/IAMRegistrationHealthCheckTests.cs",
+    "bytes": 3342,
+    "sha256": "96e21af497786db25631efb99dbfd5b4add83531ba9444c7ab1f2b42815f6cec"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/IamPermissionCacheIsolationTests.cs",
+    "bytes": 10455,
+    "sha256": "3ac385153d71e28a7bfaf85ca0cc7e6a3f07da331101912043950cd2a5b963df"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/IamPrivateDiagnosticBoundaryTests.cs",
+    "bytes": 23690,
+    "sha256": "b2074bf1f6969d509c0d9f74abf62edea6204eccde9a00dd9765793329bb4cd5"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/IamPrivateObservationOwnershipTests.cs",
+    "bytes": 10713,
+    "sha256": "5634cc0fb8d0f33f621d5b3559c9193625d3ff43850853c6ed027a80fa1778a6"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/IamRoleAuthorizationContractTests.cs",
+    "bytes": 6399,
+    "sha256": "9930a4596956dbe93480eb20af6520d12cd2e606e34ba5a2b95cac03cb3ec979"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/IamServiceClientTests.cs",
+    "bytes": 12835,
+    "sha256": "a87ef3d4d5868b03c7e66932af5035bb5f32647cd92872266e08b614ec603692"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/JwtAuthenticationSecurityTests.cs",
+    "bytes": 18321,
+    "sha256": "c06e6550ab74e9d7009147fbdcf4eb7c51d263d0e9abf1019bda0d5b3b5ebef9"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Legacy.Maliev.ServiceDefaults.Tests.csproj",
+    "bytes": 1487,
+    "sha256": "06828b785dbb944c9b26b3c69c18f52d4505119c97ca39a9b210e7c8b6b2ec69"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/LegacyIamServiceAuthenticationTests.cs",
+    "bytes": 16549,
+    "sha256": "2d72248cdc6c0f2f7482595e3652df245d27b523bc47a654baf45426e0ec757b"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/LegacyServiceAuthenticationTests.cs",
+    "bytes": 6621,
+    "sha256": "231b5e462c310ad64344994efc6869fe696bb96c4d6f33adaf547b66b2a23957"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/LegacyTokenExchangeDeadlineTests.cs",
+    "bytes": 13255,
+    "sha256": "baca5067adbb3221f7256d84e99871ea2916784a131edc8292d987e9f659d713"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/LocalizationCookieCompatibilityTests.cs",
+    "bytes": 8417,
+    "sha256": "0217cad8925a8b83f32581073d76047ac1aa1be5247ec3078dbb7728ca30be21"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/LocalizationRouteCompatibilityTests.cs",
+    "bytes": 5557,
+    "sha256": "d473a8fb2c7dd3a71a719e84d7e88db6545eeeb9ece8e50e7020d725e280e1cc"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/MessagingRegistrationBehaviorTests.cs",
+    "bytes": 4061,
+    "sha256": "12dbfb041cdda018773308686ed0f277e8f1b1b2cd5757083d2742b87f0f3916"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Middleware/ExceptionEventLoggingTests.cs",
+    "bytes": 9055,
+    "sha256": "7198331c91d4aac220248ca9b5e2e1dcaa168b4a233fcc1243ad503e7c590e99"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Middleware/ExceptionHandlingMiddlewareTests.cs",
+    "bytes": 3318,
+    "sha256": "7813cfe9baaa97cb3ba43390ea74580c36e8af5bb266689460056be5819b483f"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Middleware/ExceptionHttpContractTests.cs",
+    "bytes": 5766,
+    "sha256": "7b2e3a380b932fb20fcaa144511b3624a6c50bd19c43f9fd831abff228931236"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Middleware/ForwardedHeadersSecurityTests.cs",
+    "bytes": 2365,
+    "sha256": "30756da88772d73e1b3d97b597d53ad0a1edade70bc0dd18c6438f51dc283342"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Middleware/RequestLoggingPathTests.cs",
+    "bytes": 3250,
+    "sha256": "7fff297580023e455ba7227bd20da0973c9a308718e633da826803bcfda1ed63"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/NativeJsonLoggingTests.cs",
+    "bytes": 2953,
+    "sha256": "834730c7151bb8ee5f1cc04a6d4302325d92de2defdce975ca209dca1bac3426"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/NativeLoggingWireTests.cs",
+    "bytes": 17326,
+    "sha256": "5e0a5146d6912f8318af3d7ec8986f117a0856b5e9ac270517ed30675098a6fe"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/OpenApiEndpointBehaviorTests.cs",
+    "bytes": 6685,
+    "sha256": "edf6216049a5fef6a1c59a9eef4e9f106ab1a1c5dbc54e4c4b732e8480e651f4"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PermissionAuthorizationPolicyTests.cs",
+    "bytes": 35640,
+    "sha256": "bb2c94f46134d81305adb7684ff498b2f0c77e2465ebf2824d26cb9ad4199be7"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PermissionAuthorizationSemaphoreTests.cs",
+    "bytes": 2650,
+    "sha256": "fa1e770224758a146ad5b266920a2a60c28e48ba3055f45b96e2c425931383ed"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateDependencyBufferedSourceTests.cs",
+    "bytes": 26671,
+    "sha256": "4ea4636382ee5cc74c2b903a8af858c206f8b2658ca159cf825b363eaefce273"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateDependencyNativeDeadlineTests.cs",
+    "bytes": 21598,
+    "sha256": "9cae6f4c5ff012eb6bf3cd175ed65c4d47b2dc1a352093a8b141ee676a130d97"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateDependencyOperationNameTests.cs",
+    "bytes": 14602,
+    "sha256": "aabb08ebf6fa840bfa3387ad07eec3a3db7d31266f81382fe83f637e82704ce0"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateDependencySourceFailureTests.cs",
+    "bytes": 19221,
+    "sha256": "2474031f253f9a813cb97c5db2f6cda10d9e3f1e8b4d819e581714d0869c87b4"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateDependencySourceMetadataTests.cs",
+    "bytes": 27556,
+    "sha256": "78e261d3bfe36d134047a84004344b653c9e14be5ec5cbcd02105672a4c7de6a"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateFailureProducerContractTests.cs",
+    "bytes": 17799,
+    "sha256": "201d7f96505711f5c44143e18535928f7e77c1d80de23f4b4593c1d87714a110"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateFailureProvenanceTests.cs",
+    "bytes": 16803,
+    "sha256": "065fcd0c1d183c0d1b8487e3abc853f7787dd4d07d0ecf17b503606204474395"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateHttpTransportAcceptanceTests.cs",
+    "bytes": 14603,
+    "sha256": "595162b8e3d7612dcb4ec209da2016cede1a5afb77a389b42ae5fde9d0b31307"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateOperationPipelineCompatibilityTests.cs",
+    "bytes": 22088,
+    "sha256": "5c78f39ba43759b8a06bfa256b5d1d82dca734f4e2a870f2af01c1087f637813"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateRequestObservationContractTests.cs",
+    "bytes": 32067,
+    "sha256": "01818179949dae6a7938c563d8969d1d699c1767ebebb8b78e8ce6bb8cdf5f4c"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateRequestObservationHttpFixture.cs",
+    "bytes": 17157,
+    "sha256": "f8b2f4e241d5f9856de5f2e2df0e1b964dc1ddd43dec7f132c697a7b608748d4"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateRequestObservationLateRoutingTests.cs",
+    "bytes": 6824,
+    "sha256": "03e99e4e8e31984d4bc02631c80c1a862e16339dc7b4fb8d0202290a1c50d38d"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateRequestProvenanceTests.cs",
+    "bytes": 15956,
+    "sha256": "a01ebe0e49bc551300900ce183a81fec5c7eb4a0bbac7e7d413f7db7e77e05bc"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateStartupBoundaryContractTests.cs",
+    "bytes": 7259,
+    "sha256": "f2dda79ddee6205152b8e0f6a8fa370ebff266e0c5893de0e87b3ae84a904fb6"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateTerminalHttpObserverContractTests.cs",
+    "bytes": 18140,
+    "sha256": "e2d2d4468043abeffa43dbacb890401aeaf34ee5947373498257bcce7b7c9ac4"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/PrivateTerminalProvenanceTests.cs",
+    "bytes": 24047,
+    "sha256": "95b2d0bd7d078de82d02607c52a689d31bd3ef9d2e7b31dfcb004352129544dd"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/RedisCacheRuntimeBoundaryTests.cs",
+    "bytes": 12715,
+    "sha256": "c7ff970f930c05a36519cab339dc13dc074d3ffa64fcaebee0ad8621030e927a"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/RedisRegisteredHostBehaviorTests.cs",
+    "bytes": 12087,
+    "sha256": "3f0e09351702578998d3081478983c2f9f776e314964574bd19914aad573e8cc"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Resilience/LegacyHttpResilienceTests.cs",
+    "bytes": 5760,
+    "sha256": "7cfbce003aef17d33c8d8d49ac194e59c63e37379d5ee2bc3642c79aee3e1cfa"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/RetainedTypedHttpResponseTests.cs",
+    "bytes": 10195,
+    "sha256": "f654ebf4ebccad0758502c2afa2456c4834630c5be5da0a234ed6a03923f93ff"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/ServiceAccountAuthenticationHandlerTests.cs",
+    "bytes": 4047,
+    "sha256": "fae196beef808ea58e79916a396d844ea7c4a2b1c9a58eec94aa9ce4b4f10acb"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/ServiceAccountTokenRuntimeBoundaryTests.cs",
+    "bytes": 5687,
+    "sha256": "23968a5a554491d5e4b9cedbfa5b276f529e4361029ecdb6cee7e2f3a4a326a0"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/SharedRegistrationBehaviorTests.cs",
+    "bytes": 9146,
+    "sha256": "db3773b8a3c55586c7e3864f56ad18398edc2923c482e10afb0eeafac49f994c"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/Source5acLoggingRemovalContractTests.cs",
+    "bytes": 2153,
+    "sha256": "7d6a7d528ebb1eb13cda2871d0248f481fd6a48925b72be8b9fe41da0084d501"
+  },
+  {
+    "path": ".dependencies/Legacy.Maliev.ServiceDefaults/tests/Legacy.Maliev.ServiceDefaults.Tests/UrlQueryRedactionProcessorTests.cs",
+    "bytes": 3818,
+    "sha256": "cf391568ee5e54eae7135da034dfd155385a49866f8bd6a96fd99053e4157cf7"
+  },
+  {
+    "path": ".dockerignore",
+    "bytes": 85,
+    "sha256": "5984866d3f136fd22a64d3147c942eac8423638bf2f5703232c2d11cc1ed0db5"
+  },
+  {
+    "path": ".gitattributes",
+    "bytes": 39,
+    "sha256": "91c171a7f4e295966f6e40aba83b0a11a56b4c99b59b9c55fcf54f15df207bc0"
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "bytes": 1169,
+    "sha256": "81d84822f0121926013fb9ff5b2a7bae913d8ed833fce3a422ec2e13aa42bd61"
+  },
+  {
+    "path": ".github/workflows/_build-and-test.yml",
+    "bytes": 9526,
+    "sha256": "648bde0c0fa5f82f0407550d787a3041bdd94eca6d0fcd19504d4377ada9ecfa"
+  },
+  {
+    "path": ".github/workflows/ci-develop.yml",
+    "bytes": 247,
+    "sha256": "55438892e1be3a3f5ff3e3e96aa69d74fc50884f1f465ce0ef1bc7e733ff825f"
+  },
+  {
+    "path": ".github/workflows/ci-main.yml",
+    "bytes": 241,
+    "sha256": "4a5aeebe5da345b1fd15ff1a81197914a8bcd2fdb4c478bf04166ceeca273892"
+  },
+  {
+    "path": ".github/workflows/ci-staging.yml",
+    "bytes": 246,
+    "sha256": "5436292ba9523f34ca9f3801fdd674ed6e7d18b4e4d6e0b72bdb9c2d2fa1c1cd"
+  },
+  {
+    "path": ".github/workflows/company-source-capacity-focused.yml",
+    "bytes": 5490,
+    "sha256": "8de8257f05b98319db21196e7f6bf99b44c08dbab4e8ae4f47b46b90c0f8ab39"
+  },
+  {
+    "path": ".github/workflows/customer-company-focused-proof.yml",
+    "bytes": 7793,
+    "sha256": "195df6537f26a98722285f692d096a6a46a704db291bbbe23df0895d7ea2a292"
+  },
+  {
+    "path": ".github/workflows/customer-default-page-focused-proof.yml",
+    "bytes": 5094,
+    "sha256": "9e1832827f8c55843e5a2eb492c4728809b317d0a933cdc577f710254211ef97"
+  },
+  {
+    "path": ".github/workflows/customer-email-focused-proof.yml",
+    "bytes": 3916,
+    "sha256": "b2910f84250e7cabcf4179c4714bdb029f41d8ec0fefc2b25d53dcf64daba9f1"
+  },
+  {
+    "path": ".github/workflows/customer-source-intake.yml",
+    "bytes": 10732,
+    "sha256": "417e78dccb9ed49e422b7125e2fe063d56ba5835cf42d61fc37c5f1bba9fec63"
+  },
+  {
+    "path": ".github/workflows/pr-validation.yml",
+    "bytes": 293,
+    "sha256": "8645e3bae51218b468c15c026360f8b2befd29813236e10d30def30bcee68cff"
+  },
+  {
+    "path": ".github/workflows/publish-image.yml",
+    "bytes": 1270,
+    "sha256": "6f6478e8d2af88332c850a5d15c3679c2b12ea14a594c3d1f73518769d8b67bf"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 86,
+    "sha256": "363bbccb4453446e08e3f918755199c089110fd6e784f542a12f2ec0c646330a"
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 2046,
+    "sha256": "d51551e42cbc890ba4a85327e40db07772be8500b05f03233bc0194578a5943a"
+  },
+  {
+    "path": "Directory.Build.props",
+    "bytes": 515,
+    "sha256": "6c297effd2befe5612e4bc6330bf9c97469dcc9892c5dc8dba5770e70d07dd4e"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Authorization/CustomerPermissions.cs",
+    "bytes": 2366,
+    "sha256": "cec08e59670526a20199b81a677fbb86a2970dea139c93ae7e42ccb0a19263a7"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Controllers/AddressesController.cs",
+    "bytes": 5773,
+    "sha256": "4e0c786744aedee3bfb4d2ac15636fb1566fd6b3ad6b7cb053234c9c99d11b92"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Controllers/CompaniesController.cs",
+    "bytes": 4165,
+    "sha256": "159245eab0708896ec81997cdddf659c318884966a3256e76b158caa66dbd918"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Controllers/CustomerRelationsController.cs",
+    "bytes": 8175,
+    "sha256": "426baa3bae42449efd77662ac6e28ddb25dfe9e276f207b39b8d3fe9ee3a5f0a"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Controllers/CustomersController.cs",
+    "bytes": 12484,
+    "sha256": "fb70eb9ca0083a80eb72c6237292d821288d30c3f30e084502f3c6bd934e9f86"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Controllers/EmailsController.cs",
+    "bytes": 1553,
+    "sha256": "ca5ac4b95b905a4b99fa2c65ad203369a0a47ff132491a52116257e3831d46e9"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Controllers/QuotationProfileCompletionController.cs",
+    "bytes": 4197,
+    "sha256": "bca5697e2aefdfc416cca26b53fd5ed20c02fa7bd67390e1cb9c0c0d46d133cb"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/CustomerCreateReplayService.cs",
+    "bytes": 4531,
+    "sha256": "13f6fd4e16add22db3f3b5719cb15e50cbc0f48ee7902c3372b64af5506737af"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/CustomerOriginalBodyReader.cs",
+    "bytes": 8534,
+    "sha256": "26d93a9a5bbc61b2dfb13c1516ec925e955e68c01d92c324795f75b98dcaf16f"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Dockerfile",
+    "bytes": 1302,
+    "sha256": "87237d7295311a5050e48b951456b1a2ba5fe7760566c7e82f1938610e970d87"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Legacy.Maliev.CustomerService.Api.csproj",
+    "bytes": 2110,
+    "sha256": "bd4fd6a83fb9967d057c164611bf93c9018344db316dc7ddc50667c55e31b810"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/OrdinaryAddressPrimitiveMvcJsonMetadata.cs",
+    "bytes": 2220,
+    "sha256": "22b42384d4cfb3661bcd75af05752e9d099467a671b14749646a68f0bf27cf53"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/OrdinaryCompanyFieldPrimitiveJsonConverter.cs",
+    "bytes": 1066,
+    "sha256": "755c9f223d0726766d5a5c57f4e30aa7c4e531ff3926d5946a0700332d076624"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/OrdinaryCompanyMvcJsonMetadata.cs",
+    "bytes": 3497,
+    "sha256": "b30573d7cc0f3d04756384f77a09bbb52ed7d211f8cfdaab0c31f33ee5608b33"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/OrdinaryCustomerContactInputFormatter.cs",
+    "bytes": 17803,
+    "sha256": "aa0ca5ea5344d83bb54b2f88745fab02e2f0fa41e55eac8b431285ba160bf1ad"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Program.cs",
+    "bytes": 3829,
+    "sha256": "77f9d333ff5805e3518d45ee3a231849318220a8fdc7bc0396e77ea059f940e9"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/Properties/launchSettings.json",
+    "bytes": 618,
+    "sha256": "3d5744d3d6ffce5b0a1a1b30d81543bda5ddc6146fd7ee9d1592c3b769210a40"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/appsettings.Development.json",
+    "bytes": 119,
+    "sha256": "817db0bf2ecca78364c41dbaf7949bf2504cf47a1c3d0d54f3be8178fefc030b"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Api/appsettings.json",
+    "bytes": 398,
+    "sha256": "d23c8ea8e5ec65dc0425ed341a99eb2d4460bc922b42a45b8201ddb6a68d3442"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Interfaces/ICustomerBoundaries.cs",
+    "bytes": 21819,
+    "sha256": "d7f42a1655c74fa99287fae2eb2965969ead275040fd04770b9f54c8aaf8bcd3"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Interfaces/ICustomerRelationEdits.cs",
+    "bytes": 1365,
+    "sha256": "b35d02e3e7f6961900b5f07e63c24e843e85ff135f9da33cac9cb5978cf27ded"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Legacy.Maliev.CustomerService.Application.csproj",
+    "bytes": 476,
+    "sha256": "5cb99ca1a2263cd0668ca93957fed80806ec430e7c07ec1671118ee367831fcf"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Migration/CustomerRollingAvailabilityReview.cs",
+    "bytes": 9658,
+    "sha256": "17a45fc353f8a6a0eae0bca87a392a66e588caecb0ae44bd7ae745a8e61c486b"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/AddressCountryIdJsonConverter.cs",
+    "bytes": 1463,
+    "sha256": "feacc75443c82b6fcdbe063c13bab3cfa908d6b8e0c2fc04eedfa19be0217b62"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/AddressLine1JsonConverter.cs",
+    "bytes": 1304,
+    "sha256": "8624472452c5c24f5008c741e7a8228a123eaa1544663cefe372449a882da3cc"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/AddressLine1LengthAttribute.cs",
+    "bytes": 1495,
+    "sha256": "7ef5e02aa6d265aac60c280598eb90b6bb1745dcd9d057ba2af9d9883d859ad0"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/CompanyFieldCapacityAttribute.cs",
+    "bytes": 1247,
+    "sha256": "233afa93da15300a4cbaf387c3942f76dad5b1e2a1d1571637181e5bd1fa2b89"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/CompanyNameJsonConverter.cs",
+    "bytes": 911,
+    "sha256": "e85031e7eebc4481ef750e6af1e69f40478be393e5402eab074f9d60c198d9d1"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/CompanyNameLengthAttribute.cs",
+    "bytes": 1536,
+    "sha256": "4f59cbd62fbe7918532049197110943ee236ac9ec6adf273de9737abdf4ef212"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/CustomerModels.cs",
+    "bytes": 5783,
+    "sha256": "d9e8bfedf05d2d49d60386ef9588f7cf6748b0f93f418f50e9672214b1178d9a"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/CustomerRelationEdits.cs",
+    "bytes": 5193,
+    "sha256": "a98f2e32b38ff3461acb25576eb33aab265549208769ec9a7467159f92c78876"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/OrdinaryCompanyNameJsonConverter.cs",
+    "bytes": 1627,
+    "sha256": "f3821876c9b64619d2213bc70cbf08f710a7ea64c9c0c1342263a82909df36e4"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Models/QuotationProfileCompletionModels.cs",
+    "bytes": 2296,
+    "sha256": "fa54e03554b4733028744dd3bd2c3dcd957852b04e44ec70a425bfad6cc39d50"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Services/CustomerApplicationService.cs",
+    "bytes": 7655,
+    "sha256": "0992f77b30e8bd3fb18123242e8bcd22c93e3292434edd50ff56aac558989028"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Application/Services/CustomerRelationService.cs",
+    "bytes": 2859,
+    "sha256": "6e86151e218985fd8f76d74926b15324515daf11c8694145bf3fba55de70f2f4"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/CompanySourceConstraints.cs",
+    "bytes": 644,
+    "sha256": "7834a0a588e10c079e6f85e27dd8d47c8b905ddc77f328748955ae155898942f"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/CustomerCreateOperation.cs",
+    "bytes": 931,
+    "sha256": "b54c497cd352e791068ed1b9f86435c7c2c32832c37f2b8ade92c77eea8329d6"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/CustomerDbContext.cs",
+    "bytes": 7590,
+    "sha256": "4f33a8c15cc5b1241ee42327a4945260c775e3c3d34939ab85f29afa8963c82f"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/CustomerDbContextFactory.cs",
+    "bytes": 930,
+    "sha256": "90e9632c85633609ca6be4e66d52de7948fca76ba51025d4cd53b7011bd0ea44"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/CustomerEmailComparisonCaseFolding.cs",
+    "bytes": 24443,
+    "sha256": "47e4199b9b7370d6cebb580a0665c686e704514eb9d97416ca395a35b11bcbb2"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/CustomerRelationRepository.cs",
+    "bytes": 8618,
+    "sha256": "abe2f4a3bd5033f4c33f145ea7e3d01a8b583443389f90c023b0164c8def76cd"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/CustomerRepository.cs",
+    "bytes": 22861,
+    "sha256": "64a9fc86d4525e6f52fd5ab925dd7b8dee71d70cc67601e7242543a01c08367b"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/DistributedCustomerCache.cs",
+    "bytes": 2616,
+    "sha256": "87de61003e9e4acf68427265fc2b87574e4f40ceaf7a4da0f1741db30ac28744"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Legacy.Maliev.CustomerService.Data.csproj",
+    "bytes": 1168,
+    "sha256": "863c9a974857e265c7039aa2aeba086da7578d79856e6e4413d24236c760657c"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260715040653_InitialPostgresCompatibility.Designer.cs",
+    "bytes": 9589,
+    "sha256": "0d85cb85ba1669fcd1f4f10c590f3b4d303c26b41061166937cd7e0d57c894b2"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260715040653_InitialPostgresCompatibility.cs",
+    "bytes": 6919,
+    "sha256": "c3fad934b5d92d57584936b4032c78d05d07bb7bfae0e09f55b647ab3807ce82"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260807140250_AlignUtcTimestampColumns.Designer.cs",
+    "bytes": 9713,
+    "sha256": "d7de9490db7302380c59c58299d8b1612e91b640743e0fe39bf3873b8d23e80d"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260807140250_AlignUtcTimestampColumns.cs",
+    "bytes": 4704,
+    "sha256": "27ec9b255bf432a77863549d4a5c9006b4d5b3a4e3b75ab57b8dfededbce37f0"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260901142048_AddCustomerInternalRemark.Designer.cs",
+    "bytes": 9885,
+    "sha256": "42bda16942b6d418b5515395491d0b311082a7f1a58fb685d1658054a61346a8"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260901142048_AddCustomerInternalRemark.cs",
+    "bytes": 821,
+    "sha256": "b54a58ed44c12a09f06cca834018c372deba8424837495d869bebafeb31b31dc"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260926135021_AddCustomerCreateReplay.Designer.cs",
+    "bytes": 11035,
+    "sha256": "8314e7a629e6f183079501eb6411e2781ee06c1c3b6fa974f865ffc6979e527f"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260926135021_AddCustomerCreateReplay.cs",
+    "bytes": 1553,
+    "sha256": "71c47199c53810b62e589b9776cc7429fec90d77ca4ad64d3f32bae0184b1fb9"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260927135317_MapNativeCustomerXminRevision.Designer.cs",
+    "bytes": 11242,
+    "sha256": "ad6b4df131cff1a8a03dacf78d83e0e5343b5b1bac1e62b319d21c6f9b38ddc3"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260927135317_MapNativeCustomerXminRevision.cs",
+    "bytes": 718,
+    "sha256": "01c845a1194679cfbd37ff8832d7b8039fa406a2b5f44c1c4d3c53d253831377"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260930050259_AddQuotationProfileCompletionReplay.Designer.cs",
+    "bytes": 12413,
+    "sha256": "2016a01a432b6fcc08de51832fd87e10e57027e1d5d1c4f385c27c0b913febf3"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260930050259_AddQuotationProfileCompletionReplay.cs",
+    "bytes": 1690,
+    "sha256": "94c7c42ee0a6c057b5f7b409fbe414ac02d6a8cec4eab6547b18282464023b17"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20261024150000_EnforceCompanySourceStorage.Designer.cs",
+    "bytes": 13038,
+    "sha256": "effb43b0264da65a14bb993f1e703d7b5efe47ae28a124f186b2fdf7da960570"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/20261024150000_EnforceCompanySourceStorage.cs",
+    "bytes": 12719,
+    "sha256": "6f5f3dd97d809ebddca5c4fdc98041fbb4388a70a529d0d165c3d5bb17ab2db5"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/Migrations/CustomerDbContextModelSnapshot.cs",
+    "bytes": 12917,
+    "sha256": "208f45fa79c738fed5e9b5151b92e7185342141ad96415d5e3b4213232f21750"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/QuotationProfileCompletionStore.cs",
+    "bytes": 17454,
+    "sha256": "8f5fa644223f5fcb274f7fd3c37355129332482e99c343ce1ee04a113ed42972"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Data/ScaffoldCustomerContext.ps1",
+    "bytes": 2716,
+    "sha256": "44fa1a21c5884b296a8e4857ea185f8d8011290efc11cf1ebbfabaca0be7e5d8"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Domain/CustomerEntities.cs",
+    "bytes": 4984,
+    "sha256": "d191de45db4d4bba5ff5d1938a5e168f03444e99a3a3e8f365934411e27b77e8"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Domain/Legacy.Maliev.CustomerService.Domain.csproj",
+    "bytes": 327,
+    "sha256": "6304d366851c928e9f23aa67d796211460b9577b73b7775dc56236b71b708d50"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Domain/QuotationProfileCompletionOperation.cs",
+    "bytes": 963,
+    "sha256": "13df9031878942e1efc0e42a630db1e7f56cab61e794ed4a1ebcbd13cf062a51"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Application/CustomerApplicationServiceTests.cs",
+    "bytes": 10854,
+    "sha256": "fefbdbc0722e53d7ecbdb6031703ee10ceca03044b317841eb31c4e8fb811206"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Caching/DistributedCustomerCacheTests.cs",
+    "bytes": 5443,
+    "sha256": "ad3a50cc0579463728227ba01b63b77cfe798ba8a08646400f3d782cef97b575"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyOrdinaryDuplicateNullReferenceTests.cs",
+    "bytes": 12333,
+    "sha256": "d5c8a2e5ef81ce838211f3e3c9227ec923965beb38814c03f4b9dc40cc92b4cf"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyOrdinaryMvcMetadataControls.cs",
+    "bytes": 23226,
+    "sha256": "b9c897239e466f761c68f71c1575eaba51267a9135e8b1b8ff5d704441f285b3"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyOrdinaryPrimitiveReferenceTests.cs",
+    "bytes": 4156,
+    "sha256": "4f8f57e33155b298803dbb2abb79e8fcf4288719c910cd9ab08400ddef58b63b"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyOrdinaryTaxRegistrarMetadataTests.cs",
+    "bytes": 35363,
+    "sha256": "8b76cff8845d02b3725f10b5ce2fac287a44e0c3fe82280ead9fe7bafc8ea695"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyOrdinaryTaxRegistrarReferenceTests.cs",
+    "bytes": 18301,
+    "sha256": "d86f5183a72f0fe14dbae3a816205b285d480dc919ed5266d5aecf5fd7f6e805"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyOriginalNullBoundaryTests.cs",
+    "bytes": 1998,
+    "sha256": "4fdc1398f53661aba5c97630af2ce9f18eedc7d0dd50cff835224ba95a59e7ab"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanySourceCapacityHttpTests.cs",
+    "bytes": 21130,
+    "sha256": "009b8230451b0a0f4e92c8f71e75b66165c444cb71e9579b334dac823aa87e24"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyTaxOnlyHttpTests.cs",
+    "bytes": 11640,
+    "sha256": "ee521a0794c38aa8f55197ed948e90abd2aeb195557710a9381d8f45b62d71d9"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyTaxRegistrarPrimitiveOracleTests.cs",
+    "bytes": 24684,
+    "sha256": "243963aefd630be2daa886dd9e23bf6ad87f80deffcb5707ac07f691e8c65ace"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CompanyTaxRegistrarPrimitiveStorageTests.cs",
+    "bytes": 9686,
+    "sha256": "fc00b482736d07170ea32120c9d9b568126d20ad82fa47a819b712b32b5083f4"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerAddressAttachmentLifecycleHttpTests.cs",
+    "bytes": 9523,
+    "sha256": "7ca9c16b7cd7395a124929ccf321f92f0d8aba96de387b4600647fa4cd61fbc2"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerAddressLiteralLineHttpTests.cs",
+    "bytes": 41935,
+    "sha256": "50b68a4cd9d4f3704fb8c80c762acd233dc9c214faff646f5a309c767edcd1f7"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerAddressOriginalNullBoundaryTests.cs",
+    "bytes": 5192,
+    "sha256": "050ca8e47808803a5676716e60b699099343515ff075fbd1ccdcda764c704dd7"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerAddressPersistenceHttpTests.cs",
+    "bytes": 10593,
+    "sha256": "c9ee9ffe85ee0e57378acf19bb7cf29734db12d7dc85648eef2c7c1718e25a6f"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerAdministrativeEmailComparisonHttpTests.cs",
+    "bytes": 21867,
+    "sha256": "c8863374d5013b5d0ce83c1af693ac2717e64bed6cfa3060f72f85cb735c80af"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerAdministrativeEmailLiteralHttpTests.cs",
+    "bytes": 17013,
+    "sha256": "2d2b7016e63ef840ce4c92a140b06bc799af69a7ca6ccd12f7bfb3ae83ccd969"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerCompanyFieldPrimitiveHttpTests.cs",
+    "bytes": 34219,
+    "sha256": "8cd10f262e1d3a87b1438760b7495aae54cc6c09764614001fffb8b0d23fa6a6"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerCompanyLifecycleHttpTests.cs",
+    "bytes": 8846,
+    "sha256": "ad611c0c91da214c4a88d47957a84c9991c33a1aab13e48bc4e6da3b2c6025cc"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerCompanyLiteralNameHttpTests.cs",
+    "bytes": 19137,
+    "sha256": "b11040ef4290dcaf8b6717ce24f4074c2fc2e73209f2b157a5076fb069f2435a"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerCompanyOrdinaryDuplicateNullHttpTests.cs",
+    "bytes": 42436,
+    "sha256": "fb666cbf4fc75d279d543e560f215c307f29bfa0185a684632a4b76557770915"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerCompanyOrdinaryPrimitiveHttpTests.cs",
+    "bytes": 15005,
+    "sha256": "a4a9b4f45aacb966479df2e3a5d9da7677e14333366188aa3bb383f714af7f0a"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerCompanyPersistenceHttpTests.cs",
+    "bytes": 9376,
+    "sha256": "d8859969862abe450cf54a7a61125a4e82730d1c5eee156c547d75547a74f77d"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerCompanyPrimitiveNameHttpTests.cs",
+    "bytes": 9904,
+    "sha256": "e6cfed35f6da4ad2b916c6595be8f8fef92c8378621ae77bdc32d9bd04288b86"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerControllerContractTests.cs",
+    "bytes": 6117,
+    "sha256": "585e6f71d09ae11af9ec6fada5d739c2b5aae33af2ef7ac60ecceef5b9315ba1"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerCrudHttpTests.cs",
+    "bytes": 10125,
+    "sha256": "fc2c2d8ad57e382b59a8471c106f66249324e3cc7fae54d5f120c0954984d281"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerDefaultPageHttpTests.cs",
+    "bytes": 27431,
+    "sha256": "a2b7474cb99627db777d3b8ec044ae27986c78833baf2e352451322cb07d9685"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerDetailAuthorityFixture.cs",
+    "bytes": 15413,
+    "sha256": "25ae6d6bcc8ec896e9218244a7988afdf558747d721e8df0aaa3fcbb7bf99562"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerDetailAuthorityHttpTests.cs",
+    "bytes": 13082,
+    "sha256": "06bfaf293fc6ed188729dcada83557333762a454b0c9355291c4d87d0a788266"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerEmailAmbiguityHttpTests.cs",
+    "bytes": 8128,
+    "sha256": "ea4633b42a774f3e3463a3f171d9d8c8833c8f6d3ec9be9ed44ca635f9d1119d"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerEmailCanonicalCaseHttpTests.cs",
+    "bytes": 19738,
+    "sha256": "7990448bba4134e3f32754fab4f8c0736a49db819e152a66f46d1f6ea3c447f9"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerInternalRemarkValidationTests.cs",
+    "bytes": 2039,
+    "sha256": "dc5d04378aee1588b238d38456a3f10f218dc015cf1bae32903320f93c6e3bb9"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerLiteralSearchHttpTests.cs",
+    "bytes": 10420,
+    "sha256": "aad7ea43c666eaebf5aa7921aac1742bb6a804785dd48cb961e8b5cc12c7439b"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerNameBoundaryHttpTests.cs",
+    "bytes": 9566,
+    "sha256": "ed3a8bb8e2ef3698ac6fd0bab63e4830e1c591394207100a5bcb23b41b031f61"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerNameLiteralHttpTests.cs",
+    "bytes": 32296,
+    "sha256": "709f99eab651948736c7f43f5358f9da7133d19a2bbd919ee0b4a8514f2dfc98"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerOptionalContactMvcBoundaryTests.cs",
+    "bytes": 57946,
+    "sha256": "4569a27baa7aa22a6e499fa5c926f240d3b04e981f481070c5594d09e4612737"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerPrivateConsoleConsumerTests.cs",
+    "bytes": 13313,
+    "sha256": "3883e5b220aa56c566ed28ccda3df77860c508c809b66e193b45f05863c7e07b"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerPrivateRequestObservationHttpTests.cs",
+    "bytes": 22649,
+    "sha256": "a0fdbd30ea11bd99d6103dee13bc2606197e43a578f31c6ce339b564cc132e1c"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerProductionPipelineHttpTests.cs",
+    "bytes": 6226,
+    "sha256": "2ed778b2630eecda79bf3662bab1b7a8b35edfb0dd2c9661989a46d3d641cc36"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerProfileDeletionIsolationHttpTests.cs",
+    "bytes": 13447,
+    "sha256": "39a5ad1c35c1afd0c3851f7bc3108cb55aaf37897a4808e4aba0a7f275692f47"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerProfileLifecycleHttpTests.cs",
+    "bytes": 12902,
+    "sha256": "778c88dc380513ba702d4e671e8c49467115004bd6b4069f865b9c9493dd8d8e"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerRelationshipFailureHttpTests.cs",
+    "bytes": 7980,
+    "sha256": "7b525d7326bbd4569820bcd4958b968b8b241ba4598ace8d7a4683902e8babbe"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerScaffoldRuntimeProof.cs",
+    "bytes": 27895,
+    "sha256": "3ebccf90873037983cbf17128139ff0ddfe3ffad3c6aee687e1e6a8ced1ee718"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerScopedRelationEditHttpTests.cs",
+    "bytes": 45421,
+    "sha256": "a4c5641bb67e6b45a9b4e46e17249a295228194f7e63a86acb8ff43b328df4cf"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerSharedRelationshipHttpTests.cs",
+    "bytes": 12399,
+    "sha256": "8b3d9afa1c3a10e52dd58022ef6531296041f6624112d26ed42f465a99ef46f6"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerSignificantSearchHttpTests.cs",
+    "bytes": 17734,
+    "sha256": "fcb7999d1762b5590e3a53f92737a4bb2ef5a3abe67742399660934eb9e743a8"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerUnhealthyReadinessHttpTests.cs",
+    "bytes": 4561,
+    "sha256": "5de2833c5f08afa14f3203462dee3d1ef4e96306a8b97cef1234c64d53bf3196"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerVersionedAuthorityHttpTests.cs",
+    "bytes": 6479,
+    "sha256": "a8cf53a523d0728c9f213833c5db6b30f223530073550ca3bbf7539d094fb6ec"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/ExceptionBoundaryContractTests.cs",
+    "bytes": 3405,
+    "sha256": "e2d210551f53932d46cdca2db0b7784e56a0064bccd2d7c950932d4dba3eebaf"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/OrdinaryAddressPrimitiveMetadataTests.cs",
+    "bytes": 4067,
+    "sha256": "bc8c93a152ac73e877abf9485bf80433790419a5748ae9c85edf45f84e372760"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/QuotationProfileCompletionHttpTests.cs",
+    "bytes": 50490,
+    "sha256": "0b3a2c6ec6642783c75c2313faba5a8bff26cec63264854ea8b77849945a43f0"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/CustomerJwtExternalizationTests.cs",
+    "bytes": 6621,
+    "sha256": "422018339d0f08c296a8cc83a011308d2b7bd7a4ac31483dba5883ea87e29afc"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Data/CompanySourceStorageMigrationTests.cs",
+    "bytes": 25661,
+    "sha256": "ea14bb6cb730b5c5dde9c4a1d3e40a2c10d38da5de4c3342a16f54ab62be2d6f"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Data/CustomerCreateReplayPostgresTests.cs",
+    "bytes": 11607,
+    "sha256": "6b94eca55ab2febfec822e05237de2ce2326e74e71bdca6156761de5c218caeb"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Data/CustomerCrudPostgresTests.cs",
+    "bytes": 10828,
+    "sha256": "b3c89e4d8b1ef9beb0af0a07243dd81a10287ed1f63e2d927fb975bab5f572a9"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Data/CustomerModelCompatibilityTests.cs",
+    "bytes": 4872,
+    "sha256": "634d0f63ad7104142b4358a7840a8301d77bf18a3be6563003713ea5389638cd"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Data/CustomerPostgresMigrationTests.cs",
+    "bytes": 22019,
+    "sha256": "ecd30822655e1a767100969e2aac7f9505f863c38d9ca1ee1e80223fc275ba0a"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Data/CustomerRevisionPostgresTests.cs",
+    "bytes": 10252,
+    "sha256": "fc061271fea46419b733a48ac0dd13c3c3fa2214c71959cad81248a517a1a5be"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Data/QuotationProfileRetryPostgresTests.cs",
+    "bytes": 10956,
+    "sha256": "6c0b2ae77397d87be1e1c29e23822052b5086d41076be58d847b2d3ac9faedd2"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Documentation/CustomerDocumentationHttpTests.cs",
+    "bytes": 8594,
+    "sha256": "b5d4fd3b71ba367286b84fd8f40dc59296e56775590d66ae80138a5d4bf96d94"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Documentation/CustomerGeneratedDocumentationIsolationTests.cs",
+    "bytes": 3151,
+    "sha256": "a904a8a72cf551ebf4681a45294c80e4c2d8956ff6ed92abd72354f6d284fa8c"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Legacy.Maliev.CustomerService.Tests.csproj",
+    "bytes": 1747,
+    "sha256": "1fb4b0a2f0129e985f794fbb708e9232f54bff19233cf019147fcdd8b804b4a5"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CompanyOriginalBodyReaderTests.cs",
+    "bytes": 48983,
+    "sha256": "c36a4e17d2368b1e49f8ee30fa7e4d897e79dfb64c3f5651c220680c2c22de4c"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CompanyOriginalBodyResourceTests.cs",
+    "bytes": 19846,
+    "sha256": "782fc453e5d2aa0e6cba760227cabfedcc380790a4a82bc7e7aaac3ea4dec52a"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CompanyOriginalEnvelopeHttpTests.cs",
+    "bytes": 17583,
+    "sha256": "b080d181ae3e6931264d015d432192c8f79aaf5630fa5fdb695f6f4bc292ed4f"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CustomerAddressOriginalEnvelopeHttpTests.cs",
+    "bytes": 15012,
+    "sha256": "b0deee163727e91e5ffffb169c167917b858aadf81ad7457036340fff0c052b6"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CustomerOriginalBodyNative.cs",
+    "bytes": 4723,
+    "sha256": "57105b475c83d7fccef44c6efb8a3224883337cc3114d343ef09519741fff2d5"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CustomerOriginalBodyReaderTests.cs",
+    "bytes": 42006,
+    "sha256": "daf44de6e1427be5570142dc3e340ea620b2ef8887bdad52cece3c561d8fc4b7"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CustomerOriginalBodyResourceTests.cs",
+    "bytes": 21176,
+    "sha256": "4a7bd85e75ef1ad0299a586065a95e6f180f50a5f2babd72e9553e21378866ed"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CustomerOriginalEnvelopeHttpTests.cs",
+    "bytes": 17656,
+    "sha256": "187e791ba6aea7e497fb7374e36338674367ac157d736a9b594dc9404a0ae279"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CustomerOriginalInputOracle.cs",
+    "bytes": 7954,
+    "sha256": "8159c88275e6abc1eaeb0a14c832096cc44ebfecd1189cb5b2c2b97a18331e84"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/PublishWorkflowPermissionContractTests.cs",
+    "bytes": 2550,
+    "sha256": "ba565ec6f23ad6ed92cd6ee3ed36996d2d736f6362423201353d564081296308"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Startup/CustomerStartupInterceptionTests.cs",
+    "bytes": 6070,
+    "sha256": "e8423eef035572d99fc358080cb4a4eead8fd012b724f6cf95ec90f9c30161e4"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Startup/CustomerStartupProcess.cs",
+    "bytes": 9945,
+    "sha256": "72451fb6542144cc638c9d741114baff38948690d489bbc4928eeb5e308cd9d6"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Startup/CustomerStartupProcessTests.cs",
+    "bytes": 6323,
+    "sha256": "0185d274fe2bd7ada453a9f1decfc95a413690d2a2be8bc74a1b3df7d64ab5af"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Workflows/CustomerRollingAvailabilityContractTests.cs",
+    "bytes": 17849,
+    "sha256": "2eb6eba4d2b3d95852e43065f5a9864eb88379c482cbbcd396dd322cc4582e2c"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Workflows/DependabotConfigurationContractTests.cs",
+    "bytes": 2821,
+    "sha256": "d28e2ed7c3c39451d5f4f568c03ad1b577e5909f7a403f5402c7c99ae00da1f9"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Workflows/PublicationDependencyTests.cs",
+    "bytes": 3460,
+    "sha256": "d921b78f93956e829d74fa99b9a3e1d53c489f208a8aee2f88d834869785f1dc"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Workflows/WorkflowContractTests.cs",
+    "bytes": 48721,
+    "sha256": "b59c40c8b81ab573cc58873fab25f395d3ae0a9e731d1037dab1c6b677f10def"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.slnx",
+    "bytes": 531,
+    "sha256": "3dd9d03f4b3a0f929dce460a3dffedcfc4298eb1a4b5dcd4e88cb7b71cbdc5e8"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4092,
+    "sha256": "b9ea2c38945e726e0f524fcf64a74671d3d1d327d01a1b7eb3a2963db7887566"
+  },
+  {
+    "path": "docs/address-literal-line1-current-main-proposal.md",
+    "bytes": 5312,
+    "sha256": "284ff56440c4562c3d742cf75ec2f145e87bf230891c0534198761455160d922"
+  },
+  {
+    "path": "docs/cnc-tax-only-company-parity.md",
+    "bytes": 8508,
+    "sha256": "27ee2d83b9cdf8f0588bdd962acc0e04104f3911481c9bfa2a911221273306e9"
+  },
+  {
+    "path": "docs/company-ordinary-duplicate-null-mvc-compatibility-20261011.md",
+    "bytes": 2895,
+    "sha256": "9de213d718c8f118f6790b8c5443e844c954efaf1af08f2abfcc218465021f4e"
+  },
+  {
+    "path": "docs/company-ordinary-primitive-source-compatibility-20261011.md",
+    "bytes": 3261,
+    "sha256": "ae1a7a04b4e01a35bb5370182603c21f81442685856f8ae110003c8e1637de8b"
+  },
+  {
+    "path": "docs/company-ordinary-tax-registrar-null-mvc-compatibility-20261011.md",
+    "bytes": 3474,
+    "sha256": "a6af29a1e1ff02f0ab77def0a4f1f5fd8123810bfd6b4c79418bdf32430f29d4"
+  },
+  {
+    "path": "docs/company-paired-field-primitive-proof-only-20261011.md",
+    "bytes": 3204,
+    "sha256": "0ba5fb6b313c9dbe2e7f3f8db51183b2b726f4345caba40d8ca470a8c3c7921f"
+  },
+  {
+    "path": "docs/company-primitive-admission-boundary-20261011.md",
+    "bytes": 2234,
+    "sha256": "5375e0be8f56d025c196d7e4a4ed92b747842264479d6eb08b08450db79993ef"
+  },
+  {
+    "path": "docs/company-tax-registrar-primitive-mvc-20261011.md",
+    "bytes": 5720,
+    "sha256": "2d16414b3628a55841cf361e8483f9ef9028544b10d0af3136a26fd013dcb252"
+  },
+  {
+    "path": "docs/customer-actual-scaffold-proof-20261006.md",
+    "bytes": 2880,
+    "sha256": "3b1fd4c973069d4a7785dfac9a34d42441395e1980c92462b1e78a4a13ec682b"
+  },
+  {
+    "path": "docs/customer-administrative-email-literal-source-20261011.md",
+    "bytes": 8166,
+    "sha256": "25c99c6c52262577ba1c538579590d6edc3d285f87af7af69dc53656b7d13730"
+  },
+  {
+    "path": "docs/customer-create-replay-contract.md",
+    "bytes": 1875,
+    "sha256": "db7d77a0426594cc53d860ff032fa74e0d345a07a8210c6410a3b357c25b602d"
+  },
+  {
+    "path": "docs/customer-detail-authority-design-20261001.md",
+    "bytes": 14624,
+    "sha256": "c45e9755b2c3f0324eee86d6851d942bde405d8824e0435e916dff6aa7f17087"
+  },
+  {
+    "path": "docs/customer-kernel-route.md",
+    "bytes": 6518,
+    "sha256": "7ae7cd86827a106f56a48e8f71d15dbfa780140c6736dcf9b8d67b60e2497275"
+  },
+  {
+    "path": "docs/customer-net11-migration-review.md",
+    "bytes": 2144,
+    "sha256": "94301db6954b1a9f333f12f67102f303cfb0fe1a02c9506e13d0e6ec1c186495"
+  },
+  {
+    "path": "docs/customer-omitted-size-source-20261011.md",
+    "bytes": 3785,
+    "sha256": "eaa524e2e48d77cb0f6a0bc03fc93a45d500ab4cdb016769a530b469f4c30374"
+  },
+  {
+    "path": "docs/customer-private-console-source-449.md",
+    "bytes": 3324,
+    "sha256": "a2d9e5de59288fbbe02b7ac4884ab1d4713d8260c3847c809e698a894e057604"
+  },
+  {
+    "path": "docs/customer-profile-revision-contract.md",
+    "bytes": 2198,
+    "sha256": "1011c0a9191fcba57fd1e8184fbbabaebb0a63687fbbe0e7a86c8535d0c0b21b"
+  },
+  {
+    "path": "docs/customer-rolling-availability.md",
+    "bytes": 4181,
+    "sha256": "67c6e14dcd410cff2a2b7f525dfcc04f2f8d857b536cc57eaa088d889ea8fd5b"
+  },
+  {
+    "path": "docs/customer-sealed-source-intake.md",
+    "bytes": 3619,
+    "sha256": "7bf2d1d4bee6edca98e246ddaf2bfc49cb75a65dbb51afc635588d8a5e31fd76"
+  },
+  {
+    "path": "docs/customer-startup-private-boundary-design-20261002.md",
+    "bytes": 46413,
+    "sha256": "5baeb50ee20aeb6bb9c28ebe3b9fb6b5e2a0afc37533da5fcfbca4706dc3ae0c"
+  },
+  {
+    "path": "docs/licenses/Unicode-3.0.txt",
+    "bytes": 1995,
+    "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+  },
+  {
+    "path": "docs/original-native-logging-source-cohort.json",
+    "bytes": 12064,
+    "sha256": "7ed08fa93fcfdb5df571d250c26cd4c35a8ccddb7702c0cfa4a6b0e1fde99b81"
+  },
+  {
+    "path": "docs/original-native-logging-source-cohort.md",
+    "bytes": 801,
+    "sha256": "30497becc0fa95d788cdbeb036016e4c71ce63285fd20f90cc94df0f17e0de5f"
+  },
+  {
+    "path": "docs/publisher-validation-adoption-20261001.md",
+    "bytes": 8205,
+    "sha256": "26a62d7436c425eaf15acaa8e8094924f9bf4e1cc8e6b5bd37f5988d2b23ab56"
+  },
+  {
+    "path": "docs/quotation-profile-completion.md",
+    "bytes": 10518,
+    "sha256": "be472cc6618b9b7e6d01474a82e806b48e81e9754d22dd1167fa9fe70ef269bd"
+  },
+  {
+    "path": "docs/scoped-customer-relation-edits.md",
+    "bytes": 9697,
+    "sha256": "322d112a97d8dcda829a321383f95d007ba447c76c6f31e508a1dcd3e797ad4a"
+  },
+  {
+    "path": "nuget.config",
+    "bytes": 197,
+    "sha256": "aec93b5637ab6d62470979a008990a4a336a287ab83a3f2541849ae735674055"
+  },
+  {
+    "path": "review/customer-rolling-availability.json",
+    "bytes": 321,
+    "sha256": "737577a6437e9c6fd6b3e54e335550f437407f8af6d4a510d046943285260438"
+  },
+  {
+    "path": "review/customer-source-intake.patch",
+    "bytes": 7176,
+    "sha256": "3e754d067c1b0a4493df46dfc7610be1d4cff95259fcc1cb30d1d5fbc025738a"
+  },
+  {
+    "path": "review/customer-source-intake.preimage.yml",
+    "bytes": 4622,
+    "sha256": "2fa0a51f9bf6d1273790e50c195df40527a32d3e166f2fca219ad293d3c9b741"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/CustomerAdministrativeEmailComparisonHttpTests.cs.txt",
+    "bytes": 21935,
+    "sha256": "7bd2fe8e1008ab8da76c0783d3c552e49e846e0bb3cceb4efffe7f202a9ad318"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/CustomerEmailCanonicalCaseHttpTests.cs.txt",
+    "bytes": 19962,
+    "sha256": "23989479e178b0a0b5628f00578ec3ca163f6568e69ab360bb8a807be39d0483"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/CustomerPostgresMigrationTests.cs.txt",
+    "bytes": 22057,
+    "sha256": "e1e11de82bb805212726a58443f5026be17f05991b29866728004798596bef9b"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/CustomerRepository.cs.txt",
+    "bytes": 22853,
+    "sha256": "e2ded23908eaf7143806d8e551375d5f45f764d17765f2657daa17f43f0f2c8c"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/customer-address-focused-manifest.json.txt",
+    "bytes": 228415,
+    "sha256": "c4a3a38969826f5b112b522b7ec9481c33495cab794e8162eefb695ead828818"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/customer-company-focused-manifest.json.txt",
+    "bytes": 225651,
+    "sha256": "6677650da29c41f1b7260b3523a13bcf39417249f1217e549788e05b3a4ebf1d"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/customer-default-page-focused-manifest.json.txt",
+    "bytes": 192203,
+    "sha256": "1bcf782c03ddc6503be86c7aaa7fa55c89ad9c011f8284b596cfaab2b0b0fbeb"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/customer-email-focused-manifest.json.txt",
+    "bytes": 212225,
+    "sha256": "800fbb059ddb6e0a9020d82c99488ccafc247263c9439d014bd620e20747f79d"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/customer_artifact_transport_profile.py.txt",
+    "bytes": 23120,
+    "sha256": "f4ab5bcccedffcbc56697eee6fe45f420c4be4a7cd8bc39e2b3312455666c449"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/test_customer_artifact_transport_profile.py.txt",
+    "bytes": 7759,
+    "sha256": "4f7ec70aef84cb8892cb0c896e8ffab9692ff75b6eca90f79246a2e2eb286dc0"
+  },
+  {
+    "path": "scripts/ambiguity-predecessors/test_customer_optional_contact_focus.py.txt",
+    "bytes": 52181,
+    "sha256": "b731c2ef009121207ff5cdd5069a415298f4b96655a20ed00039e1855d40cbbf"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/WorkflowContractTests.cs.txt",
+    "bytes": 47530,
+    "sha256": "32b0beebd58a8d9d640691206c982a079ab68da4c5f3d92637981bb5b51aab84"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/customer-address-focused-manifest.json",
+    "bytes": 220763,
+    "sha256": "ffc4243e594a47320a97200be172d2898e8e1e5a474f004346f7380d590545d5"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/customer-company-focused-manifest.json",
+    "bytes": 217999,
+    "sha256": "ed1f5aa91e86af0533b1b335ec2a63ccacbc23b1f9b1bafc15130e902e290633"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/customer-default-page-focused-manifest.json",
+    "bytes": 186217,
+    "sha256": "c9aee0f3dd40de3b7c6aa3b1623177dc9b574e26f2955360f5a1507f8ac19d47"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/customer-email-focused-manifest.json",
+    "bytes": 206056,
+    "sha256": "98c95c1624468c2623e519cef0bc60671b9b668cc62dbc81611bca707401f755"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/test_customer_optional_contact_focus.py.txt",
+    "bytes": 51789,
+    "sha256": "4262c0b704221a9805485ce7028bc545bcd5c5529633e4c8434fd6ab7cb10268"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/verify_customer_address_focus.py.txt",
+    "bytes": 7226,
+    "sha256": "3ae7e0deffdafe4aeb38870dade604067db0394b1e2797d6de29c836557f78f8"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/verify_customer_company_focus.py.txt",
+    "bytes": 8213,
+    "sha256": "c88250b597e2a0855e10f885cb50fe5d703eca3c1a1e5aee094995f00de9dffe"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/verify_customer_default_page_focus.py.txt",
+    "bytes": 4386,
+    "sha256": "7780f8dc6d10a6d4ecbcb3b6b7a7150d9ffca0f888e49a615ab2a11f5e6d3505"
+  },
+  {
+    "path": "scripts/artifact-transport-predecessors/verify_customer_email_focused.py.txt",
+    "bytes": 9463,
+    "sha256": "5ea7d087156bd3754b60ac77033ea0ac9e4b32a1bb29c704ba99b91c44153824"
+  },
+  {
+    "path": "scripts/capture_customer_default_focus_resources.py",
+    "bytes": 12198,
+    "sha256": "74d736881ad7a0492e44584357f028cc570461bf2399b3fd35da68ba1d4e2aa2"
+  },
+  {
+    "path": "scripts/customer-address-focused-manifest.json",
+    "bytes": 236729,
+    "sha256": "4dc2a49d09f976ddaaf5b7ddd0746f3197a8a097cbbe88008e8e391f40094074"
+  },
+  {
+    "path": "scripts/customer-candidate-policy.json",
+    "bytes": 250519,
+    "sha256": "ad4d2c21a3ad7c2dff819d04bac6913874d61db0bc2b410454169a583527655a"
+  },
+  {
+    "path": "scripts/customer-company-focused-manifest.json",
+    "bytes": 233965,
+    "sha256": "1da6cacfb93a6af7204c1653d901cbde2a1fc83976e0b8282c91478280bd7dfa"
+  },
+  {
+    "path": "scripts/customer-default-page-focused-manifest.json",
+    "bytes": 198970,
+    "sha256": "9a602a2ea866c9282d270469a768f476585d4ec86a66579483a5425ae1b74a5e"
+  },
+  {
+    "path": "scripts/customer-email-focused-manifest.json",
+    "bytes": 218985,
+    "sha256": "4092ff54977b9195480e9f7f29b5feff7c0a1e03997c6fcda217fb3f0a87f6ed"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/README.md",
+    "bytes": 7676,
+    "sha256": "1b0e6e88f2624af3bfc2cc1b29d5c569c30cdae5ad80a8ae31541e47ce864be0"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/build-stage.json",
+    "bytes": 6924,
+    "sha256": "eaec53cbe7f2744aa24aaa75a7636c6978a7bf2eafa3b1f8d85089e5ed257147"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/customer_build_admission.py",
+    "bytes": 11722,
+    "sha256": "fcbcd987bd46ba500f02a37f3a87d47cb06dd334a7324aee0ab7814a29d870b4"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/customer_build_guardian.py",
+    "bytes": 18111,
+    "sha256": "b6b4efc9416b6c416d35ad312d2c06eb15dc70b3fbbe230fba96093e76f204b2"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/customer_guardian_process.py",
+    "bytes": 13051,
+    "sha256": "b4c1aa5ccf7e44a920d63bd68d23a3645876171c0599bfb57bf1fc4c704c7489"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/customer_native_build_driver.py",
+    "bytes": 24903,
+    "sha256": "45d44931173d8d060c6c5a90ea36bad5ff4ecbfbed0fb0d6afd67b5a2e3da2a0"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/customer_owned_build.py",
+    "bytes": 31901,
+    "sha256": "ead09deb55bf1f6fa7a1076781070f612900a37899c36c2bb48fcd3c43724408"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/driver-manifest.json",
+    "bytes": 3399,
+    "sha256": "eccc5ddac7342c0297c177945030426fabca183455901021463d084d2eefe079"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/input/customer-candidate-policy.json",
+    "bytes": 290152,
+    "sha256": "e0af0d56bc14f48ec7e7e80d445283faa942d2a80c6ab8caee39d45b6937a840"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/input/customer_source_intake.py",
+    "bytes": 19391,
+    "sha256": "db52060501053e7eeec624743b040fa0aa2818e0e92fd462800a904f54a744c7"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/input/sealed_source_capsule.py",
+    "bytes": 12296,
+    "sha256": "44a8a5accac9da11422d606be02fe28487642215df511b5f1c4284296a453ee2"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/input/verify_customer_null_association.py",
+    "bytes": 4582,
+    "sha256": "ae35a1ffb0a07cb2cc79236a93cb5ea69a44e4fd21abad659bbdf9bd6ee52d08"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/supervisor.sh",
+    "bytes": 1285,
+    "sha256": "af6754f42357c98a4278a0f20b025e7f55cdf53500f92600b1062815d565be20"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/test_customer_build_admission.py",
+    "bytes": 10314,
+    "sha256": "111523a93b56167e8adbe091f9744e0704ebc461766d48798bea626025db30d7"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/test_customer_build_guardian.py",
+    "bytes": 17318,
+    "sha256": "eb714363f66956fc6263b91ea3b62e4b9f8afefad4d44122da68fd6223493d72"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/test_customer_guardian_process.py",
+    "bytes": 11198,
+    "sha256": "b4884b65047259108d0acc788bebc3b46c2ee785390bcea0d9704946cebfaeb9"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/test_customer_native_build_driver.py",
+    "bytes": 12488,
+    "sha256": "eb7352a13ff56507d6cea7a0d62079e4c9361be809c1cf6d09e78bf3f2860e15"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/test_customer_owned_build.py",
+    "bytes": 27419,
+    "sha256": "9ab66de45593728560cbac901055eb38bc3fa66963e292888a34210a516744e3"
+  },
+  {
+    "path": "scripts/customer-kernel-packet/test_customer_packet_seals.py",
+    "bytes": 3264,
+    "sha256": "d5edc69051ef8e59e080cc627fc9163f315f933e0a6d046ae63e08e288abddd7"
+  },
+  {
+    "path": "scripts/customer-kernel-source/README.md",
+    "bytes": 11781,
+    "sha256": "af5837ea57b72a0488c623ea0db7dfe1368931a2cb9402c169b6c36ec2060f3a"
+  },
+  {
+    "path": "scripts/customer-kernel-source/fault_controls.py",
+    "bytes": 38156,
+    "sha256": "92c4da3890901bc6b09b97905e2d70f34289fc245c2ac5e92253c9079867e4ae"
+  },
+  {
+    "path": "scripts/customer-kernel-source/kernel_only.py",
+    "bytes": 23431,
+    "sha256": "c61da7a397069e73b0fff919f87f9b1d944fa0a1ad8b40eb02487dfd194996a1"
+  },
+  {
+    "path": "scripts/customer-kernel-source/owned_process.py",
+    "bytes": 30161,
+    "sha256": "834cbb4f0380ef4460c9ff71b9632a952ab5a662d79074b6d35ff54484e8ce07"
+  },
+  {
+    "path": "scripts/customer-kernel-source/prepare_handoff.py",
+    "bytes": 9016,
+    "sha256": "025c28c2aa5d53e0c5da24a99f081a2ed8fb5b64e69c4f558ce3fe9f6d46a32d"
+  },
+  {
+    "path": "scripts/customer-kernel-source/repro_r3.py",
+    "bytes": 1040,
+    "sha256": "a3394cc60bd6cac5875622db2b87b9bcb35272283715c84817cc7fc8127281a7"
+  },
+  {
+    "path": "scripts/customer-kernel-source/run_source_controls.py",
+    "bytes": 2526,
+    "sha256": "afd44069abbbe3403783f448b7ebc9bcb8323c5d6f068c037dda4c790c17d561"
+  },
+  {
+    "path": "scripts/customer-source-intake.draft.yml",
+    "bytes": 10161,
+    "sha256": "4924f2e52d4c692c249d5d0fd43cb82f76bfe4422171bae2cccc686811e7e618"
+  },
+  {
+    "path": "scripts/customer-source-intake.preimage.yml",
+    "bytes": 4622,
+    "sha256": "2fa0a51f9bf6d1273790e50c195df40527a32d3e166f2fca219ad293d3c9b741"
+  },
+  {
+    "path": "scripts/customer_artifact_transport_profile.py",
+    "bytes": 31750,
+    "sha256": "4a16003b4881a5b1014fca106d8074d6893875a91e18ec4e0228409f8e165093"
+  },
+  {
+    "path": "scripts/customer_source_intake.py",
+    "bytes": 14434,
+    "sha256": "da3b1299a8f971db03eb712322f70b43647e8589b1fcb181c943b053eb7a42f8"
+  },
+  {
+    "path": "scripts/external_unit_owner.py",
+    "bytes": 27097,
+    "sha256": "9b1f9278beb9f9fbc6ae20fff2d356f6b588b8ebcfe905fc0faa867ef9f35162"
+  },
+  {
+    "path": "scripts/kernel_root_route.py",
+    "bytes": 50648,
+    "sha256": "c59501f58a1c2ff61a2dabc148ef045e52c54e42907f0b4cc10c8d7797a0aaa5"
+  },
+  {
+    "path": "scripts/publisher_recipe.py",
+    "bytes": 782,
+    "sha256": "466855f61134730f041d2e868ff4c24603e76a20c1769a76e49a8c66ab53defb"
+  },
+  {
+    "path": "scripts/sealed_source_capsule.py",
+    "bytes": 12296,
+    "sha256": "44a8a5accac9da11422d606be02fe28487642215df511b5f1c4284296a453ee2"
+  },
+  {
+    "path": "scripts/test_customer_address_focus.py",
+    "bytes": 4297,
+    "sha256": "507b40972b7f8a08a833a404529f312db2b6f5fb1739ba3d9fbbe0066eac4a22"
+  },
+  {
+    "path": "scripts/test_customer_artifact_transport_profile.py",
+    "bytes": 12113,
+    "sha256": "2bd8c6c5d833099473b5532d40a38617cda92ad9e4adba5cd006b2799fdb650f"
+  },
+  {
+    "path": "scripts/test_customer_company_focus.py",
+    "bytes": 9461,
+    "sha256": "6d7fdc87f46944593b2db02d83637c062dd7dc695ab57e00ef56edab07633a5a"
+  },
+  {
+    "path": "scripts/test_customer_default_focus_resources.py",
+    "bytes": 2121,
+    "sha256": "60bdfb32f21a750dcd51007a16148baca5c0a4762905ca342f1d671c40a2b0eb"
+  },
+  {
+    "path": "scripts/test_customer_default_page_focus.py",
+    "bytes": 4833,
+    "sha256": "03754bdfe386e185b827dbb6ffe6d640fb2acdc19c3f80c665c8a90090bf81fb"
+  },
+  {
+    "path": "scripts/test_customer_email_focused_validator.py",
+    "bytes": 11200,
+    "sha256": "9420b87ad2169203927ecf6ae4f940cd89a80c6b7b9dc96c4d6fa0cd084b2f9a"
+  },
+  {
+    "path": "scripts/test_customer_net11_successor.py",
+    "bytes": 6375,
+    "sha256": "4ac469532d772b06d86f6c3a9e2ac3d39d8c325b1892b1bd8efece2b35143507"
+  },
+  {
+    "path": "scripts/test_customer_optional_contact_boundary_focus.py",
+    "bytes": 18157,
+    "sha256": "685be05f502078dd5ddce8d3811aa233a83a3b9ae91299a1503566a849f3a61c"
+  },
+  {
+    "path": "scripts/test_customer_optional_contact_focus.py",
+    "bytes": 52506,
+    "sha256": "1ef15823efe9320b07149c40db4a63c843e8846f943deb8f626392393f37b45c"
+  },
+  {
+    "path": "scripts/test_customer_source_intake.py",
+    "bytes": 15530,
+    "sha256": "36d869f0ebb289a8056baa0404cbba5ba011331aeb7927f73776ca847965da4c"
+  },
+  {
+    "path": "scripts/test_external_unit_owner.py",
+    "bytes": 14525,
+    "sha256": "acbc5ee68b3cb3b592fe3f0713506d1c62a6ec6b0f5cff1448f6ebda2d49f5f4"
+  },
+  {
+    "path": "scripts/test_kernel_root_route.py",
+    "bytes": 19075,
+    "sha256": "3eca8c9466cf432a6ea7cdf7d2e29e414b34f7fe483be004885d5668a75dd789"
+  },
+  {
+    "path": "scripts/verify-runner-coverage.py",
+    "bytes": 2073,
+    "sha256": "d4dad783c83efc6c22df4abc6dacf6879456b18c9c145145d725a3da5c3753c2"
+  },
+  {
+    "path": "scripts/verify_customer_address_focus.py",
+    "bytes": 7376,
+    "sha256": "ceb9d5b9ab7ebb2768eb5457666caad4f5bf9ac4e52b2f4199ec0f02f1b42e86"
+  },
+  {
+    "path": "scripts/verify_customer_company_focus.py",
+    "bytes": 8306,
+    "sha256": "4a79b91dd2187776ec098cc2c76c49a874bf21ddfb4aee2e83bd67ccd5624833"
+  },
+  {
+    "path": "scripts/verify_customer_default_page_focus.py",
+    "bytes": 4479,
+    "sha256": "6c73d245afeb5f58a8e481b74d4c5fcf1498730415f40f8a3d350759ceab9dc1"
+  },
+  {
+    "path": "scripts/verify_customer_email_focused.py",
+    "bytes": 9683,
+    "sha256": "0f923ebcc430dbf926d27f7fec1658634d87b300d483b28dbeca9c7bcb19bc5b"
+  },
+  {
+    "path": "scripts/verify_customer_optional_contact_boundary_focus.py",
+    "bytes": 13528,
+    "sha256": "92f17222951185a2793b6989c79ff121be00d9d0c34e9a618bee60135d00ee96"
+  },
+  {
+    "path": "scripts/verify_customer_optional_contact_focus.py",
+    "bytes": 12822,
+    "sha256": "f5d8dbe2275d160f5769563d194821d4dbe49875f4b7b84437f9162f86e2ebfc"
+  },
+  {
+    "path": "tooling/CustomerStartupPhaseProbe/CustomerStartupPhaseProbe.csproj",
+    "bytes": 296,
+    "sha256": "2ccdbb861078ae629ae04856506b94c0f2088de50e5bb8f0c0cbf5e59d690c91"
+  },
+  {
+    "path": "tooling/CustomerStartupPhaseProbe/StartupHook.cs",
+    "bytes": 3237,
+    "sha256": "112a4b454783fa473a5734dbe95c388abfad02120f2c70850a883b0debfb751d"
+  },
+  {
+    "path": "tooling/Test-CustomerScaffoldContract.ps1",
+    "bytes": 10660,
+    "sha256": "d793ecc3fcbf592e0407dcfc704b3b3add7f2a93b6bf034c348b2312c7b8bf7a"
+  }
+]

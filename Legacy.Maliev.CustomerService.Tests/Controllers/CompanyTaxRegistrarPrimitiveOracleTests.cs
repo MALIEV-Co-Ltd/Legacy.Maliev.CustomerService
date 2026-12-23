@@ -83,7 +83,7 @@ public sealed class CompanyTaxRegistrarPrimitiveOracleTests(ITestOutputHelper ou
                                 AcceptedBaseline = baseline,
                                 Current = current,
                                 PostgreSqlStorage = "NOT RUN in reference comparison",
-                                Reference = "Newtonsoft.Json [13.0.3] on net10; historical resolved net8 runtime UNKNOWN",
+                                Reference = "Newtonsoft.Json [13.0.3] on net11; historical resolved net8 runtime UNKNOWN",
                             }));
                         }
                     }

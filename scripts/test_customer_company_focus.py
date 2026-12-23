@@ -18,7 +18,7 @@ for index, row in enumerate(selected):
     E.SubElement(results, q('UnitTestResult'), testName=row['name'], testId=test_id, executionId=execution, outcome='Passed')
     definition = E.SubElement(definitions, q('UnitTest'), id=test_id, name=row['name'])
     E.SubElement(definition, q('Execution'), id=execution)
-    E.SubElement(definition, q('TestMethod'), codeBase='/source/Legacy.Maliev.CustomerService.Tests/bin/Release/net10.0/Legacy.Maliev.CustomerService.Tests.dll', className=row['name'].split('(', 1)[0].rsplit('.', 1)[0], name=row['name'].split('(', 1)[0].rsplit('.', 1)[1])
+    E.SubElement(definition, q('TestMethod'), codeBase='/source/Legacy.Maliev.CustomerService.Tests/bin/Release/net11.0/Legacy.Maliev.CustomerService.Tests.dll', className=row['name'].split('(', 1)[0].rsplit('.', 1)[0], name=row['name'].split('(', 1)[0].rsplit('.', 1)[1])
     E.SubElement(entries, q('TestEntry'), testId=test_id, executionId=execution)
 summary = E.SubElement(root, q('ResultSummary'), outcome='Completed')
 E.SubElement(summary, q('Counters'), **dict(total='30', executed='30', passed='30', **{key: '0' for key in verifier.shared.NONPASSING}))
@@ -128,7 +128,7 @@ print(str(count) + ' total Company parser controls passed; strict global/direct 
 
 # Preserve the new draft's exact authored rows and all accepted16; synthetic only.
 for index in range(16, 30):
-    check('wrong new DLL ' + str(index), lambda r, index=index: r.findall('t:TestDefinitions/t:UnitTest/t:TestMethod', verifier.NS)[index].set('codeBase', '/source/bin/Debug/net10.0/Legacy.Maliev.CustomerService.Tests.dll'))
+    check('wrong new DLL ' + str(index), lambda r, index=index: r.findall('t:TestDefinitions/t:UnitTest/t:TestMethod', verifier.NS)[index].set('codeBase', '/source/bin/Debug/net11.0/Legacy.Maliev.CustomerService.Tests.dll'))
     check('wrong new compiled class ' + str(index), lambda r, index=index: r.findall('t:TestDefinitions/t:UnitTest/t:TestMethod', verifier.NS)[index].set('className', 'Other'))
     check('missing authored result ' + str(index), lambda r, index=index: r.find('t:Results', verifier.NS).remove(r.findall('t:Results/t:UnitTestResult', verifier.NS)[index]))
 check('missing accepted prior16', lambda r: r.find('t:Results', verifier.NS).remove(r.findall('t:Results/t:UnitTestResult', verifier.NS)[15]))

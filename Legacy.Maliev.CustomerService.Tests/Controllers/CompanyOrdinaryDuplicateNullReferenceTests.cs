@@ -103,7 +103,7 @@ public sealed class CompanyOrdinaryDuplicateNullReferenceTests(ITestOutputHelper
                             Segmented = segmented,
                             Name = candidate.Name,
                             FinalControllerShapeAccepted = item.HasDetails,
-                            Reference = "Newtonsoft.Json [13.0.3] on net10; original net8 runtime UNPROVEN",
+                            Reference = "Newtonsoft.Json [13.0.3] on net11; original net8 runtime UNPROVEN",
                         }));
                     }
                 }

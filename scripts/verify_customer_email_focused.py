@@ -2,9 +2,9 @@
 from __future__ import annotations
 import collections,hashlib,json,os,re,subprocess,sys,uuid,xml.etree.ElementTree as E
 from pathlib import Path
-from customer_artifact_transport_profile import authenticate_profile
+from customer_net11_successor import authenticate_profile
 ROOT=Path(__file__).resolve().parents[1]
-MANIFEST=ROOT/'scripts/customer-email-focused-manifest.json'
+MANIFEST=ROOT/'scripts/customer-email-focused-net11-manifest.json'
 def need(value,reason):
     if not value: raise ValueError(reason)
 def missing_executable_identity(directory):
