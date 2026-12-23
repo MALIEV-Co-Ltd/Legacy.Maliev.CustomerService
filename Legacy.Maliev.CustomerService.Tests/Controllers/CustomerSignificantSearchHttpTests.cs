@@ -1,7 +1,15 @@
+using System.Collections.Concurrent;
+using System.Data.Common;
 using System.Net;
+using System.Net.Sockets;
+using System.Text;
 using System.Text.Json;
 using Legacy.Maliev.CustomerService.Domain;
+using Microsoft.AspNetCore.Hosting.Server;
+using Microsoft.AspNetCore.Hosting.Server.Features;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Diagnostics;
+using Microsoft.Extensions.DependencyInjection;
 
 namespace Legacy.Maliev.CustomerService.Tests.Controllers;
 
@@ -52,11 +60,75 @@ public sealed class CustomerSignificantSearchHttpTests(CustomerDetailAuthorityFi
             await db.SaveChangesAsync();
             targetId = target.Id;
         }
-        await using var host = fixture.Start();
+        var probe = new LiteralSearchProbe();
+        await using var host = fixture.Start(interceptor: probe);
         using var client = fixture.Client(host, "directory");
         var before = await SnapshotAsync();
         using var response = await client.GetAsync(Path(Literal));
         Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.Contains($"%{Literal}%", probe.Patterns);
+        await AssertPageAsync(response, [targetId]);
+        Assert.Equal(before, await SnapshotAsync());
+    }
+
+    /// <summary>Verifies that a raw authorized terminal encoded search space reaches real Kestrel and PostgreSQL intact.</summary>
+    /// <returns>A task representing exact literal LastName search and read-only persistence proof.</returns>
+    [Fact]
+    public async Task TerminalEncodedLastNamePadding_RawKestrelRequestPreservesLiteralSearch()
+    {
+        await fixture.ResetAsync();
+        int targetId;
+        await using (var db = fixture.Context())
+        {
+            var target = Customer("Target", "target@example.test");
+            target.LastName = Literal;
+            var decoy = Customer("Decoy", "decoy@example.test");
+            decoy.LastName = Literal.Trim();
+            db.Customers.AddRange(target, decoy);
+            await db.SaveChangesAsync();
+            targetId = target.Id;
+            await db.Entry(decoy).ReloadAsync();
+            Assert.Equal("Decoy " + Literal.Trim(), decoy.FullName);
+        }
+
+        var before = await SnapshotAsync();
+        var probe = new LiteralSearchProbe();
+        await using var host = fixture.Start(interceptor: probe, useKestrel: true);
+        using var signed = fixture.Client(host, "directory");
+        var addresses = host.Services.GetRequiredService<IServer>().Features.Get<IServerAddressesFeature>();
+        Assert.NotNull(addresses);
+        var endpoint = new Uri(Assert.Single(addresses.Addresses));
+        Assert.True(endpoint.IsLoopback);
+        Assert.InRange(endpoint.Port, 1, 65535);
+        var authorization = signed.DefaultRequestHeaders.Authorization!;
+        var requestTarget = "/customers?search=" + Uri.EscapeDataString(Literal);
+        Assert.EndsWith("%20", requestTarget, StringComparison.Ordinal);
+
+        using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(20));
+        using var socket = new TcpClient();
+        await socket.ConnectAsync(endpoint.Host, endpoint.Port, timeout.Token);
+        await using var stream = socket.GetStream();
+        // HTTP/1.0 closes the response stream and does not use chunked transfer,
+        // allowing inspection of real response bytes without HttpClient URI normalization.
+        var request = $"GET {requestTarget} HTTP/1.0\r\nHost: {endpoint.Authority}\r\nAuthorization: {authorization}\r\nConnection: close\r\n\r\n";
+        await stream.WriteAsync(Encoding.ASCII.GetBytes(request), timeout.Token);
+        using var reader = new StreamReader(stream, Encoding.UTF8);
+        var status = await reader.ReadLineAsync(timeout.Token);
+        Assert.NotNull(status);
+        Assert.StartsWith("HTTP/1.", status, StringComparison.Ordinal);
+        Assert.Contains(" 200 ", status, StringComparison.Ordinal);
+        string? header;
+        while (!string.IsNullOrEmpty(header = await reader.ReadLineAsync(timeout.Token)))
+        {
+            Assert.False(header.StartsWith("Transfer-Encoding:", StringComparison.OrdinalIgnoreCase)
+                && header.Contains("chunked", StringComparison.OrdinalIgnoreCase));
+        }
+        var body = await reader.ReadToEndAsync(timeout.Token);
+        using var response = new HttpResponseMessage(HttpStatusCode.OK)
+        {
+            Content = new StringContent(body, Encoding.UTF8, "application/json")
+        };
+        Assert.Contains($"%{Literal}%", probe.Patterns);
         await AssertPageAsync(response, [targetId]);
         Assert.Equal(before, await SnapshotAsync());
     }
@@ -316,7 +388,36 @@ public sealed class CustomerSignificantSearchHttpTests(CustomerDetailAuthorityFi
         });
     }
 
-    private static string Path(string search) => "/customers?search=" + Uri.EscapeDataString(search);
+    // TestServer canonicalizes terminal whitespace in the request URI. Preserve the
+    // encoded value before an ignored parameter; the separate raw Kestrel test
+    // above still proves terminal encoded whitespace through actual transport.
+    private static string Path(string search) => "/customers?search=" + Uri.EscapeDataString(search) + "&_fixture=1";
+
+    private sealed class LiteralSearchProbe : DbCommandInterceptor
+    {
+        private readonly ConcurrentQueue<string> patterns = new();
+
+        public string[] Patterns => patterns.ToArray();
+
+        public override ValueTask<InterceptionResult<DbDataReader>> ReaderExecutingAsync(
+            DbCommand command,
+            CommandEventData eventData,
+            InterceptionResult<DbDataReader> result,
+            CancellationToken cancellationToken = default)
+        {
+            if (command.CommandText.Contains("ILIKE", StringComparison.OrdinalIgnoreCase))
+            {
+                foreach (DbParameter parameter in command.Parameters)
+                {
+                    if (parameter.Value is string value && value.Contains('%'))
+                    {
+                        patterns.Enqueue(value);
+                    }
+                }
+            }
+            return base.ReaderExecutingAsync(command, eventData, result, cancellationToken);
+        }
+    }
 
     private static Customer Customer(string name, string email) => new() { FirstName = name, LastName = "Control", Email = email };
 

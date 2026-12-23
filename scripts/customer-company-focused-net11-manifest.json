@@ -991,8 +991,8 @@
     },
     {
       "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerDetailAuthorityFixture.cs",
-      "bytes": 15413,
-      "sha256": "25ae6d6bcc8ec896e9218244a7988afdf558747d721e8df0aaa3fcbb7bf99562"
+      "bytes": 15675,
+      "sha256": "a749fde9ec868fdf1fc61287abee3e623e0f321f9122860d40b1772a4479da2f"
     },
     {
       "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerDetailAuthorityHttpTests.cs",
@@ -1066,8 +1066,8 @@
     },
     {
       "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerSignificantSearchHttpTests.cs",
-      "bytes": 17734,
-      "sha256": "fcb7999d1762b5590e3a53f92737a4bb2ef5a3abe67742399660934eb9e743a8"
+      "bytes": 22809,
+      "sha256": "c20467f44eb7c0d6aa7734b4883ff03dfa08b4c80e9a9f3d49627c2196f04475"
     },
     {
       "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerUnhealthyReadinessHttpTests.cs",
@@ -2071,9 +2071,9 @@
     "predecessorServiceDefaults": "c40a7f82cea347b949444dcd7fb730f2b8dc3c0e",
     "serviceDefaults": "f938b4b6cb9976ea94fb190f753f77dc84948b56",
     "compatibilityContracts": "78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7",
-    "predecessorArchiveSha256": "96274d7cf818f004bfeed4aae27ad1ecb20336d0d6d19af40e57b8a669308e82",
+    "predecessorArchiveSha256": "3bf62addc4d5781ef9a54a0480df7fea992797fcf52ebbb676694fd42610a7b9",
     "predecessorIndexSha256": "6452800d5ac9540322d4fe8580a2c701893d2386851e2320d79e9e0a687c2465",
-    "reviewedCurrentInputsSha256": "f25e419be19f80ecae0fa68a37f270e3499a0f22e318ccbf76f432083a986065",
+    "reviewedCurrentInputsSha256": "db54e101ac9bddf96f0139a27d544751dfebd477db24309019e088a540c09fba",
     "predecessorManifestSha256": "1da6cacfb93a6af7204c1653d901cbde2a1fc83976e0b8282c91478280bd7dfa"
   }
 }

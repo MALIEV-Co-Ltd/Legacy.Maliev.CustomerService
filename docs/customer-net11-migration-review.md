@@ -55,3 +55,21 @@ manifests are unmodified. The successor also requires exact compiled class, meth
 and Release/net11.0 Customer test DLL for all 77 cases. All outcome, count and
 execution joins remain mandatory. Fresh native CI on the changed candidate is
 required; the observed run's 77 passes do not make the new head a native pass.
+
+## Full native suite feedback (head 939395d)
+
+The exact ordinary SDK11 job passed guarded restore/build, the ten optional-contact
+boundary facts and two comparison cases, and 1167 of 1168 full tests. The single
+failure was padded LastName search (expected one target, returned two). A terminal
+URI-encoded space dropped by TestServer explains the exact decoy: its computed
+FullName contains the leading separator but not the trailing padded space.
+Consistent with independently observed TestServer transport behavior in other
+.NET11 migrated services, the fixture URI helper retains the encoded query literal
+before an ignored parameter; all prior expected search counts/results are unchanged.
+The original cases now inspect the actual EF ILIKE parameter. A separate real
+Kestrel raw socket, bound to an explicit ephemeral loopback endpoint, sends the
+same authorized query ending in encoded space without a sentinel and asserts the
+same one target plus exact database parameter and unchanged persisted graph.
+No Customer application query, binding, or repository behavior is changed.
+The separate native literal-search workflow captures original TRX evidence quickly;
+all ordinary and focused validations still must pass freshly.
