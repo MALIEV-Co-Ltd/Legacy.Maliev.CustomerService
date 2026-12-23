@@ -1366,8 +1366,8 @@
   },
   {
     "path": "Legacy.Maliev.CustomerService.Data/Legacy.Maliev.CustomerService.Data.csproj",
-    "bytes": 1168,
-    "sha256": "863c9a974857e265c7039aa2aeba086da7578d79856e6e4413d24236c760657c"
+    "bytes": 980,
+    "sha256": "5bdb39bcea9a7cadefc76e7a842cdf2385d5acb6ee990e63bd912f0ec6b69825"
   },
   {
     "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260715040653_InitialPostgresCompatibility.Designer.cs",
@@ -1782,7 +1782,7 @@
   {
     "path": "Legacy.Maliev.CustomerService.Tests/Legacy.Maliev.CustomerService.Tests.csproj",
     "bytes": 1747,
-    "sha256": "1fb4b0a2f0129e985f794fbb708e9232f54bff19233cf019147fcdd8b804b4a5"
+    "sha256": "418d02602657c0427efed4249471d6878dedd2c90f7b36e1da10c614b215121d"
   },
   {
     "path": "Legacy.Maliev.CustomerService.Tests/OriginalInput/CompanyOriginalBodyReaderTests.cs",
@@ -1946,8 +1946,8 @@
   },
   {
     "path": "docs/customer-net11-migration-review.md",
-    "bytes": 2144,
-    "sha256": "94301db6954b1a9f333f12f67102f303cfb0fe1a02c9506e13d0e6ec1c186495"
+    "bytes": 2875,
+    "sha256": "47fa515fbe30b1676b4a012c0f11aba22ae6f1131818735b0507d511d9dbaf39"
   },
   {
     "path": "docs/customer-omitted-size-source-20261011.md",

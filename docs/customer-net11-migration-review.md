@@ -28,3 +28,15 @@ groups, Address and Company cases, full solution/coverage, current restore and b
 warnings, vulnerability scan, and an actual container startup using the signed-off dependency
 versions. Recheck the deployment gate, obtain independent review, and preserve exact CI
 evidence. No production rollout is authorized by this proposal.
+
+
+## Native restore feedback (PR 119, initial head 29e09b3)
+
+All five native focused/ordinary workflows reached SDK 11 restore after strict successor
+admission. They reported NU1510 for two redundant framework-provided package references
+(cache and logging abstractions in the Data project), and NU1903 for a high severity
+YamlDotNet 16.3.0 advisory. Removed the redundant package references and updated the
+test-only YamlDotNet dependency to 18.1.2, the first patched version specified in
+[GHSA-r5w3-c3gf-w53h](https://github.com/advisories/GHSA-r5w3-c3gf-w53h); no warnings
+were suppressed or guards relaxed. All five require fresh native CI on the resulting
+exact candidate. The predecessor archive/index remain byte-identical.

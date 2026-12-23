@@ -806,8 +806,8 @@
     },
     {
       "path": "Legacy.Maliev.CustomerService.Data/Legacy.Maliev.CustomerService.Data.csproj",
-      "bytes": 1168,
-      "sha256": "863c9a974857e265c7039aa2aeba086da7578d79856e6e4413d24236c760657c"
+      "bytes": 980,
+      "sha256": "5bdb39bcea9a7cadefc76e7a842cdf2385d5acb6ee990e63bd912f0ec6b69825"
     },
     {
       "path": "Legacy.Maliev.CustomerService.Data/Migrations/20260715040653_InitialPostgresCompatibility.Designer.cs",
@@ -1132,7 +1132,7 @@
     {
       "path": "Legacy.Maliev.CustomerService.Tests/Legacy.Maliev.CustomerService.Tests.csproj",
       "bytes": 1747,
-      "sha256": "1fb4b0a2f0129e985f794fbb708e9232f54bff19233cf019147fcdd8b804b4a5"
+      "sha256": "418d02602657c0427efed4249471d6878dedd2c90f7b36e1da10c614b215121d"
     },
     {
       "path": "Legacy.Maliev.CustomerService.Tests/PublishWorkflowPermissionContractTests.cs",
@@ -2073,7 +2073,7 @@
     "compatibilityContracts": "78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7",
     "predecessorArchiveSha256": "96274d7cf818f004bfeed4aae27ad1ecb20336d0d6d19af40e57b8a669308e82",
     "predecessorIndexSha256": "6452800d5ac9540322d4fe8580a2c701893d2386851e2320d79e9e0a687c2465",
-    "reviewedCurrentInputsSha256": "02a369c55da56f74100046fc0c15cf44ae6c3219445abc36fb8f5371ee1a0a15",
+    "reviewedCurrentInputsSha256": "7666b3bce3c1abb99dc1d9131192ba221e9a0c553462aadb2bb24cb2f6ac5d39",
     "predecessorManifestSha256": "1da6cacfb93a6af7204c1653d901cbde2a1fc83976e0b8282c91478280bd7dfa"
   }
 }
