@@ -1211,8 +1211,8 @@
   },
   {
     "path": "Legacy.Maliev.CustomerService.Api/Legacy.Maliev.CustomerService.Api.csproj",
-    "bytes": 2110,
-    "sha256": "bd4fd6a83fb9967d057c164611bf93c9018344db316dc7ddc50667c55e31b810"
+    "bytes": 2216,
+    "sha256": "89f920167e77a3169b9142ec720742bfda90b00afdc7672553ea469f1bbab93a"
   },
   {
     "path": "Legacy.Maliev.CustomerService.Api/OrdinaryAddressPrimitiveMvcJsonMetadata.cs",
@@ -1843,6 +1843,11 @@
     "path": "Legacy.Maliev.CustomerService.Tests/PublishWorkflowPermissionContractTests.cs",
     "bytes": 2550,
     "sha256": "ba565ec6f23ad6ed92cd6ee3ed36996d2d736f6362423201353d564081296308"
+  },
+  {
+    "path": "Legacy.Maliev.CustomerService.Tests/Startup/CustomerMetricsTests.cs",
+    "bytes": 3075,
+    "sha256": "9ed6174bcb5c8ebe2e3286ca4d7c54f12ccde5201b53d0e0ec0fc7941aac6be2"
   },
   {
     "path": "Legacy.Maliev.CustomerService.Tests/Startup/CustomerStartupInterceptionTests.cs",
