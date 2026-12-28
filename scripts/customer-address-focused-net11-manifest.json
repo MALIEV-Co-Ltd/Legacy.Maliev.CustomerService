@@ -2124,7 +2124,7 @@
     "compatibilityContracts": "78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7",
     "predecessorArchiveSha256": "3bf62addc4d5781ef9a54a0480df7fea992797fcf52ebbb676694fd42610a7b9",
     "predecessorIndexSha256": "6452800d5ac9540322d4fe8580a2c701893d2386851e2320d79e9e0a687c2465",
-    "reviewedCurrentInputsSha256": "52b39d19b6dc88a91be91003e915078f3cefe032546431fbbdd0fe89e9a17655",
+    "reviewedCurrentInputsSha256": "367dbb47c05b843bb426fe90e783f09b2aebda417fe8f159cc5db0d9751a0621",
     "predecessorManifestSha256": "4dc2a49d09f976ddaaf5b7ddd0746f3197a8a097cbbe88008e8e391f40094074"
   }
 }
