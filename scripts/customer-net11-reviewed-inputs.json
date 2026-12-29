@@ -1730,6 +1730,11 @@
     "sha256": "a8cf53a523d0728c9f213833c5db6b30f223530073550ca3bbf7539d094fb6ec"
   },
   {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerVersionedMissingHttpTests.cs",
+    "bytes": 2233,
+    "sha256": "fca1c61260f2d0c7da9419f438291732b45e126c205688bd8902a23e64f1af02"
+  },
+  {
     "path": "Legacy.Maliev.CustomerService.Tests/Controllers/ExceptionBoundaryContractTests.cs",
     "bytes": 3405,
     "sha256": "e2d210551f53932d46cdca2db0b7784e56a0064bccd2d7c950932d4dba3eebaf"
