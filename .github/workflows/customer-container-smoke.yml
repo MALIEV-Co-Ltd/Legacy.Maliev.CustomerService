@@ -57,7 +57,7 @@ jobs:
           python3 -B scripts/verify_customer_address_focus.py guard
           python3 -B tooling/CustomerDockerSmokeFixture/test_verify_responses.py
       - name: Set up exact SDK11 disposable seed fixture
-        uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68
+        uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73
         with:
           dotnet-version: '11.0.101'
       - name: Build actual Dockerfile and start with isolated synthetic dependencies
