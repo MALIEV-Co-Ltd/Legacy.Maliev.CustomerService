@@ -1635,6 +1635,11 @@
     "sha256": "06bfaf293fc6ed188729dcada83557333762a454b0c9355291c4d87d0a788266"
   },
   {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerDirectoryQueryHttpTests.cs",
+    "bytes": 4064,
+    "sha256": "45ab6f08fc185939164b8840c22acc0aaafca37c89cbfdd356878bc9162705d5"
+  },
+  {
     "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerEmailAmbiguityHttpTests.cs",
     "bytes": 8128,
     "sha256": "ea4633b42a774f3e3463a3f171d9d8c8833c8f6d3ec9be9ed44ca635f9d1119d"
@@ -1998,6 +2003,11 @@
     "path": "docs/customer-rolling-availability.md",
     "bytes": 4181,
     "sha256": "67c6e14dcd410cff2a2b7f525dfcc04f2f8d857b536cc57eaa088d889ea8fd5b"
+  },
+  {
+    "path": "docs/customer-route-matrix.md",
+    "bytes": 11412,
+    "sha256": "7a82f6da4f75c20b06cb84a242644a92c56d1a299a9a1fad38bbc0f594f68290"
   },
   {
     "path": "docs/customer-sealed-source-intake.md",
