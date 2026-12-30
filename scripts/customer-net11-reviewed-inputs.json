@@ -1685,6 +1685,11 @@
     "sha256": "2ed778b2630eecda79bf3662bab1b7a8b35edfb0dd2c9661989a46d3d641cc36"
   },
   {
+    "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerProfileBoundaryHttpTests.cs",
+    "bytes": 6515,
+    "sha256": "525b3bfad8e09f9b9d19d00f0d5bce1bb97cb25bd48873b3583022fddbdf01ca"
+  },
+  {
     "path": "Legacy.Maliev.CustomerService.Tests/Controllers/CustomerProfileDeletionIsolationHttpTests.cs",
     "bytes": 13447,
     "sha256": "39a5ad1c35c1afd0c3851f7bc3108cb55aaf37897a4808e4aba0a7f275692f47"
