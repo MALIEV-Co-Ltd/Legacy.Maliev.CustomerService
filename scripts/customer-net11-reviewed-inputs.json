@@ -1082,7 +1082,7 @@
   {
     "path": ".github/workflows/_build-and-test.yml",
     "bytes": 9526,
-    "sha256": "648bde0c0fa5f82f0407550d787a3041bdd94eca6d0fcd19504d4377ada9ecfa"
+    "sha256": "ecc480b8b75090de548ee09cf68141a030c20fdeb62600525c7e6850c88b37e5"
   },
   {
     "path": ".github/workflows/ci-develop.yml",
@@ -1102,32 +1102,32 @@
   {
     "path": ".github/workflows/company-source-capacity-focused.yml",
     "bytes": 5490,
-    "sha256": "8de8257f05b98319db21196e7f6bf99b44c08dbab4e8ae4f47b46b90c0f8ab39"
+    "sha256": "49b6f34e0d1aa56963145735b4b8d7bfd6f66e54a9857efb3454f0a465124448"
   },
   {
     "path": ".github/workflows/customer-company-focused-proof.yml",
     "bytes": 7793,
-    "sha256": "195df6537f26a98722285f692d096a6a46a704db291bbbe23df0895d7ea2a292"
+    "sha256": "abec4790cf21304039edecc8d49a30fcf9e3d0ddadf94154991e1814b30711a0"
   },
   {
     "path": ".github/workflows/customer-container-smoke.yml",
     "bytes": 4847,
-    "sha256": "423720f6a7a03cee4f2ca08e91c0f2ef61578ce1abb83f7a44e936336c2aa845"
+    "sha256": "c0f11b5357d9179bb6695680892265904fcb7e2337fdf98fa5178de0fde8fdab"
   },
   {
     "path": ".github/workflows/customer-default-page-focused-proof.yml",
     "bytes": 5094,
-    "sha256": "9e1832827f8c55843e5a2eb492c4728809b317d0a933cdc577f710254211ef97"
+    "sha256": "f08664765e78cd255ebd7b73c27fb4198256c4ff794fff3faa2093185b2b7655"
   },
   {
     "path": ".github/workflows/customer-email-focused-proof.yml",
     "bytes": 4055,
-    "sha256": "872bd2b6df350a6842a0a7dc98fab75a0fdbe00d75f95b88926eb601252a9606"
+    "sha256": "ca875fbfd3722a6fd4c0d8304490025bcc319b80e5d74d60a60f17aa4e3117e8"
   },
   {
     "path": ".github/workflows/customer-net11-literal-search-proof.yml",
     "bytes": 4812,
-    "sha256": "8c9b9ad308a3e55b28d40b3357de403365dcb6a8f1b817c8f7b262fc7031761c"
+    "sha256": "b3757949fff8f7a9d011723e24481b73ffd99b666392c0ae754393c6c0453a87"
   },
   {
     "path": ".github/workflows/customer-source-intake.yml",
@@ -1901,8 +1901,8 @@
   },
   {
     "path": "Legacy.Maliev.CustomerService.Tests/Workflows/WorkflowContractTests.cs",
-    "bytes": 48721,
-    "sha256": "b59c40c8b81ab573cc58873fab25f395d3ae0a9e731d1037dab1c6b677f10def"
+    "bytes": 48867,
+    "sha256": "a1d73a1cace1c7ea0e7e594e4faf1abdbced6e744d1132de3afaf68465224faa"
   },
   {
     "path": "Legacy.Maliev.CustomerService.slnx",
