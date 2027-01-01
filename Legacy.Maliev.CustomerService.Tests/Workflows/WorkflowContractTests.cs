@@ -138,7 +138,8 @@ public sealed class WorkflowContractTests
         }
 
         AssertMutationRejected("dotnet-version: 11.0.x", "dotnet-version: 10.0.x");
-        AssertMutationRejected("setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68", "setup-dotnet@main");
+        AssertMutationRejected("setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73", "setup-dotnet@main");
+        AssertMutationRejected("setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73", "setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68");
         AssertMutationRejected("timeout-minutes: 4", "timeout-minutes: 5");
         AssertMutationRejected("timeout-minutes: 2", "timeout-minutes: 3");
         AssertMutationRejected("scripts/test_customer_optional_contact_focus.py", "scripts/test_customer_address_focus.py");
@@ -494,7 +495,7 @@ internal static partial class WorkflowContractValidator
 
         RequireScalarValue(sdk, "name", "Set up optional contact focused SDK");
         RequireScalarValue(sdk, "timeout-minutes", "4");
-        RequireScalarValue(sdk, "uses", "actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68");
+        RequireScalarValue(sdk, "uses", "actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73");
         var sdkInputs = RequireMapping(sdk, "with");
         if (sdkInputs.Children.Count != 1)
         {

@@ -562,7 +562,7 @@
     {
       "path": ".github/workflows/_build-and-test.yml",
       "bytes": 9526,
-      "sha256": "648bde0c0fa5f82f0407550d787a3041bdd94eca6d0fcd19504d4377ada9ecfa"
+      "sha256": "ecc480b8b75090de548ee09cf68141a030c20fdeb62600525c7e6850c88b37e5"
     },
     {
       "path": ".github/workflows/ci-develop.yml",
@@ -582,17 +582,17 @@
     {
       "path": ".github/workflows/customer-company-focused-proof.yml",
       "bytes": 7793,
-      "sha256": "195df6537f26a98722285f692d096a6a46a704db291bbbe23df0895d7ea2a292"
+      "sha256": "abec4790cf21304039edecc8d49a30fcf9e3d0ddadf94154991e1814b30711a0"
     },
     {
       "path": ".github/workflows/customer-default-page-focused-proof.yml",
       "bytes": 5094,
-      "sha256": "9e1832827f8c55843e5a2eb492c4728809b317d0a933cdc577f710254211ef97"
+      "sha256": "f08664765e78cd255ebd7b73c27fb4198256c4ff794fff3faa2093185b2b7655"
     },
     {
       "path": ".github/workflows/customer-email-focused-proof.yml",
       "bytes": 4055,
-      "sha256": "872bd2b6df350a6842a0a7dc98fab75a0fdbe00d75f95b88926eb601252a9606"
+      "sha256": "ca875fbfd3722a6fd4c0d8304490025bcc319b80e5d74d60a60f17aa4e3117e8"
     },
     {
       "path": ".github/workflows/customer-source-intake.yml",
@@ -1171,8 +1171,8 @@
     },
     {
       "path": "Legacy.Maliev.CustomerService.Tests/Workflows/WorkflowContractTests.cs",
-      "bytes": 48721,
-      "sha256": "b59c40c8b81ab573cc58873fab25f395d3ae0a9e731d1037dab1c6b677f10def"
+      "bytes": 48867,
+      "sha256": "a1d73a1cace1c7ea0e7e594e4faf1abdbced6e744d1132de3afaf68465224faa"
     },
     {
       "path": "Legacy.Maliev.CustomerService.slnx",
@@ -2073,7 +2073,7 @@
     "compatibilityContracts": "78e48ffc4ee000df0510cba5e7c7a3c4c4d539d7",
     "predecessorArchiveSha256": "3bf62addc4d5781ef9a54a0480df7fea992797fcf52ebbb676694fd42610a7b9",
     "predecessorIndexSha256": "6452800d5ac9540322d4fe8580a2c701893d2386851e2320d79e9e0a687c2465",
-    "reviewedCurrentInputsSha256": "2db9e8284425dbe86589db4abbd08ba2ffa9194494edc100945e67ff88c003ac",
+    "reviewedCurrentInputsSha256": "ac92d774c6297515ca9a260ac199e2ab2fb07d84a69d649543e9ba10c1afd9e8",
     "predecessorManifestSha256": "1da6cacfb93a6af7204c1653d901cbde2a1fc83976e0b8282c91478280bd7dfa"
   }
 }
